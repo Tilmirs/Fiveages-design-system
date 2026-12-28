@@ -1,0 +1,2766 @@
+{
+  "title": "选择、搜索与日期输入",
+  "page": "input",
+  "pageId": "11001:11695",
+  "frame": "dark",
+  "frameId": "11001:11696",
+  "figma": "https://www.figma.com/design/AE5JoL7Rvkjttf7UTWdGZS/DesignSystem?node-id=11001-11696",
+  "image": "../../assets/examples/input.png",
+  "units": "px",
+  "layers": [
+    {
+      "id": "11001:11696",
+      "parent": "11001:11695",
+      "type": "FRAME",
+      "name": "dark",
+      "x": 0,
+      "y": 0,
+      "width": 1044,
+      "height": 648,
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#000000",
+          "alpha": 1
+        }
+      ]
+    },
+    {
+      "id": "2029:422",
+      "parent": "11001:11696",
+      "type": "COMPONENT_SET",
+      "name": "选择组件",
+      "x": 59,
+      "y": 75,
+      "width": 874,
+      "height": 407,
+      "radius": 5,
+      "visibleStroke": {
+        "width": 1,
+        "align": "INSIDE",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#8A38F5",
+            "alpha": 1
+          }
+        ]
+      },
+      "url": "https://www.figma.com/design/AE5JoL7Rvkjttf7UTWdGZS/DesignSystem?node-id=2029-422"
+    },
+    {
+      "id": "2029:339",
+      "parent": "2029:422",
+      "type": "COMPONENT",
+      "name": "状态=默认, 类型=选择",
+      "x": 22,
+      "y": 26,
+      "width": 240,
+      "height": 36,
+      "layout": {
+        "direction": "HORIZONTAL",
+        "primaryAxisAlign": "SPACE_BETWEEN",
+        "counterAxisAlign": "CENTER",
+        "gap": 12,
+        "paddingTop": 0,
+        "paddingRight": 12,
+        "paddingBottom": 0,
+        "paddingLeft": 12
+      },
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 0.07,
+          "token": "color/fill/primary"
+        }
+      ],
+      "visibleStroke": {
+        "width": 1,
+        "align": "INSIDE",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 0.12,
+            "token": "boder/secondary"
+          }
+        ]
+      },
+      "bindings": {
+        "fills": "color/fill/primary",
+        "strokes": "boder/secondary"
+      },
+      "url": "https://www.figma.com/design/AE5JoL7Rvkjttf7UTWdGZS/DesignSystem?node-id=2029-339",
+      "suggestedBindings": {
+        "paddingRight": "Spacing/spacing-12",
+        "paddingLeft": "Spacing/spacing-12"
+      }
+    },
+    {
+      "id": "2029:335",
+      "parent": "2029:339",
+      "type": "TEXT",
+      "name": "请选择",
+      "x": 12,
+      "y": 8,
+      "width": 42,
+      "height": 20,
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 0.4,
+          "token": "color/text/quaternary"
+        }
+      ],
+      "text": {
+        "content": "请选择",
+        "family": "Alibaba PuHuiTi 3.0",
+        "style": "55 Regular L3",
+        "size": 14,
+        "weight": 400,
+        "lineHeight": "AUTO",
+        "lineHeightUnit": "AUTO",
+        "align": "LEFT",
+        "letterSpacing": 0,
+        "letterSpacingUnit": "PERCENT"
+      },
+      "bindings": {
+        "fills": "color/text/quaternary",
+        "fontSize": "font/size/secondary",
+        "fontWeight": "font/weight/meidum"
+      }
+    },
+    {
+      "id": "2029:336",
+      "parent": "2029:339",
+      "type": "INSTANCE",
+      "name": "下拉",
+      "x": 212,
+      "y": 10,
+      "width": 16,
+      "height": 16,
+      "variant": {
+        "方向": "下"
+      }
+    },
+    {
+      "id": "I2029:336;295:756",
+      "parent": "2029:336",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 3.5,
+      "y": 10.333,
+      "width": 4.667,
+      "height": 9.333,
+      "rotation": 90,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 0.4,
+            "token": "boder/primary"
+          }
+        ]
+      },
+      "bindings": {
+        "strokes": "boder/primary"
+      }
+    },
+    {
+      "id": "2029:447",
+      "parent": "2029:422",
+      "type": "COMPONENT",
+      "name": "状态=press, 类型=选择",
+      "x": 22,
+      "y": 91.5,
+      "width": 240,
+      "height": 36,
+      "layout": {
+        "direction": "HORIZONTAL",
+        "primaryAxisAlign": "SPACE_BETWEEN",
+        "counterAxisAlign": "CENTER",
+        "gap": 12,
+        "paddingTop": 0,
+        "paddingRight": 12,
+        "paddingBottom": 0,
+        "paddingLeft": 12
+      },
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 0.07,
+          "token": "color/fill/primary"
+        }
+      ],
+      "visibleStroke": {
+        "width": 1,
+        "align": "INSIDE",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FE8812",
+            "alpha": 1,
+            "token": "color/other/main"
+          }
+        ]
+      },
+      "bindings": {
+        "fills": "color/fill/primary",
+        "strokes": "color/other/main"
+      },
+      "url": "https://www.figma.com/design/AE5JoL7Rvkjttf7UTWdGZS/DesignSystem?node-id=2029-447",
+      "suggestedBindings": {
+        "paddingRight": "Spacing/spacing-12",
+        "paddingLeft": "Spacing/spacing-12"
+      }
+    },
+    {
+      "id": "2029:448",
+      "parent": "2029:447",
+      "type": "TEXT",
+      "name": "请选择",
+      "x": 12,
+      "y": 8,
+      "width": 42,
+      "height": 20,
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 0.4,
+          "token": "color/text/quaternary"
+        }
+      ],
+      "text": {
+        "content": "请选择",
+        "family": "Alibaba PuHuiTi 3.0",
+        "style": "55 Regular L3",
+        "size": 14,
+        "weight": 400,
+        "lineHeight": "AUTO",
+        "lineHeightUnit": "AUTO",
+        "align": "LEFT",
+        "letterSpacing": 0,
+        "letterSpacingUnit": "PERCENT"
+      },
+      "bindings": {
+        "fills": "color/text/quaternary",
+        "fontSize": "font/size/secondary",
+        "fontWeight": "font/weight/meidum"
+      }
+    },
+    {
+      "id": "2029:449",
+      "parent": "2029:447",
+      "type": "INSTANCE",
+      "name": "下拉",
+      "x": 212,
+      "y": 10,
+      "width": 16,
+      "height": 16,
+      "variant": {
+        "方向": "下"
+      }
+    },
+    {
+      "id": "I2029:449;295:756",
+      "parent": "2029:449",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 3.5,
+      "y": 10.333,
+      "width": 4.667,
+      "height": 9.333,
+      "rotation": 90,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 0.8,
+            "token": "boder/press"
+          }
+        ]
+      },
+      "bindings": {
+        "strokes": "boder/press"
+      }
+    },
+    {
+      "id": "7195:8510",
+      "parent": "2029:422",
+      "type": "COMPONENT",
+      "name": "状态=hover, 类型=选择",
+      "x": 22,
+      "y": 157,
+      "width": 240,
+      "height": 36,
+      "layout": {
+        "direction": "HORIZONTAL",
+        "primaryAxisAlign": "SPACE_BETWEEN",
+        "counterAxisAlign": "CENTER",
+        "gap": 12,
+        "paddingTop": 0,
+        "paddingRight": 12,
+        "paddingBottom": 0,
+        "paddingLeft": 12
+      },
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 0.07,
+          "token": "color/fill/primary"
+        }
+      ],
+      "visibleStroke": {
+        "width": 1,
+        "align": "INSIDE",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 0.4,
+            "token": "boder/primary"
+          }
+        ]
+      },
+      "bindings": {
+        "fills": "color/fill/primary",
+        "strokes": "boder/primary"
+      },
+      "url": "https://www.figma.com/design/AE5JoL7Rvkjttf7UTWdGZS/DesignSystem?node-id=7195-8510",
+      "suggestedBindings": {
+        "paddingRight": "Spacing/spacing-12",
+        "paddingLeft": "Spacing/spacing-12"
+      }
+    },
+    {
+      "id": "7195:8511",
+      "parent": "7195:8510",
+      "type": "TEXT",
+      "name": "请选择",
+      "x": 12,
+      "y": 8,
+      "width": 42,
+      "height": 20,
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 0.4,
+          "token": "color/text/quaternary"
+        }
+      ],
+      "text": {
+        "content": "请选择",
+        "family": "Alibaba PuHuiTi 3.0",
+        "style": "55 Regular L3",
+        "size": 14,
+        "weight": 400,
+        "lineHeight": "AUTO",
+        "lineHeightUnit": "AUTO",
+        "align": "LEFT",
+        "letterSpacing": 0,
+        "letterSpacingUnit": "PERCENT"
+      },
+      "bindings": {
+        "fills": "color/text/quaternary",
+        "fontSize": "font/size/secondary",
+        "fontWeight": "font/weight/meidum"
+      }
+    },
+    {
+      "id": "7195:8512",
+      "parent": "7195:8510",
+      "type": "INSTANCE",
+      "name": "下拉",
+      "x": 212,
+      "y": 10,
+      "width": 16,
+      "height": 16,
+      "variant": {
+        "方向": "下"
+      }
+    },
+    {
+      "id": "I7195:8512;295:756",
+      "parent": "7195:8512",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 3.5,
+      "y": 10.333,
+      "width": 4.667,
+      "height": 9.333,
+      "rotation": 90,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 0.8,
+            "token": "boder/press"
+          }
+        ]
+      },
+      "bindings": {
+        "strokes": "boder/press"
+      }
+    },
+    {
+      "id": "2029:465",
+      "parent": "2029:422",
+      "type": "COMPONENT",
+      "name": "状态=输入完成, 类型=选择",
+      "x": 22,
+      "y": 218,
+      "width": 240,
+      "height": 36,
+      "layout": {
+        "direction": "HORIZONTAL",
+        "primaryAxisAlign": "SPACE_BETWEEN",
+        "counterAxisAlign": "CENTER",
+        "gap": 12,
+        "paddingTop": 0,
+        "paddingRight": 12,
+        "paddingBottom": 0,
+        "paddingLeft": 12
+      },
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 0.07,
+          "token": "color/fill/primary"
+        }
+      ],
+      "visibleStroke": {
+        "width": 1,
+        "align": "INSIDE",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 0.12,
+            "token": "boder/secondary"
+          }
+        ]
+      },
+      "bindings": {
+        "fills": "color/fill/primary",
+        "strokes": "boder/secondary"
+      },
+      "url": "https://www.figma.com/design/AE5JoL7Rvkjttf7UTWdGZS/DesignSystem?node-id=2029-465",
+      "suggestedBindings": {
+        "paddingRight": "Spacing/spacing-12",
+        "paddingLeft": "Spacing/spacing-12"
+      }
+    },
+    {
+      "id": "2029:466",
+      "parent": "2029:465",
+      "type": "TEXT",
+      "name": "选择项一",
+      "x": 12,
+      "y": 8,
+      "width": 56,
+      "height": 20,
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 1,
+          "token": "color/text/primary"
+        }
+      ],
+      "text": {
+        "content": "选择项一",
+        "family": "Alibaba PuHuiTi 3.0",
+        "style": "55 Regular L3",
+        "size": 14,
+        "weight": 400,
+        "lineHeight": "AUTO",
+        "lineHeightUnit": "AUTO",
+        "align": "LEFT",
+        "letterSpacing": 0,
+        "letterSpacingUnit": "PERCENT"
+      },
+      "bindings": {
+        "fills": "color/text/primary",
+        "fontSize": "font/size/secondary",
+        "fontWeight": "font/weight/meidum"
+      }
+    },
+    {
+      "id": "2029:467",
+      "parent": "2029:465",
+      "type": "INSTANCE",
+      "name": "下拉",
+      "x": 212,
+      "y": 10,
+      "width": 16,
+      "height": 16,
+      "variant": {
+        "方向": "下"
+      }
+    },
+    {
+      "id": "I2029:467;295:756",
+      "parent": "2029:467",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 3.5,
+      "y": 10.333,
+      "width": 4.667,
+      "height": 9.333,
+      "rotation": 90,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 0.4,
+            "token": "boder/primary"
+          }
+        ]
+      },
+      "bindings": {
+        "strokes": "boder/primary"
+      }
+    },
+    {
+      "id": "2648:3043",
+      "parent": "2029:422",
+      "type": "COMPONENT",
+      "name": "状态=错误, 类型=选择",
+      "x": 22,
+      "y": 276,
+      "width": 240,
+      "height": 36,
+      "layout": {
+        "direction": "HORIZONTAL",
+        "primaryAxisAlign": "SPACE_BETWEEN",
+        "counterAxisAlign": "CENTER",
+        "gap": 12,
+        "paddingTop": 0,
+        "paddingRight": 12,
+        "paddingBottom": 0,
+        "paddingLeft": 12
+      },
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 0.07,
+          "token": "color/fill/primary"
+        }
+      ],
+      "visibleStroke": {
+        "width": 1,
+        "align": "INSIDE",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#EB5252",
+            "alpha": 1,
+            "token": "color/other/error"
+          }
+        ]
+      },
+      "bindings": {
+        "fills": "color/fill/primary",
+        "strokes": "color/other/error"
+      },
+      "url": "https://www.figma.com/design/AE5JoL7Rvkjttf7UTWdGZS/DesignSystem?node-id=2648-3043",
+      "suggestedBindings": {
+        "paddingRight": "Spacing/spacing-12",
+        "paddingLeft": "Spacing/spacing-12"
+      }
+    },
+    {
+      "id": "2648:3044",
+      "parent": "2648:3043",
+      "type": "TEXT",
+      "name": "请重新选择",
+      "x": 12,
+      "y": 8,
+      "width": 70,
+      "height": 20,
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 1,
+          "token": "color/text/primary"
+        }
+      ],
+      "text": {
+        "content": "请重新选择",
+        "family": "Alibaba PuHuiTi 3.0",
+        "style": "55 Regular L3",
+        "size": 14,
+        "weight": 400,
+        "lineHeight": "AUTO",
+        "lineHeightUnit": "AUTO",
+        "align": "LEFT",
+        "letterSpacing": 0,
+        "letterSpacingUnit": "PERCENT"
+      },
+      "bindings": {
+        "fills": "color/text/primary",
+        "fontSize": "font/size/secondary",
+        "fontWeight": "font/weight/meidum"
+      }
+    },
+    {
+      "id": "2648:3045",
+      "parent": "2648:3043",
+      "type": "INSTANCE",
+      "name": "下拉",
+      "x": 212,
+      "y": 10,
+      "width": 16,
+      "height": 16,
+      "variant": {
+        "方向": "下"
+      }
+    },
+    {
+      "id": "I2648:3045;295:756",
+      "parent": "2648:3045",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 3.5,
+      "y": 10.333,
+      "width": 4.667,
+      "height": 9.333,
+      "rotation": 90,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 0.4,
+            "token": "boder/primary"
+          }
+        ]
+      },
+      "bindings": {
+        "strokes": "boder/primary"
+      }
+    },
+    {
+      "id": "7074:8199",
+      "parent": "2029:422",
+      "type": "COMPONENT",
+      "name": "状态=不可选择, 类型=选择",
+      "x": 19,
+      "y": 336.5,
+      "width": 240,
+      "height": 36,
+      "layout": {
+        "direction": "HORIZONTAL",
+        "primaryAxisAlign": "MIN",
+        "counterAxisAlign": "CENTER",
+        "gap": 12,
+        "paddingTop": 0,
+        "paddingRight": 12,
+        "paddingBottom": 0,
+        "paddingLeft": 12
+      },
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 0.07,
+          "token": "color/fill/primary"
+        }
+      ],
+      "bindings": {
+        "fills": "color/fill/primary",
+        "strokes": "color/other/error"
+      },
+      "url": "https://www.figma.com/design/AE5JoL7Rvkjttf7UTWdGZS/DesignSystem?node-id=7074-8199",
+      "suggestedBindings": {
+        "itemSpacing": "Spacing/spacing-12",
+        "paddingRight": "Spacing/spacing-12",
+        "paddingLeft": "Spacing/spacing-12"
+      }
+    },
+    {
+      "id": "7074:8200",
+      "parent": "7074:8199",
+      "type": "TEXT",
+      "name": "请重新选择",
+      "x": 12,
+      "y": 8,
+      "width": 70,
+      "height": 20,
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 0.6,
+          "token": "color/text/tertiary"
+        }
+      ],
+      "text": {
+        "content": "请重新选择",
+        "family": "Alibaba PuHuiTi 3.0",
+        "style": "55 Regular L3",
+        "size": 14,
+        "weight": 400,
+        "lineHeight": "AUTO",
+        "lineHeightUnit": "AUTO",
+        "align": "LEFT",
+        "letterSpacing": 0,
+        "letterSpacingUnit": "PERCENT"
+      },
+      "bindings": {
+        "fills": "color/text/tertiary",
+        "fontSize": "font/size/secondary",
+        "fontWeight": "font/weight/meidum"
+      }
+    },
+    {
+      "id": "2029:354",
+      "parent": "2029:422",
+      "type": "COMPONENT",
+      "name": "状态=默认, 类型=搜索",
+      "x": 288,
+      "y": 26,
+      "width": 240,
+      "height": 36,
+      "layout": {
+        "direction": "HORIZONTAL",
+        "primaryAxisAlign": "SPACE_BETWEEN",
+        "counterAxisAlign": "CENTER",
+        "gap": 12,
+        "paddingTop": 0,
+        "paddingRight": 12,
+        "paddingBottom": 0,
+        "paddingLeft": 12
+      },
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 0.07,
+          "token": "color/fill/primary"
+        }
+      ],
+      "visibleStroke": {
+        "width": 1,
+        "align": "INSIDE",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 0.12,
+            "token": "boder/secondary"
+          }
+        ]
+      },
+      "bindings": {
+        "fills": "color/fill/primary",
+        "strokes": "boder/secondary"
+      },
+      "url": "https://www.figma.com/design/AE5JoL7Rvkjttf7UTWdGZS/DesignSystem?node-id=2029-354",
+      "suggestedBindings": {
+        "paddingRight": "Spacing/spacing-12",
+        "paddingLeft": "Spacing/spacing-12"
+      }
+    },
+    {
+      "id": "2029:345",
+      "parent": "2029:354",
+      "type": "TEXT",
+      "name": "请输入",
+      "x": 12,
+      "y": 8,
+      "width": 42,
+      "height": 20,
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 0.4,
+          "token": "color/text/quaternary"
+        }
+      ],
+      "text": {
+        "content": "请输入",
+        "family": "Alibaba PuHuiTi 3.0",
+        "style": "55 Regular L3",
+        "size": 14,
+        "weight": 400,
+        "lineHeight": "AUTO",
+        "lineHeightUnit": "AUTO",
+        "align": "LEFT",
+        "letterSpacing": 0,
+        "letterSpacingUnit": "PERCENT"
+      },
+      "bindings": {
+        "fills": "color/text/quaternary",
+        "fontSize": "font/size/secondary",
+        "fontWeight": "font/weight/meidum"
+      }
+    },
+    {
+      "id": "2029:346",
+      "parent": "2029:354",
+      "type": "INSTANCE",
+      "name": "搜索",
+      "x": 212,
+      "y": 10,
+      "width": 16,
+      "height": 16,
+      "visibleFills": []
+    },
+    {
+      "id": "I2029:346;2029:349",
+      "parent": "2029:346",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 2.14,
+      "y": 1.833,
+      "width": 10.718,
+      "height": 10.718,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 0.4,
+            "token": "boder/primary"
+          }
+        ]
+      },
+      "bindings": {
+        "strokes": "boder/primary"
+      }
+    },
+    {
+      "id": "I2029:346;2029:350",
+      "parent": "2029:346",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 11.158,
+      "y": 11.139,
+      "width": 3.036,
+      "height": 3.028,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 0.4,
+            "token": "boder/primary"
+          }
+        ]
+      },
+      "bindings": {
+        "strokes": "boder/primary"
+      }
+    },
+    {
+      "id": "2029:451",
+      "parent": "2029:422",
+      "type": "COMPONENT",
+      "name": "状态=press, 类型=搜索",
+      "x": 288,
+      "y": 91.5,
+      "width": 240,
+      "height": 36,
+      "layout": {
+        "direction": "HORIZONTAL",
+        "primaryAxisAlign": "SPACE_BETWEEN",
+        "counterAxisAlign": "CENTER",
+        "gap": 12,
+        "paddingTop": 0,
+        "paddingRight": 12,
+        "paddingBottom": 0,
+        "paddingLeft": 12
+      },
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 0.07,
+          "token": "color/fill/primary"
+        }
+      ],
+      "visibleStroke": {
+        "width": 1,
+        "align": "INSIDE",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FE8812",
+            "alpha": 1,
+            "token": "color/other/main"
+          }
+        ]
+      },
+      "bindings": {
+        "fills": "color/fill/primary",
+        "strokes": "color/other/main"
+      },
+      "url": "https://www.figma.com/design/AE5JoL7Rvkjttf7UTWdGZS/DesignSystem?node-id=2029-451",
+      "suggestedBindings": {
+        "paddingRight": "Spacing/spacing-12",
+        "paddingLeft": "Spacing/spacing-12"
+      }
+    },
+    {
+      "id": "2029:452",
+      "parent": "2029:451",
+      "type": "TEXT",
+      "name": "请输入",
+      "x": 12,
+      "y": 8,
+      "width": 42,
+      "height": 20,
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 0.4,
+          "token": "color/text/quaternary"
+        }
+      ],
+      "text": {
+        "content": "请输入",
+        "family": "Alibaba PuHuiTi 3.0",
+        "style": "55 Regular L3",
+        "size": 14,
+        "weight": 400,
+        "lineHeight": "AUTO",
+        "lineHeightUnit": "AUTO",
+        "align": "LEFT",
+        "letterSpacing": 0,
+        "letterSpacingUnit": "PERCENT"
+      },
+      "bindings": {
+        "fills": "color/text/quaternary",
+        "fontSize": "font/size/secondary",
+        "fontWeight": "font/weight/meidum"
+      }
+    },
+    {
+      "id": "2029:453",
+      "parent": "2029:451",
+      "type": "INSTANCE",
+      "name": "搜索",
+      "x": 212,
+      "y": 10,
+      "width": 16,
+      "height": 16,
+      "visibleFills": []
+    },
+    {
+      "id": "I2029:453;2029:349",
+      "parent": "2029:453",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 2.14,
+      "y": 1.833,
+      "width": 10.718,
+      "height": 10.718,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 0.8,
+            "token": "boder/press"
+          }
+        ]
+      },
+      "bindings": {
+        "strokes": "boder/press"
+      }
+    },
+    {
+      "id": "I2029:453;2029:350",
+      "parent": "2029:453",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 11.158,
+      "y": 11.139,
+      "width": 3.036,
+      "height": 3.028,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 0.8,
+            "token": "boder/press"
+          }
+        ]
+      },
+      "bindings": {
+        "strokes": "boder/press"
+      }
+    },
+    {
+      "id": "7195:8514",
+      "parent": "2029:422",
+      "type": "COMPONENT",
+      "name": "状态=hover, 类型=搜索",
+      "x": 288,
+      "y": 157,
+      "width": 240,
+      "height": 36,
+      "layout": {
+        "direction": "HORIZONTAL",
+        "primaryAxisAlign": "SPACE_BETWEEN",
+        "counterAxisAlign": "CENTER",
+        "gap": 12,
+        "paddingTop": 0,
+        "paddingRight": 12,
+        "paddingBottom": 0,
+        "paddingLeft": 12
+      },
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 0.07,
+          "token": "color/fill/primary"
+        }
+      ],
+      "visibleStroke": {
+        "width": 1,
+        "align": "INSIDE",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 0.4,
+            "token": "boder/primary"
+          }
+        ]
+      },
+      "bindings": {
+        "fills": "color/fill/primary",
+        "strokes": "boder/primary"
+      },
+      "url": "https://www.figma.com/design/AE5JoL7Rvkjttf7UTWdGZS/DesignSystem?node-id=7195-8514",
+      "suggestedBindings": {
+        "paddingRight": "Spacing/spacing-12",
+        "paddingLeft": "Spacing/spacing-12"
+      }
+    },
+    {
+      "id": "7195:8515",
+      "parent": "7195:8514",
+      "type": "TEXT",
+      "name": "请输入",
+      "x": 12,
+      "y": 8,
+      "width": 42,
+      "height": 20,
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 0.4,
+          "token": "color/text/quaternary"
+        }
+      ],
+      "text": {
+        "content": "请输入",
+        "family": "Alibaba PuHuiTi 3.0",
+        "style": "55 Regular L3",
+        "size": 14,
+        "weight": 400,
+        "lineHeight": "AUTO",
+        "lineHeightUnit": "AUTO",
+        "align": "LEFT",
+        "letterSpacing": 0,
+        "letterSpacingUnit": "PERCENT"
+      },
+      "bindings": {
+        "fills": "color/text/quaternary",
+        "fontSize": "font/size/secondary",
+        "fontWeight": "font/weight/meidum"
+      }
+    },
+    {
+      "id": "7195:8516",
+      "parent": "7195:8514",
+      "type": "INSTANCE",
+      "name": "搜索",
+      "x": 212,
+      "y": 10,
+      "width": 16,
+      "height": 16,
+      "visibleFills": []
+    },
+    {
+      "id": "I7195:8516;2029:349",
+      "parent": "7195:8516",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 2.14,
+      "y": 1.833,
+      "width": 10.718,
+      "height": 10.718,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 0.8,
+            "token": "boder/press"
+          }
+        ]
+      },
+      "bindings": {
+        "strokes": "boder/press"
+      }
+    },
+    {
+      "id": "I7195:8516;2029:350",
+      "parent": "7195:8516",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 11.158,
+      "y": 11.139,
+      "width": 3.036,
+      "height": 3.028,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 0.8,
+            "token": "boder/press"
+          }
+        ]
+      },
+      "bindings": {
+        "strokes": "boder/press"
+      }
+    },
+    {
+      "id": "2029:474",
+      "parent": "2029:422",
+      "type": "COMPONENT",
+      "name": "状态=输入完成, 类型=搜索",
+      "x": 288,
+      "y": 218,
+      "width": 240,
+      "height": 36,
+      "layout": {
+        "direction": "HORIZONTAL",
+        "primaryAxisAlign": "SPACE_BETWEEN",
+        "counterAxisAlign": "CENTER",
+        "gap": 12,
+        "paddingTop": 0,
+        "paddingRight": 12,
+        "paddingBottom": 0,
+        "paddingLeft": 12
+      },
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 0.07,
+          "token": "color/fill/primary"
+        }
+      ],
+      "visibleStroke": {
+        "width": 1,
+        "align": "INSIDE",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 0.12,
+            "token": "boder/secondary"
+          }
+        ]
+      },
+      "bindings": {
+        "fills": "color/fill/primary",
+        "strokes": "boder/secondary"
+      },
+      "url": "https://www.figma.com/design/AE5JoL7Rvkjttf7UTWdGZS/DesignSystem?node-id=2029-474",
+      "suggestedBindings": {
+        "paddingRight": "Spacing/spacing-12",
+        "paddingLeft": "Spacing/spacing-12"
+      }
+    },
+    {
+      "id": "2029:475",
+      "parent": "2029:474",
+      "type": "TEXT",
+      "name": "任务",
+      "x": 12,
+      "y": 8,
+      "width": 28,
+      "height": 20,
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 1,
+          "token": "color/text/primary"
+        }
+      ],
+      "text": {
+        "content": "任务",
+        "family": "Alibaba PuHuiTi 3.0",
+        "style": "55 Regular L3",
+        "size": 14,
+        "weight": 400,
+        "lineHeight": "AUTO",
+        "lineHeightUnit": "AUTO",
+        "align": "LEFT",
+        "letterSpacing": 0,
+        "letterSpacingUnit": "PERCENT"
+      },
+      "bindings": {
+        "fills": "color/text/primary",
+        "fontSize": "font/size/secondary",
+        "fontWeight": "font/weight/meidum"
+      }
+    },
+    {
+      "id": "2029:476",
+      "parent": "2029:474",
+      "type": "INSTANCE",
+      "name": "搜索",
+      "x": 212,
+      "y": 10,
+      "width": 16,
+      "height": 16,
+      "visibleFills": []
+    },
+    {
+      "id": "I2029:476;2029:349",
+      "parent": "2029:476",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 2.14,
+      "y": 1.833,
+      "width": 10.718,
+      "height": 10.718,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 0.4,
+            "token": "boder/primary"
+          }
+        ]
+      },
+      "bindings": {
+        "strokes": "boder/primary"
+      }
+    },
+    {
+      "id": "I2029:476;2029:350",
+      "parent": "2029:476",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 11.158,
+      "y": 11.139,
+      "width": 3.036,
+      "height": 3.028,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 0.4,
+            "token": "boder/primary"
+          }
+        ]
+      },
+      "bindings": {
+        "strokes": "boder/primary"
+      }
+    },
+    {
+      "id": "2648:3047",
+      "parent": "2029:422",
+      "type": "COMPONENT",
+      "name": "状态=错误, 类型=搜索",
+      "x": 288,
+      "y": 276,
+      "width": 240,
+      "height": 36,
+      "layout": {
+        "direction": "HORIZONTAL",
+        "primaryAxisAlign": "SPACE_BETWEEN",
+        "counterAxisAlign": "CENTER",
+        "gap": 12,
+        "paddingTop": 0,
+        "paddingRight": 12,
+        "paddingBottom": 0,
+        "paddingLeft": 12
+      },
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 0.07,
+          "token": "color/fill/primary"
+        }
+      ],
+      "visibleStroke": {
+        "width": 1,
+        "align": "INSIDE",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#EB5252",
+            "alpha": 1,
+            "token": "color/other/error"
+          }
+        ]
+      },
+      "bindings": {
+        "fills": "color/fill/primary",
+        "strokes": "color/other/error"
+      },
+      "url": "https://www.figma.com/design/AE5JoL7Rvkjttf7UTWdGZS/DesignSystem?node-id=2648-3047",
+      "suggestedBindings": {
+        "paddingRight": "Spacing/spacing-12",
+        "paddingLeft": "Spacing/spacing-12"
+      }
+    },
+    {
+      "id": "2648:3048",
+      "parent": "2648:3047",
+      "type": "TEXT",
+      "name": "请重新搜索",
+      "x": 12,
+      "y": 8,
+      "width": 70,
+      "height": 20,
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 1,
+          "token": "color/text/primary"
+        }
+      ],
+      "text": {
+        "content": "请重新搜索",
+        "family": "Alibaba PuHuiTi 3.0",
+        "style": "55 Regular L3",
+        "size": 14,
+        "weight": 400,
+        "lineHeight": "AUTO",
+        "lineHeightUnit": "AUTO",
+        "align": "LEFT",
+        "letterSpacing": 0,
+        "letterSpacingUnit": "PERCENT"
+      },
+      "bindings": {
+        "fills": "color/text/primary",
+        "fontSize": "font/size/secondary",
+        "fontWeight": "font/weight/meidum"
+      }
+    },
+    {
+      "id": "2648:3049",
+      "parent": "2648:3047",
+      "type": "INSTANCE",
+      "name": "搜索",
+      "x": 212,
+      "y": 10,
+      "width": 16,
+      "height": 16,
+      "visibleFills": []
+    },
+    {
+      "id": "I2648:3049;2029:349",
+      "parent": "2648:3049",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 2.14,
+      "y": 1.833,
+      "width": 10.718,
+      "height": 10.718,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 0.4,
+            "token": "boder/primary"
+          }
+        ]
+      },
+      "bindings": {
+        "strokes": "boder/primary"
+      }
+    },
+    {
+      "id": "I2648:3049;2029:350",
+      "parent": "2648:3049",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 11.158,
+      "y": 11.139,
+      "width": 3.036,
+      "height": 3.028,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 0.4,
+            "token": "boder/primary"
+          }
+        ]
+      },
+      "bindings": {
+        "strokes": "boder/primary"
+      }
+    },
+    {
+      "id": "7195:8493",
+      "parent": "2029:422",
+      "type": "COMPONENT",
+      "name": "状态=不可选择, 类型=搜索",
+      "x": 288,
+      "y": 336.5,
+      "width": 240,
+      "height": 36,
+      "layout": {
+        "direction": "HORIZONTAL",
+        "primaryAxisAlign": "MIN",
+        "counterAxisAlign": "CENTER",
+        "gap": 12,
+        "paddingTop": 0,
+        "paddingRight": 12,
+        "paddingBottom": 0,
+        "paddingLeft": 12
+      },
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 0.07,
+          "token": "color/fill/primary"
+        }
+      ],
+      "bindings": {
+        "fills": "color/fill/primary",
+        "strokes": "color/other/error"
+      },
+      "url": "https://www.figma.com/design/AE5JoL7Rvkjttf7UTWdGZS/DesignSystem?node-id=7195-8493",
+      "suggestedBindings": {
+        "itemSpacing": "Spacing/spacing-12",
+        "paddingRight": "Spacing/spacing-12",
+        "paddingLeft": "Spacing/spacing-12"
+      }
+    },
+    {
+      "id": "7195:8494",
+      "parent": "7195:8493",
+      "type": "TEXT",
+      "name": "请重新搜索",
+      "x": 12,
+      "y": 8,
+      "width": 70,
+      "height": 20,
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 0.6,
+          "token": "color/text/tertiary"
+        }
+      ],
+      "text": {
+        "content": "请重新搜索",
+        "family": "Alibaba PuHuiTi 3.0",
+        "style": "55 Regular L3",
+        "size": 14,
+        "weight": 400,
+        "lineHeight": "AUTO",
+        "lineHeightUnit": "AUTO",
+        "align": "LEFT",
+        "letterSpacing": 0,
+        "letterSpacingUnit": "PERCENT"
+      },
+      "bindings": {
+        "fills": "color/text/tertiary",
+        "fontSize": "font/size/secondary",
+        "fontWeight": "font/weight/meidum"
+      }
+    },
+    {
+      "id": "2029:421",
+      "parent": "2029:422",
+      "type": "COMPONENT",
+      "name": "状态=默认, 类型=日期",
+      "x": 560.75,
+      "y": 26,
+      "width": 240,
+      "height": 36,
+      "layout": {
+        "direction": "HORIZONTAL",
+        "primaryAxisAlign": "SPACE_BETWEEN",
+        "counterAxisAlign": "CENTER",
+        "gap": 12,
+        "paddingTop": 0,
+        "paddingRight": 12,
+        "paddingBottom": 0,
+        "paddingLeft": 12
+      },
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 0.07,
+          "token": "color/fill/primary"
+        }
+      ],
+      "visibleStroke": {
+        "width": 1,
+        "align": "INSIDE",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 0.12,
+            "token": "boder/secondary"
+          }
+        ]
+      },
+      "bindings": {
+        "fills": "color/fill/primary",
+        "strokes": "boder/secondary"
+      },
+      "url": "https://www.figma.com/design/AE5JoL7Rvkjttf7UTWdGZS/DesignSystem?node-id=2029-421",
+      "suggestedBindings": {
+        "paddingRight": "Spacing/spacing-12",
+        "paddingLeft": "Spacing/spacing-12"
+      }
+    },
+    {
+      "id": "2029:411",
+      "parent": "2029:421",
+      "type": "TEXT",
+      "name": "请选择",
+      "x": 12,
+      "y": 8,
+      "width": 42,
+      "height": 20,
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 0.4,
+          "token": "color/text/quaternary"
+        }
+      ],
+      "text": {
+        "content": "请选择",
+        "family": "Alibaba PuHuiTi 3.0",
+        "style": "55 Regular L3",
+        "size": 14,
+        "weight": 400,
+        "lineHeight": "AUTO",
+        "lineHeightUnit": "AUTO",
+        "align": "LEFT",
+        "letterSpacing": 0,
+        "letterSpacingUnit": "PERCENT"
+      },
+      "bindings": {
+        "fills": "color/text/quaternary",
+        "fontSize": "font/size/secondary",
+        "fontWeight": "font/weight/meidum"
+      }
+    },
+    {
+      "id": "2029:412",
+      "parent": "2029:421",
+      "type": "INSTANCE",
+      "name": "日历",
+      "x": 212,
+      "y": 10,
+      "width": 16,
+      "height": 16,
+      "visibleFills": []
+    },
+    {
+      "id": "I2029:412;2029:397",
+      "parent": "2029:412",
+      "type": "GROUP",
+      "name": "Group 8",
+      "x": 2,
+      "y": 1.785,
+      "width": 12,
+      "height": 12.429
+    },
+    {
+      "id": "I2029:412;2029:398",
+      "parent": "I2029:412;2029:397",
+      "type": "RECTANGLE",
+      "name": "Rectangle 7",
+      "x": 2,
+      "y": 1.785,
+      "width": 12,
+      "height": 12.429,
+      "visibleStroke": {
+        "width": 1,
+        "align": "INSIDE",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 0.4,
+            "token": "boder/primary"
+          }
+        ]
+      },
+      "bindings": {
+        "strokes": "boder/primary"
+      }
+    },
+    {
+      "id": "I2029:412;2029:399",
+      "parent": "I2029:412;2029:397",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 5,
+      "y": 4.035,
+      "width": 1.5,
+      "height": 0,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 0.4,
+            "token": "boder/primary"
+          }
+        ]
+      },
+      "bindings": {
+        "strokes": "boder/primary"
+      }
+    },
+    {
+      "id": "I2029:412;2029:400",
+      "parent": "I2029:412;2029:397",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 2.75,
+      "y": 5.535,
+      "width": 10.5,
+      "height": 0,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 0.4,
+            "token": "boder/primary"
+          }
+        ]
+      },
+      "bindings": {
+        "strokes": "boder/primary"
+      }
+    },
+    {
+      "id": "I2029:412;2029:401",
+      "parent": "I2029:412;2029:397",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 9.5,
+      "y": 4.035,
+      "width": 1.5,
+      "height": 0,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 0.4,
+            "token": "boder/primary"
+          }
+        ]
+      },
+      "bindings": {
+        "strokes": "boder/primary"
+      }
+    },
+    {
+      "id": "I2029:412;2029:402",
+      "parent": "I2029:412;2029:397",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 7.007,
+      "y": 8.348,
+      "width": 1.201,
+      "height": 3.375,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 0.4,
+            "token": "boder/primary"
+          }
+        ]
+      },
+      "bindings": {
+        "strokes": "boder/primary"
+      }
+    },
+    {
+      "id": "2029:456",
+      "parent": "2029:422",
+      "type": "COMPONENT",
+      "name": "状态=press, 类型=日期",
+      "x": 560.75,
+      "y": 91.5,
+      "width": 240,
+      "height": 36,
+      "layout": {
+        "direction": "HORIZONTAL",
+        "primaryAxisAlign": "SPACE_BETWEEN",
+        "counterAxisAlign": "CENTER",
+        "gap": 12,
+        "paddingTop": 0,
+        "paddingRight": 12,
+        "paddingBottom": 0,
+        "paddingLeft": 12
+      },
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 0.07,
+          "token": "color/fill/primary"
+        }
+      ],
+      "visibleStroke": {
+        "width": 1,
+        "align": "INSIDE",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FE8812",
+            "alpha": 1,
+            "token": "color/other/main"
+          }
+        ]
+      },
+      "bindings": {
+        "fills": "color/fill/primary",
+        "strokes": "color/other/main"
+      },
+      "url": "https://www.figma.com/design/AE5JoL7Rvkjttf7UTWdGZS/DesignSystem?node-id=2029-456",
+      "suggestedBindings": {
+        "paddingRight": "Spacing/spacing-12",
+        "paddingLeft": "Spacing/spacing-12"
+      }
+    },
+    {
+      "id": "2029:457",
+      "parent": "2029:456",
+      "type": "TEXT",
+      "name": "请选择",
+      "x": 12,
+      "y": 8,
+      "width": 42,
+      "height": 20,
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 0.4,
+          "token": "color/text/quaternary"
+        }
+      ],
+      "text": {
+        "content": "请选择",
+        "family": "Alibaba PuHuiTi 3.0",
+        "style": "55 Regular L3",
+        "size": 14,
+        "weight": 400,
+        "lineHeight": "AUTO",
+        "lineHeightUnit": "AUTO",
+        "align": "LEFT",
+        "letterSpacing": 0,
+        "letterSpacingUnit": "PERCENT"
+      },
+      "bindings": {
+        "fills": "color/text/quaternary",
+        "fontSize": "font/size/secondary",
+        "fontWeight": "font/weight/meidum"
+      }
+    },
+    {
+      "id": "2029:458",
+      "parent": "2029:456",
+      "type": "INSTANCE",
+      "name": "日历",
+      "x": 212,
+      "y": 10,
+      "width": 16,
+      "height": 16,
+      "visibleFills": []
+    },
+    {
+      "id": "I2029:458;2029:397",
+      "parent": "2029:458",
+      "type": "GROUP",
+      "name": "Group 8",
+      "x": 2,
+      "y": 1.785,
+      "width": 12,
+      "height": 12.429
+    },
+    {
+      "id": "I2029:458;2029:398",
+      "parent": "I2029:458;2029:397",
+      "type": "RECTANGLE",
+      "name": "Rectangle 7",
+      "x": 2,
+      "y": 1.785,
+      "width": 12,
+      "height": 12.429,
+      "visibleStroke": {
+        "width": 1,
+        "align": "INSIDE",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 0.8,
+            "token": "boder/press"
+          }
+        ]
+      },
+      "bindings": {
+        "strokes": "boder/press"
+      }
+    },
+    {
+      "id": "I2029:458;2029:399",
+      "parent": "I2029:458;2029:397",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 5,
+      "y": 4.035,
+      "width": 1.5,
+      "height": 0,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 0.8,
+            "token": "boder/press"
+          }
+        ]
+      },
+      "bindings": {
+        "strokes": "boder/press"
+      }
+    },
+    {
+      "id": "I2029:458;2029:400",
+      "parent": "I2029:458;2029:397",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 2.75,
+      "y": 5.535,
+      "width": 10.5,
+      "height": 0,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 0.8,
+            "token": "boder/press"
+          }
+        ]
+      },
+      "bindings": {
+        "strokes": "boder/press"
+      }
+    },
+    {
+      "id": "I2029:458;2029:401",
+      "parent": "I2029:458;2029:397",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 9.5,
+      "y": 4.035,
+      "width": 1.5,
+      "height": 0,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 0.8,
+            "token": "boder/press"
+          }
+        ]
+      },
+      "bindings": {
+        "strokes": "boder/press"
+      }
+    },
+    {
+      "id": "I2029:458;2029:402",
+      "parent": "I2029:458;2029:397",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 7.007,
+      "y": 8.348,
+      "width": 1.201,
+      "height": 3.375,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 0.8,
+            "token": "boder/press"
+          }
+        ]
+      },
+      "bindings": {
+        "strokes": "boder/press"
+      }
+    },
+    {
+      "id": "7195:8519",
+      "parent": "2029:422",
+      "type": "COMPONENT",
+      "name": "状态=hover, 类型=日期",
+      "x": 560.75,
+      "y": 157,
+      "width": 240,
+      "height": 36,
+      "layout": {
+        "direction": "HORIZONTAL",
+        "primaryAxisAlign": "SPACE_BETWEEN",
+        "counterAxisAlign": "CENTER",
+        "gap": 12,
+        "paddingTop": 0,
+        "paddingRight": 12,
+        "paddingBottom": 0,
+        "paddingLeft": 12
+      },
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 0.07,
+          "token": "color/fill/primary"
+        }
+      ],
+      "visibleStroke": {
+        "width": 1,
+        "align": "INSIDE",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 0.4,
+            "token": "boder/primary"
+          }
+        ]
+      },
+      "bindings": {
+        "fills": "color/fill/primary",
+        "strokes": "boder/primary"
+      },
+      "url": "https://www.figma.com/design/AE5JoL7Rvkjttf7UTWdGZS/DesignSystem?node-id=7195-8519",
+      "suggestedBindings": {
+        "paddingRight": "Spacing/spacing-12",
+        "paddingLeft": "Spacing/spacing-12"
+      }
+    },
+    {
+      "id": "7195:8520",
+      "parent": "7195:8519",
+      "type": "TEXT",
+      "name": "请选择",
+      "x": 12,
+      "y": 8,
+      "width": 42,
+      "height": 20,
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 0.4,
+          "token": "color/text/quaternary"
+        }
+      ],
+      "text": {
+        "content": "请选择",
+        "family": "Alibaba PuHuiTi 3.0",
+        "style": "55 Regular L3",
+        "size": 14,
+        "weight": 400,
+        "lineHeight": "AUTO",
+        "lineHeightUnit": "AUTO",
+        "align": "LEFT",
+        "letterSpacing": 0,
+        "letterSpacingUnit": "PERCENT"
+      },
+      "bindings": {
+        "fills": "color/text/quaternary",
+        "fontSize": "font/size/secondary",
+        "fontWeight": "font/weight/meidum"
+      }
+    },
+    {
+      "id": "7195:8521",
+      "parent": "7195:8519",
+      "type": "INSTANCE",
+      "name": "日历",
+      "x": 212,
+      "y": 10,
+      "width": 16,
+      "height": 16,
+      "visibleFills": []
+    },
+    {
+      "id": "I7195:8521;2029:397",
+      "parent": "7195:8521",
+      "type": "GROUP",
+      "name": "Group 8",
+      "x": 2,
+      "y": 1.785,
+      "width": 12,
+      "height": 12.429
+    },
+    {
+      "id": "I7195:8521;2029:398",
+      "parent": "I7195:8521;2029:397",
+      "type": "RECTANGLE",
+      "name": "Rectangle 7",
+      "x": 2,
+      "y": 1.785,
+      "width": 12,
+      "height": 12.429,
+      "visibleStroke": {
+        "width": 1,
+        "align": "INSIDE",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 0.8,
+            "token": "boder/press"
+          }
+        ]
+      },
+      "bindings": {
+        "strokes": "boder/press"
+      }
+    },
+    {
+      "id": "I7195:8521;2029:399",
+      "parent": "I7195:8521;2029:397",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 5,
+      "y": 4.035,
+      "width": 1.5,
+      "height": 0,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 0.8,
+            "token": "boder/press"
+          }
+        ]
+      },
+      "bindings": {
+        "strokes": "boder/press"
+      }
+    },
+    {
+      "id": "I7195:8521;2029:400",
+      "parent": "I7195:8521;2029:397",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 2.75,
+      "y": 5.535,
+      "width": 10.5,
+      "height": 0,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 0.8,
+            "token": "boder/press"
+          }
+        ]
+      },
+      "bindings": {
+        "strokes": "boder/press"
+      }
+    },
+    {
+      "id": "I7195:8521;2029:401",
+      "parent": "I7195:8521;2029:397",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 9.5,
+      "y": 4.035,
+      "width": 1.5,
+      "height": 0,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 0.8,
+            "token": "boder/press"
+          }
+        ]
+      },
+      "bindings": {
+        "strokes": "boder/press"
+      }
+    },
+    {
+      "id": "I7195:8521;2029:402",
+      "parent": "I7195:8521;2029:397",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 7.007,
+      "y": 8.348,
+      "width": 1.201,
+      "height": 3.375,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 0.8,
+            "token": "boder/press"
+          }
+        ]
+      },
+      "bindings": {
+        "strokes": "boder/press"
+      }
+    },
+    {
+      "id": "2029:479",
+      "parent": "2029:422",
+      "type": "COMPONENT",
+      "name": "状态=输入完成, 类型=日期",
+      "x": 560.75,
+      "y": 218,
+      "width": 240,
+      "height": 36,
+      "layout": {
+        "direction": "HORIZONTAL",
+        "primaryAxisAlign": "SPACE_BETWEEN",
+        "counterAxisAlign": "CENTER",
+        "gap": 12,
+        "paddingTop": 0,
+        "paddingRight": 12,
+        "paddingBottom": 0,
+        "paddingLeft": 12
+      },
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 0.07,
+          "token": "color/fill/primary"
+        }
+      ],
+      "visibleStroke": {
+        "width": 1,
+        "align": "INSIDE",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 0.12,
+            "token": "boder/secondary"
+          }
+        ]
+      },
+      "bindings": {
+        "fills": "color/fill/primary",
+        "strokes": "boder/secondary"
+      },
+      "url": "https://www.figma.com/design/AE5JoL7Rvkjttf7UTWdGZS/DesignSystem?node-id=2029-479",
+      "suggestedBindings": {
+        "paddingRight": "Spacing/spacing-12",
+        "paddingLeft": "Spacing/spacing-12"
+      }
+    },
+    {
+      "id": "2029:480",
+      "parent": "2029:479",
+      "type": "TEXT",
+      "name": "2026-12-24",
+      "x": 12,
+      "y": 8,
+      "width": 74,
+      "height": 20,
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 1,
+          "token": "color/text/primary"
+        }
+      ],
+      "text": {
+        "content": "2026-12-24",
+        "family": "Alibaba PuHuiTi 3.0",
+        "style": "55 Regular L3",
+        "size": 14,
+        "weight": 400,
+        "lineHeight": "AUTO",
+        "lineHeightUnit": "AUTO",
+        "align": "LEFT",
+        "letterSpacing": 0,
+        "letterSpacingUnit": "PERCENT"
+      },
+      "bindings": {
+        "fills": "color/text/primary",
+        "fontSize": "font/size/secondary",
+        "fontWeight": "font/weight/meidum"
+      }
+    },
+    {
+      "id": "2029:481",
+      "parent": "2029:479",
+      "type": "INSTANCE",
+      "name": "日历",
+      "x": 212,
+      "y": 10,
+      "width": 16,
+      "height": 16,
+      "visibleFills": []
+    },
+    {
+      "id": "I2029:481;2029:397",
+      "parent": "2029:481",
+      "type": "GROUP",
+      "name": "Group 8",
+      "x": 2,
+      "y": 1.785,
+      "width": 12,
+      "height": 12.429
+    },
+    {
+      "id": "I2029:481;2029:398",
+      "parent": "I2029:481;2029:397",
+      "type": "RECTANGLE",
+      "name": "Rectangle 7",
+      "x": 2,
+      "y": 1.785,
+      "width": 12,
+      "height": 12.429,
+      "visibleStroke": {
+        "width": 1,
+        "align": "INSIDE",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 0.4,
+            "token": "boder/primary"
+          }
+        ]
+      },
+      "bindings": {
+        "strokes": "boder/primary"
+      }
+    },
+    {
+      "id": "I2029:481;2029:399",
+      "parent": "I2029:481;2029:397",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 5,
+      "y": 4.035,
+      "width": 1.5,
+      "height": 0,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 0.4,
+            "token": "boder/primary"
+          }
+        ]
+      },
+      "bindings": {
+        "strokes": "boder/primary"
+      }
+    },
+    {
+      "id": "I2029:481;2029:400",
+      "parent": "I2029:481;2029:397",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 2.75,
+      "y": 5.535,
+      "width": 10.5,
+      "height": 0,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 0.4,
+            "token": "boder/primary"
+          }
+        ]
+      },
+      "bindings": {
+        "strokes": "boder/primary"
+      }
+    },
+    {
+      "id": "I2029:481;2029:401",
+      "parent": "I2029:481;2029:397",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 9.5,
+      "y": 4.035,
+      "width": 1.5,
+      "height": 0,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 0.4,
+            "token": "boder/primary"
+          }
+        ]
+      },
+      "bindings": {
+        "strokes": "boder/primary"
+      }
+    },
+    {
+      "id": "I2029:481;2029:402",
+      "parent": "I2029:481;2029:397",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 7.007,
+      "y": 8.348,
+      "width": 1.201,
+      "height": 3.375,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 0.4,
+            "token": "boder/primary"
+          }
+        ]
+      },
+      "bindings": {
+        "strokes": "boder/primary"
+      }
+    },
+    {
+      "id": "2648:3052",
+      "parent": "2029:422",
+      "type": "COMPONENT",
+      "name": "状态=错误, 类型=日期",
+      "x": 560.75,
+      "y": 276,
+      "width": 240,
+      "height": 36,
+      "layout": {
+        "direction": "HORIZONTAL",
+        "primaryAxisAlign": "SPACE_BETWEEN",
+        "counterAxisAlign": "CENTER",
+        "gap": 12,
+        "paddingTop": 0,
+        "paddingRight": 12,
+        "paddingBottom": 0,
+        "paddingLeft": 12
+      },
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 0.07,
+          "token": "color/fill/primary"
+        }
+      ],
+      "visibleStroke": {
+        "width": 1,
+        "align": "INSIDE",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#EB5252",
+            "alpha": 1,
+            "token": "color/other/error"
+          }
+        ]
+      },
+      "bindings": {
+        "fills": "color/fill/primary",
+        "strokes": "color/other/error"
+      },
+      "url": "https://www.figma.com/design/AE5JoL7Rvkjttf7UTWdGZS/DesignSystem?node-id=2648-3052",
+      "suggestedBindings": {
+        "paddingRight": "Spacing/spacing-12",
+        "paddingLeft": "Spacing/spacing-12"
+      }
+    },
+    {
+      "id": "2648:3053",
+      "parent": "2648:3052",
+      "type": "TEXT",
+      "name": "请重新选择",
+      "x": 12,
+      "y": 8,
+      "width": 70,
+      "height": 20,
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 1,
+          "token": "color/text/primary"
+        }
+      ],
+      "text": {
+        "content": "请重新选择",
+        "family": "Alibaba PuHuiTi 3.0",
+        "style": "55 Regular L3",
+        "size": 14,
+        "weight": 400,
+        "lineHeight": "AUTO",
+        "lineHeightUnit": "AUTO",
+        "align": "LEFT",
+        "letterSpacing": 0,
+        "letterSpacingUnit": "PERCENT"
+      },
+      "bindings": {
+        "fills": "color/text/primary",
+        "fontSize": "font/size/secondary",
+        "fontWeight": "font/weight/meidum"
+      }
+    },
+    {
+      "id": "2648:3054",
+      "parent": "2648:3052",
+      "type": "INSTANCE",
+      "name": "日历",
+      "x": 212,
+      "y": 10,
+      "width": 16,
+      "height": 16,
+      "visibleFills": []
+    },
+    {
+      "id": "I2648:3054;2029:397",
+      "parent": "2648:3054",
+      "type": "GROUP",
+      "name": "Group 8",
+      "x": 2,
+      "y": 1.785,
+      "width": 12,
+      "height": 12.429
+    },
+    {
+      "id": "I2648:3054;2029:398",
+      "parent": "I2648:3054;2029:397",
+      "type": "RECTANGLE",
+      "name": "Rectangle 7",
+      "x": 2,
+      "y": 1.785,
+      "width": 12,
+      "height": 12.429,
+      "visibleStroke": {
+        "width": 1,
+        "align": "INSIDE",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 0.4,
+            "token": "boder/primary"
+          }
+        ]
+      },
+      "bindings": {
+        "strokes": "boder/primary"
+      }
+    },
+    {
+      "id": "I2648:3054;2029:399",
+      "parent": "I2648:3054;2029:397",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 5,
+      "y": 4.035,
+      "width": 1.5,
+      "height": 0,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 0.4,
+            "token": "boder/primary"
+          }
+        ]
+      },
+      "bindings": {
+        "strokes": "boder/primary"
+      }
+    },
+    {
+      "id": "I2648:3054;2029:400",
+      "parent": "I2648:3054;2029:397",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 2.75,
+      "y": 5.535,
+      "width": 10.5,
+      "height": 0,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 0.4,
+            "token": "boder/primary"
+          }
+        ]
+      },
+      "bindings": {
+        "strokes": "boder/primary"
+      }
+    },
+    {
+      "id": "I2648:3054;2029:401",
+      "parent": "I2648:3054;2029:397",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 9.5,
+      "y": 4.035,
+      "width": 1.5,
+      "height": 0,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 0.4,
+            "token": "boder/primary"
+          }
+        ]
+      },
+      "bindings": {
+        "strokes": "boder/primary"
+      }
+    },
+    {
+      "id": "I2648:3054;2029:402",
+      "parent": "I2648:3054;2029:397",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 7.007,
+      "y": 8.348,
+      "width": 1.201,
+      "height": 3.375,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 0.4,
+            "token": "boder/primary"
+          }
+        ]
+      },
+      "bindings": {
+        "strokes": "boder/primary"
+      }
+    },
+    {
+      "id": "7195:8501",
+      "parent": "2029:422",
+      "type": "COMPONENT",
+      "name": "状态=不可选择, 类型=日期",
+      "x": 560.75,
+      "y": 336.5,
+      "width": 240,
+      "height": 36,
+      "layout": {
+        "direction": "HORIZONTAL",
+        "primaryAxisAlign": "MIN",
+        "counterAxisAlign": "CENTER",
+        "gap": 12,
+        "paddingTop": 0,
+        "paddingRight": 12,
+        "paddingBottom": 0,
+        "paddingLeft": 12
+      },
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 0.07,
+          "token": "color/fill/primary"
+        }
+      ],
+      "bindings": {
+        "fills": "color/fill/primary"
+      },
+      "url": "https://www.figma.com/design/AE5JoL7Rvkjttf7UTWdGZS/DesignSystem?node-id=7195-8501",
+      "suggestedBindings": {
+        "itemSpacing": "Spacing/spacing-12",
+        "paddingRight": "Spacing/spacing-12",
+        "paddingLeft": "Spacing/spacing-12"
+      }
+    },
+    {
+      "id": "7195:8502",
+      "parent": "7195:8501",
+      "type": "TEXT",
+      "name": "请重新选择",
+      "x": 12,
+      "y": 8,
+      "width": 70,
+      "height": 20,
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 0.6,
+          "token": "color/text/tertiary"
+        }
+      ],
+      "text": {
+        "content": "请重新选择",
+        "family": "Alibaba PuHuiTi 3.0",
+        "style": "55 Regular L3",
+        "size": 14,
+        "weight": 400,
+        "lineHeight": "AUTO",
+        "lineHeightUnit": "AUTO",
+        "align": "LEFT",
+        "letterSpacing": 0,
+        "letterSpacingUnit": "PERCENT"
+      },
+      "bindings": {
+        "fills": "color/text/tertiary",
+        "fontSize": "font/size/secondary",
+        "fontWeight": "font/weight/meidum"
+      }
+    }
+  ],
+  "bindingSummary": {
+    "originalProperties": 129,
+    "inferredExact": 39,
+    "inferredFullRadius": 0,
+    "inferredWithPaintAlpha": 0
+  }
+}

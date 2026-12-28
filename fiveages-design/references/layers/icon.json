@@ -1,0 +1,6166 @@
+{
+  "title": "图标与选择控件",
+  "page": "Icon",
+  "pageId": "290:546",
+  "frame": "图标",
+  "frameId": "11001:11948",
+  "figma": "https://www.figma.com/design/AE5JoL7Rvkjttf7UTWdGZS/DesignSystem?node-id=11001-11948",
+  "image": "../../assets/examples/icon.png",
+  "units": "px",
+  "layers": [
+    {
+      "id": "11001:11948",
+      "parent": "290:546",
+      "type": "FRAME",
+      "name": "图标",
+      "x": 0,
+      "y": 0,
+      "width": 414,
+      "height": 989,
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#000000",
+          "alpha": 1
+        }
+      ]
+    },
+    {
+      "id": "290:555",
+      "parent": "11001:11948",
+      "type": "COMPONENT_SET",
+      "name": "下拉",
+      "x": 12,
+      "y": 11,
+      "width": 78,
+      "height": 76,
+      "radius": 5,
+      "visibleStroke": {
+        "width": 1,
+        "align": "INSIDE",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#8A38F5",
+            "alpha": 1
+          }
+        ]
+      },
+      "url": "https://www.figma.com/design/AE5JoL7Rvkjttf7UTWdGZS/DesignSystem?node-id=290-555"
+    },
+    {
+      "id": "290:554",
+      "parent": "290:555",
+      "type": "COMPONENT",
+      "name": "方向=下",
+      "x": 17,
+      "y": 20,
+      "width": 16,
+      "height": 16,
+      "url": "https://www.figma.com/design/AE5JoL7Rvkjttf7UTWdGZS/DesignSystem?node-id=290-554"
+    },
+    {
+      "id": "295:756",
+      "parent": "290:554",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 3.5,
+      "y": 10.333,
+      "width": 4.667,
+      "height": 9.333,
+      "rotation": 90,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "290:556",
+      "parent": "290:555",
+      "type": "COMPONENT",
+      "name": "方向=上",
+      "x": 45,
+      "y": 20,
+      "width": 16,
+      "height": 16,
+      "url": "https://www.figma.com/design/AE5JoL7Rvkjttf7UTWdGZS/DesignSystem?node-id=290-556"
+    },
+    {
+      "id": "295:754",
+      "parent": "290:556",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 12.833,
+      "y": 5.667,
+      "width": 4.667,
+      "height": 9.333,
+      "rotation": -90,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "290:558",
+      "parent": "290:555",
+      "type": "COMPONENT",
+      "name": "方向=左",
+      "x": 17,
+      "y": 40,
+      "width": 16,
+      "height": 16,
+      "url": "https://www.figma.com/design/AE5JoL7Rvkjttf7UTWdGZS/DesignSystem?node-id=290-558"
+    },
+    {
+      "id": "295:748",
+      "parent": "290:558",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 5.833,
+      "y": 3.333,
+      "width": 4.667,
+      "height": 9.333,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "290:562",
+      "parent": "290:555",
+      "type": "COMPONENT",
+      "name": "方向=右",
+      "x": 45,
+      "y": 40,
+      "width": 16,
+      "height": 16,
+      "url": "https://www.figma.com/design/AE5JoL7Rvkjttf7UTWdGZS/DesignSystem?node-id=290-562"
+    },
+    {
+      "id": "295:752",
+      "parent": "290:562",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 10.5,
+      "y": 3.333,
+      "width": 4.667,
+      "height": 9.333,
+      "rotation": -180,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "290:584",
+      "parent": "11001:11948",
+      "type": "COMPONENT_SET",
+      "name": "显示",
+      "x": 11,
+      "y": 102,
+      "width": 79,
+      "height": 44,
+      "radius": 5,
+      "visibleStroke": {
+        "width": 1,
+        "align": "INSIDE",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#8A38F5",
+            "alpha": 1
+          }
+        ]
+      },
+      "url": "https://www.figma.com/design/AE5JoL7Rvkjttf7UTWdGZS/DesignSystem?node-id=290-584"
+    },
+    {
+      "id": "290:582",
+      "parent": "290:584",
+      "type": "COMPONENT",
+      "name": "Property 1=安全",
+      "x": 20,
+      "y": 20,
+      "width": 4,
+      "height": 4,
+      "visibleFills": [],
+      "url": "https://www.figma.com/design/AE5JoL7Rvkjttf7UTWdGZS/DesignSystem?node-id=290-582"
+    },
+    {
+      "id": "290:572",
+      "parent": "290:582",
+      "type": "ELLIPSE",
+      "name": "Ellipse 1",
+      "x": 0,
+      "y": 0,
+      "width": 4,
+      "height": 4,
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#9FEEBC",
+          "alpha": 1,
+          "token": "base/green/300"
+        }
+      ],
+      "bindings": {
+        "fills": "base/green/300"
+      }
+    },
+    {
+      "id": "290:583",
+      "parent": "290:584",
+      "type": "COMPONENT",
+      "name": "Property 1=报警",
+      "x": 32,
+      "y": 20,
+      "width": 4,
+      "height": 4,
+      "visibleFills": [],
+      "url": "https://www.figma.com/design/AE5JoL7Rvkjttf7UTWdGZS/DesignSystem?node-id=290-583"
+    },
+    {
+      "id": "290:574",
+      "parent": "290:583",
+      "type": "ELLIPSE",
+      "name": "Ellipse 2",
+      "x": 0,
+      "y": 0,
+      "width": 4,
+      "height": 4,
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#EB5252",
+          "alpha": 1
+        }
+      ],
+      "suggestedBindings": {
+        "fills": "color/other/error"
+      }
+    },
+    {
+      "id": "295:759",
+      "parent": "11001:11948",
+      "type": "COMPONENT",
+      "name": "日志",
+      "x": 19,
+      "y": 410,
+      "width": 16,
+      "height": 16,
+      "visibleFills": [],
+      "url": "https://www.figma.com/design/AE5JoL7Rvkjttf7UTWdGZS/DesignSystem?node-id=295-759"
+    },
+    {
+      "id": "295:740",
+      "parent": "295:759",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 5.933,
+      "y": 10.858,
+      "width": 3.629,
+      "height": 0,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "295:741",
+      "parent": "295:759",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 5.932,
+      "y": 8.336,
+      "width": 2.255,
+      "height": 0,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "295:742",
+      "parent": "295:759",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 3.05,
+      "y": 1.833,
+      "width": 10.233,
+      "height": 12.333,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "295:743",
+      "parent": "295:759",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 9.561,
+      "y": 2.203,
+      "width": 3.405,
+      "height": 3.564,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "295:766",
+      "parent": "11001:11948",
+      "type": "COMPONENT",
+      "name": "设置",
+      "x": 46,
+      "y": 410,
+      "width": 16,
+      "height": 16,
+      "visibleFills": [],
+      "url": "https://www.figma.com/design/AE5JoL7Rvkjttf7UTWdGZS/DesignSystem?node-id=295-766"
+    },
+    {
+      "id": "295:761",
+      "parent": "295:766",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 10.067,
+      "y": 6.192,
+      "width": 3.8,
+      "height": 3.8,
+      "rotation": -90,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "295:762",
+      "parent": "295:766",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 1.5,
+      "y": 2.319,
+      "width": 13.333,
+      "height": 11.547,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "342:96",
+      "parent": "11001:11948",
+      "type": "COMPONENT_SET",
+      "name": "播放键",
+      "x": 105,
+      "y": 11,
+      "width": 56,
+      "height": 108,
+      "radius": 5,
+      "visibleStroke": {
+        "width": 1,
+        "align": "INSIDE",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#8A38F5",
+            "alpha": 1
+          }
+        ]
+      },
+      "url": "https://www.figma.com/design/AE5JoL7Rvkjttf7UTWdGZS/DesignSystem?node-id=342-96"
+    },
+    {
+      "id": "342:95",
+      "parent": "342:96",
+      "type": "COMPONENT",
+      "name": "状态=播放",
+      "x": 36,
+      "y": 20,
+      "width": 16,
+      "height": 16,
+      "rotation": -90,
+      "visibleFills": [],
+      "url": "https://www.figma.com/design/AE5JoL7Rvkjttf7UTWdGZS/DesignSystem?node-id=342-95"
+    },
+    {
+      "id": "342:94",
+      "parent": "342:95",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 2.667,
+      "y": 3.381,
+      "width": 10.667,
+      "height": 9.238,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "342:97",
+      "parent": "342:96",
+      "type": "COMPONENT",
+      "name": "状态=暂停",
+      "x": 36,
+      "y": 46,
+      "width": 16,
+      "height": 16,
+      "rotation": -90,
+      "visibleFills": [],
+      "url": "https://www.figma.com/design/AE5JoL7Rvkjttf7UTWdGZS/DesignSystem?node-id=342-97"
+    },
+    {
+      "id": "342:112",
+      "parent": "342:97",
+      "type": "LINE",
+      "name": "Line 1",
+      "x": 3.5,
+      "y": 12,
+      "width": 9,
+      "height": 0,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "342:113",
+      "parent": "342:97",
+      "type": "LINE",
+      "name": "Line 2",
+      "x": 3.5,
+      "y": 5,
+      "width": 9,
+      "height": 0,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "2410:3274",
+      "parent": "342:96",
+      "type": "COMPONENT",
+      "name": "状态=停止",
+      "x": 36,
+      "y": 72,
+      "width": 16,
+      "height": 16,
+      "rotation": -90,
+      "visibleFills": [],
+      "url": "https://www.figma.com/design/AE5JoL7Rvkjttf7UTWdGZS/DesignSystem?node-id=2410-3274"
+    },
+    {
+      "id": "2410:3275",
+      "parent": "2410:3274",
+      "type": "VECTOR",
+      "name": "Line 1",
+      "x": 4,
+      "y": 4,
+      "width": 8,
+      "height": 8,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "476:866",
+      "parent": "11001:11948",
+      "type": "COMPONENT_SET",
+      "name": "手掌",
+      "x": 176,
+      "y": 12,
+      "width": 56,
+      "height": 132,
+      "radius": 5,
+      "visibleStroke": {
+        "width": 1,
+        "align": "INSIDE",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#8A38F5",
+            "alpha": 1
+          }
+        ]
+      },
+      "url": "https://www.figma.com/design/AE5JoL7Rvkjttf7UTWdGZS/DesignSystem?node-id=476-866"
+    },
+    {
+      "id": "476:728",
+      "parent": "476:866",
+      "type": "COMPONENT",
+      "name": "状态=line",
+      "x": 20,
+      "y": 20,
+      "width": 16,
+      "height": 16,
+      "visibleFills": [],
+      "url": "https://www.figma.com/design/AE5JoL7Rvkjttf7UTWdGZS/DesignSystem?node-id=476-728"
+    },
+    {
+      "id": "476:726",
+      "parent": "476:728",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 1.333,
+      "y": 1.537,
+      "width": 13.082,
+      "height": 13.13,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "476:867",
+      "parent": "476:866",
+      "type": "COMPONENT",
+      "name": "状态=shape",
+      "x": 19,
+      "y": 58,
+      "width": 16,
+      "height": 16,
+      "visibleFills": [],
+      "url": "https://www.figma.com/design/AE5JoL7Rvkjttf7UTWdGZS/DesignSystem?node-id=476-867"
+    },
+    {
+      "id": "476:868",
+      "parent": "476:867",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 1.333,
+      "y": 1.537,
+      "width": 13.082,
+      "height": 13.13,
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 1
+        }
+      ],
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "fills": "color/text/primary",
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "476:869",
+      "parent": "11001:11948",
+      "type": "COMPONENT_SET",
+      "name": "选择",
+      "x": 245,
+      "y": 12,
+      "width": 56,
+      "height": 94,
+      "radius": 5,
+      "visibleStroke": {
+        "width": 1,
+        "align": "INSIDE",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#8A38F5",
+            "alpha": 1
+          }
+        ]
+      },
+      "url": "https://www.figma.com/design/AE5JoL7Rvkjttf7UTWdGZS/DesignSystem?node-id=476-869"
+    },
+    {
+      "id": "476:833",
+      "parent": "476:869",
+      "type": "COMPONENT",
+      "name": "状态=line",
+      "x": 20,
+      "y": 20,
+      "width": 16,
+      "height": 16,
+      "url": "https://www.figma.com/design/AE5JoL7Rvkjttf7UTWdGZS/DesignSystem?node-id=476-833"
+    },
+    {
+      "id": "476:831",
+      "parent": "476:833",
+      "type": "VECTOR",
+      "name": "Vector 6",
+      "x": 4.116,
+      "y": 1.5,
+      "width": 9.899,
+      "height": 13,
+      "visibleStroke": {
+        "width": 0.9285714030265808,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "476:870",
+      "parent": "476:869",
+      "type": "COMPONENT",
+      "name": "状态=shape",
+      "x": 20,
+      "y": 57,
+      "width": 16,
+      "height": 16,
+      "url": "https://www.figma.com/design/AE5JoL7Rvkjttf7UTWdGZS/DesignSystem?node-id=476-870"
+    },
+    {
+      "id": "476:871",
+      "parent": "476:870",
+      "type": "VECTOR",
+      "name": "Vector 6",
+      "x": 4.116,
+      "y": 1.5,
+      "width": 9.899,
+      "height": 13,
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 1
+        }
+      ],
+      "visibleStroke": {
+        "width": 0.9285714030265808,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "fills": "color/text/primary",
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "315:628",
+      "parent": "11001:11948",
+      "type": "COMPONENT",
+      "name": "添加",
+      "x": 19,
+      "y": 436,
+      "width": 16,
+      "height": 16,
+      "visibleFills": [],
+      "url": "https://www.figma.com/design/AE5JoL7Rvkjttf7UTWdGZS/DesignSystem?node-id=315-628"
+    },
+    {
+      "id": "315:625",
+      "parent": "315:628",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 7.998,
+      "y": 2.006,
+      "width": 0,
+      "height": 11.989,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "315:626",
+      "parent": "315:628",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 2,
+      "y": 7.999,
+      "width": 12,
+      "height": 0,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "476:724",
+      "parent": "11001:11948",
+      "type": "COMPONENT",
+      "name": "减小",
+      "x": 46,
+      "y": 436,
+      "width": 16,
+      "height": 16,
+      "visibleFills": [],
+      "url": "https://www.figma.com/design/AE5JoL7Rvkjttf7UTWdGZS/DesignSystem?node-id=476-724"
+    },
+    {
+      "id": "476:723",
+      "parent": "476:724",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 2,
+      "y": 8,
+      "width": 12,
+      "height": 0,
+      "radius": 62.681068420410156,
+      "visibleStroke": {
+        "width": 1.2792054414749146,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "477:5455",
+      "parent": "11001:11948",
+      "type": "COMPONENT",
+      "name": "复制",
+      "x": 71,
+      "y": 464,
+      "width": 16,
+      "height": 16,
+      "url": "https://www.figma.com/design/AE5JoL7Rvkjttf7UTWdGZS/DesignSystem?node-id=477-5455"
+    },
+    {
+      "id": "477:5415",
+      "parent": "477:5455",
+      "type": "GROUP",
+      "name": "Group 1",
+      "x": 1.395,
+      "y": 1.78,
+      "width": 13.209,
+      "height": 13.17
+    },
+    {
+      "id": "477:5416",
+      "parent": "477:5415",
+      "type": "VECTOR",
+      "name": "Rectangle 1",
+      "x": 4.395,
+      "y": 1.78,
+      "width": 10.209,
+      "height": 10,
+      "visibleStroke": {
+        "width": 1,
+        "align": "INSIDE",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "477:5417",
+      "parent": "477:5415",
+      "type": "RECTANGLE",
+      "name": "Rectangle 2",
+      "x": 1.395,
+      "y": 3.95,
+      "width": 11,
+      "height": 11,
+      "visibleStroke": {
+        "width": 1,
+        "align": "INSIDE",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "477:5447",
+      "parent": "11001:11948",
+      "type": "COMPONENT",
+      "name": "删除",
+      "x": 19,
+      "y": 464,
+      "width": 16,
+      "height": 16,
+      "visibleFills": [],
+      "url": "https://www.figma.com/design/AE5JoL7Rvkjttf7UTWdGZS/DesignSystem?node-id=477-5447"
+    },
+    {
+      "id": "477:5437",
+      "parent": "477:5447",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 3.5,
+      "y": 3.8,
+      "width": 9,
+      "height": 10.2,
+      "visibleStroke": {
+        "width": 0.9000000357627869,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "477:5438",
+      "parent": "477:5447",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 6.8,
+      "y": 6.8,
+      "width": 0,
+      "height": 3.9,
+      "visibleStroke": {
+        "width": 0.9000000357627869,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "477:5439",
+      "parent": "477:5447",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 9.2,
+      "y": 6.8,
+      "width": 0,
+      "height": 3.9,
+      "visibleStroke": {
+        "width": 0.9000000357627869,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "477:5440",
+      "parent": "477:5447",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 2,
+      "y": 3.8,
+      "width": 12,
+      "height": 0,
+      "visibleStroke": {
+        "width": 0.9000000357627869,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "477:5441",
+      "parent": "477:5447",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 5.6,
+      "y": 2,
+      "width": 4.8,
+      "height": 1.8,
+      "visibleStroke": {
+        "width": 0.9000000357627869,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "477:5448",
+      "parent": "11001:11948",
+      "type": "COMPONENT",
+      "name": "编辑",
+      "x": 45,
+      "y": 464,
+      "width": 16,
+      "height": 16,
+      "url": "https://www.figma.com/design/AE5JoL7Rvkjttf7UTWdGZS/DesignSystem?node-id=477-5448"
+    },
+    {
+      "id": "477:5443",
+      "parent": "477:5448",
+      "type": "GROUP",
+      "name": "Group 2",
+      "x": 1.938,
+      "y": 2.003,
+      "width": 12.258,
+      "height": 11.659
+    },
+    {
+      "id": "477:5444",
+      "parent": "477:5443",
+      "type": "VECTOR",
+      "name": "Rectangle 3",
+      "x": 1.938,
+      "y": 2.342,
+      "width": 12,
+      "height": 11.32,
+      "visibleStroke": {
+        "width": 1,
+        "align": "INSIDE",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "477:5445",
+      "parent": "477:5443",
+      "type": "VECTOR",
+      "name": "Vector 7",
+      "x": 6.925,
+      "y": 2.003,
+      "width": 7.271,
+      "height": 7.355,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "493:8674",
+      "parent": "11001:11948",
+      "type": "COMPONENT",
+      "name": "开始",
+      "x": 20.333,
+      "y": 518.402,
+      "width": 16,
+      "height": 16,
+      "visibleFills": [],
+      "url": "https://www.figma.com/design/AE5JoL7Rvkjttf7UTWdGZS/DesignSystem?node-id=493-8674"
+    },
+    {
+      "id": "493:8628",
+      "parent": "493:8674",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 1.456,
+      "y": 1.833,
+      "width": 13.422,
+      "height": 5.75,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "493:8629",
+      "parent": "493:8674",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 2.896,
+      "y": 6.773,
+      "width": 10.545,
+      "height": 7.394,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "493:8630",
+      "parent": "493:8674",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 8.167,
+      "y": 8.47,
+      "width": 0,
+      "height": 2.272,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "493:8673",
+      "parent": "11001:11948",
+      "type": "COMPONENT",
+      "name": "结束",
+      "x": 45.333,
+      "y": 518.402,
+      "width": 16,
+      "height": 16,
+      "visibleFills": [],
+      "url": "https://www.figma.com/design/AE5JoL7Rvkjttf7UTWdGZS/DesignSystem?node-id=493-8673"
+    },
+    {
+      "id": "493:8636",
+      "parent": "493:8673",
+      "type": "ELLIPSE",
+      "name": "Ellipse 3",
+      "x": 1,
+      "y": 1,
+      "width": 14,
+      "height": 14,
+      "visibleStroke": {
+        "width": 1,
+        "align": "INSIDE",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "493:8637",
+      "parent": "493:8673",
+      "type": "ELLIPSE",
+      "name": "Ellipse 4",
+      "x": 5.5,
+      "y": 5.5,
+      "width": 5,
+      "height": 5,
+      "visibleStroke": {
+        "width": 1,
+        "align": "INSIDE",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "493:8672",
+      "parent": "11001:11948",
+      "type": "COMPONENT",
+      "name": "判断",
+      "x": 70.333,
+      "y": 518.402,
+      "width": 16,
+      "height": 16,
+      "visibleFills": [],
+      "url": "https://www.figma.com/design/AE5JoL7Rvkjttf7UTWdGZS/DesignSystem?node-id=493-8672"
+    },
+    {
+      "id": "493:8643",
+      "parent": "493:8672",
+      "type": "GROUP",
+      "name": "Group 3",
+      "x": 1.752,
+      "y": 1.897,
+      "width": 13,
+      "height": 12.205
+    },
+    {
+      "id": "493:8641",
+      "parent": "493:8643",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 1.752,
+      "y": 1.897,
+      "width": 5.713,
+      "height": 5.98,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "493:8642",
+      "parent": "493:8643",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 1.752,
+      "y": 5.368,
+      "width": 13,
+      "height": 8.735,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "493:8671",
+      "parent": "11001:11948",
+      "type": "COMPONENT",
+      "name": "循环",
+      "x": 95.333,
+      "y": 518.402,
+      "width": 16,
+      "height": 16,
+      "visibleFills": [],
+      "url": "https://www.figma.com/design/AE5JoL7Rvkjttf7UTWdGZS/DesignSystem?node-id=493-8671"
+    },
+    {
+      "id": "493:8654",
+      "parent": "493:8671",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 9.533,
+      "y": 7.921,
+      "width": 4.021,
+      "height": 2.011,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "493:8655",
+      "parent": "493:8671",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 2.446,
+      "y": 5.979,
+      "width": 4.021,
+      "height": 2.01,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "493:8656",
+      "parent": "493:8671",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 4.461,
+      "y": 2,
+      "width": 7.083,
+      "height": 7.52,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "493:8657",
+      "parent": "493:8671",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 4.461,
+      "y": 6.391,
+      "width": 7.083,
+      "height": 7.609,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "493:8669",
+      "parent": "11001:11948",
+      "type": "COMPONENT",
+      "name": "并行结束",
+      "x": 145.333,
+      "y": 518.402,
+      "width": 16,
+      "height": 16,
+      "visibleFills": [],
+      "url": "https://www.figma.com/design/AE5JoL7Rvkjttf7UTWdGZS/DesignSystem?node-id=493-8669"
+    },
+    {
+      "id": "493:8661",
+      "parent": "493:8669",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 2.153,
+      "y": 2.595,
+      "width": 12,
+      "height": 10.81,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "493:8670",
+      "parent": "11001:11948",
+      "type": "COMPONENT",
+      "name": "并行开始",
+      "x": 120.333,
+      "y": 518.402,
+      "width": 16,
+      "height": 16,
+      "visibleFills": [],
+      "url": "https://www.figma.com/design/AE5JoL7Rvkjttf7UTWdGZS/DesignSystem?node-id=493-8670"
+    },
+    {
+      "id": "493:8663",
+      "parent": "493:8670",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 14.153,
+      "y": 2.595,
+      "width": 12,
+      "height": 10.81,
+      "rotation": -180,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "493:8668",
+      "parent": "11001:11948",
+      "type": "COMPONENT",
+      "name": "等待",
+      "x": 170.333,
+      "y": 518.402,
+      "width": 16,
+      "height": 16,
+      "visibleFills": [],
+      "url": "https://www.figma.com/design/AE5JoL7Rvkjttf7UTWdGZS/DesignSystem?node-id=493-8668"
+    },
+    {
+      "id": "493:8665",
+      "parent": "493:8668",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 8.167,
+      "y": 5.168,
+      "width": 2.2,
+      "height": 4.141,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "493:8666",
+      "parent": "493:8668",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 2.167,
+      "y": 2,
+      "width": 12,
+      "height": 12,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "493:8700",
+      "parent": "11001:11948",
+      "type": "COMPONENT",
+      "name": "末端",
+      "x": 70.333,
+      "y": 545.608,
+      "width": 16,
+      "height": 16,
+      "url": "https://www.figma.com/design/AE5JoL7Rvkjttf7UTWdGZS/DesignSystem?node-id=493-8700"
+    },
+    {
+      "id": "493:8685",
+      "parent": "493:8700",
+      "type": "GROUP",
+      "name": "Group 4",
+      "x": 2,
+      "y": 2.584,
+      "width": 12,
+      "height": 10.833
+    },
+    {
+      "id": "493:8686",
+      "parent": "493:8685",
+      "type": "ELLIPSE",
+      "name": "Ellipse 5",
+      "x": 2,
+      "y": 2.584,
+      "width": 9.042,
+      "height": 9.042,
+      "visibleStroke": {
+        "width": 0.9733979105949402,
+        "align": "INSIDE",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "493:8687",
+      "parent": "493:8685",
+      "type": "VECTOR",
+      "name": "Vector 8",
+      "x": 5.825,
+      "y": 3.08,
+      "width": 8.175,
+      "height": 0,
+      "visibleStroke": {
+        "width": 0.9733979105949402,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "493:8688",
+      "parent": "493:8685",
+      "type": "VECTOR",
+      "name": "Vector 9",
+      "x": 2.535,
+      "y": 6.447,
+      "width": 6.969,
+      "height": 0,
+      "rotation": -90,
+      "visibleStroke": {
+        "width": 0.9733979105949402,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "493:8701",
+      "parent": "11001:11948",
+      "type": "COMPONENT",
+      "name": "面屏",
+      "x": 95.333,
+      "y": 545.608,
+      "width": 16,
+      "height": 16,
+      "url": "https://www.figma.com/design/AE5JoL7Rvkjttf7UTWdGZS/DesignSystem?node-id=493-8701"
+    },
+    {
+      "id": "493:8699",
+      "parent": "493:8701",
+      "type": "GROUP",
+      "name": "Group 5",
+      "x": 1.751,
+      "y": 2.533,
+      "width": 12.499,
+      "height": 10.934
+    },
+    {
+      "id": "493:8695",
+      "parent": "493:8699",
+      "type": "RECTANGLE",
+      "name": "Rectangle 4",
+      "x": 1.751,
+      "y": 2.533,
+      "width": 12.473,
+      "height": 8.575,
+      "visibleStroke": {
+        "width": 1,
+        "align": "INSIDE",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "493:8697",
+      "parent": "493:8699",
+      "type": "LINE",
+      "name": "Line 3",
+      "x": 1.751,
+      "y": 13.467,
+      "width": 12.499,
+      "height": 0,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "494:8767",
+      "parent": "11001:11948",
+      "type": "COMPONENT",
+      "name": "姿态",
+      "x": 20.333,
+      "y": 545.608,
+      "width": 16,
+      "height": 16,
+      "visibleFills": [],
+      "url": "https://www.figma.com/design/AE5JoL7Rvkjttf7UTWdGZS/DesignSystem?node-id=494-8767"
+    },
+    {
+      "id": "494:8761",
+      "parent": "494:8767",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 8,
+      "y": 1.333,
+      "width": 3.333,
+      "height": 3.333,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "494:8763",
+      "parent": "494:8767",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 6.667,
+      "y": 6.303,
+      "width": 3.667,
+      "height": 8.363,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "494:8764",
+      "parent": "494:8767",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 1.333,
+      "y": 9,
+      "width": 5.333,
+      "height": 2.839,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "494:8765",
+      "parent": "494:8767",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 2.333,
+      "y": 5.513,
+      "width": 11.667,
+      "height": 2.487,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "494:8729",
+      "parent": "11001:11948",
+      "type": "COMPONENT",
+      "name": "语音",
+      "x": 145.333,
+      "y": 545.608,
+      "width": 16,
+      "height": 16,
+      "visibleFills": [],
+      "url": "https://www.figma.com/design/AE5JoL7Rvkjttf7UTWdGZS/DesignSystem?node-id=494-8729"
+    },
+    {
+      "id": "494:8710",
+      "parent": "494:8729",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 8,
+      "y": 2,
+      "width": 0,
+      "height": 12,
+      "visibleStroke": {
+        "width": 0.8999998569488525,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "494:8711",
+      "parent": "494:8729",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 11,
+      "y": 4.4,
+      "width": 0,
+      "height": 7.2,
+      "visibleStroke": {
+        "width": 0.8999998569488525,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "494:8712",
+      "parent": "494:8729",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 2,
+      "y": 6.2,
+      "width": 0,
+      "height": 3.6,
+      "visibleStroke": {
+        "width": 0.8999998569488525,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "494:8713",
+      "parent": "494:8729",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 14,
+      "y": 6.2,
+      "width": 0,
+      "height": 3.6,
+      "visibleStroke": {
+        "width": 0.8999998569488525,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "494:8714",
+      "parent": "494:8729",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 5,
+      "y": 4.4,
+      "width": 0,
+      "height": 7.2,
+      "visibleStroke": {
+        "width": 0.8999998569488525,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "494:8732",
+      "parent": "11001:11948",
+      "type": "COMPONENT",
+      "name": "灯带",
+      "x": 120.333,
+      "y": 545.608,
+      "width": 16,
+      "height": 16,
+      "visibleFills": [],
+      "url": "https://www.figma.com/design/AE5JoL7Rvkjttf7UTWdGZS/DesignSystem?node-id=494-8732"
+    },
+    {
+      "id": "494:8725",
+      "parent": "494:8732",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 3.087,
+      "y": 1.847,
+      "width": 9.825,
+      "height": 9.498,
+      "visibleStroke": {
+        "width": 0.9211151599884033,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "494:8726",
+      "parent": "494:8732",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 6.233,
+      "y": 11.345,
+      "width": 3.534,
+      "height": 2.502,
+      "visibleStroke": {
+        "width": 0.9211151599884033,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "494:8727",
+      "parent": "494:8732",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 6.158,
+      "y": 5.839,
+      "width": 3.684,
+      "height": 1.842,
+      "visibleStroke": {
+        "width": 0.9211151599884033,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "494:8759",
+      "parent": "11001:11948",
+      "type": "COMPONENT",
+      "name": "底盘",
+      "x": 45.333,
+      "y": 545.608,
+      "width": 16,
+      "height": 16,
+      "url": "https://www.figma.com/design/AE5JoL7Rvkjttf7UTWdGZS/DesignSystem?node-id=494-8759"
+    },
+    {
+      "id": "494:8755",
+      "parent": "494:8759",
+      "type": "RECTANGLE",
+      "name": "Rectangle 4",
+      "x": 1.764,
+      "y": 2.533,
+      "width": 12.473,
+      "height": 6.683,
+      "visibleStroke": {
+        "width": 1,
+        "align": "INSIDE",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "494:8756",
+      "parent": "494:8759",
+      "type": "ELLIPSE",
+      "name": "Ellipse 6",
+      "x": 2.865,
+      "y": 10.26,
+      "width": 3.625,
+      "height": 3.625,
+      "visibleStroke": {
+        "width": 1,
+        "align": "INSIDE",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "494:8757",
+      "parent": "494:8759",
+      "type": "ELLIPSE",
+      "name": "Ellipse 7",
+      "x": 9.697,
+      "y": 10.26,
+      "width": 3.625,
+      "height": 3.625,
+      "visibleStroke": {
+        "width": 1,
+        "align": "INSIDE",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "494:8864",
+      "parent": "11001:11948",
+      "type": "COMPONENT",
+      "name": "插件",
+      "x": 20.833,
+      "y": 575,
+      "width": 16,
+      "height": 16,
+      "visibleFills": [],
+      "url": "https://www.figma.com/design/AE5JoL7Rvkjttf7UTWdGZS/DesignSystem?node-id=494-8864"
+    },
+    {
+      "id": "494:8862",
+      "parent": "494:8864",
+      "type": "VECTOR",
+      "name": "Vector 10",
+      "x": 2.426,
+      "y": 2.293,
+      "width": 11.777,
+      "height": 11.952,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "2005:245",
+      "parent": "11001:11948",
+      "type": "COMPONENT",
+      "name": "整理线段",
+      "x": 45,
+      "y": 575,
+      "width": 16,
+      "height": 16,
+      "visibleFills": [],
+      "url": "https://www.figma.com/design/AE5JoL7Rvkjttf7UTWdGZS/DesignSystem?node-id=2005-245"
+    },
+    {
+      "id": "2005:240",
+      "parent": "2005:245",
+      "type": "GROUP",
+      "name": "Group 6",
+      "x": 1,
+      "y": 2,
+      "width": 14,
+      "height": 12
+    },
+    {
+      "id": "2005:241",
+      "parent": "2005:240",
+      "type": "VECTOR",
+      "name": "Vector 11",
+      "x": 3,
+      "y": 2,
+      "width": 10,
+      "height": 12,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "2005:242",
+      "parent": "2005:240",
+      "type": "RECTANGLE",
+      "name": "Rectangle 5",
+      "x": 1,
+      "y": 3,
+      "width": 4,
+      "height": 5,
+      "visibleStroke": {
+        "width": 1,
+        "align": "INSIDE",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "2005:243",
+      "parent": "2005:240",
+      "type": "RECTANGLE",
+      "name": "Rectangle 6",
+      "x": 11,
+      "y": 8,
+      "width": 4,
+      "height": 5,
+      "visibleStroke": {
+        "width": 1,
+        "align": "INSIDE",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "2005:277",
+      "parent": "11001:11948",
+      "type": "COMPONENT",
+      "name": "适应画面",
+      "x": 69,
+      "y": 575,
+      "width": 16,
+      "height": 16,
+      "visibleFills": [],
+      "url": "https://www.figma.com/design/AE5JoL7Rvkjttf7UTWdGZS/DesignSystem?node-id=2005-277"
+    },
+    {
+      "id": "2005:276",
+      "parent": "2005:277",
+      "type": "GROUP",
+      "name": "Group 7",
+      "x": 2.25,
+      "y": 2.5,
+      "width": 11.5,
+      "height": 11
+    },
+    {
+      "id": "2005:270",
+      "parent": "2005:276",
+      "type": "VECTOR",
+      "name": "Vector 12",
+      "x": 2.25,
+      "y": 2.5,
+      "width": 2.5,
+      "height": 2.5,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "2005:271",
+      "parent": "2005:276",
+      "type": "VECTOR",
+      "name": "Vector 14",
+      "x": 13.75,
+      "y": 2.5,
+      "width": 2.5,
+      "height": 2.5,
+      "rotation": -180,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "2005:272",
+      "parent": "2005:276",
+      "type": "VECTOR",
+      "name": "Vector 13",
+      "x": 2.25,
+      "y": 13.5,
+      "width": 2.5,
+      "height": 2.5,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "2005:273",
+      "parent": "2005:276",
+      "type": "VECTOR",
+      "name": "Vector 15",
+      "x": 13.75,
+      "y": 13.5,
+      "width": 2.5,
+      "height": 2.5,
+      "rotation": -180,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "2005:274",
+      "parent": "2005:276",
+      "type": "VECTOR",
+      "name": "Vector 16",
+      "x": 2.75,
+      "y": 3,
+      "width": 10.5,
+      "height": 10,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "2029:351",
+      "parent": "11001:11948",
+      "type": "COMPONENT",
+      "name": "搜索",
+      "x": 97,
+      "y": 464,
+      "width": 16,
+      "height": 16,
+      "visibleFills": [],
+      "url": "https://www.figma.com/design/AE5JoL7Rvkjttf7UTWdGZS/DesignSystem?node-id=2029-351"
+    },
+    {
+      "id": "2029:349",
+      "parent": "2029:351",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 2.14,
+      "y": 1.833,
+      "width": 10.718,
+      "height": 10.718,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "2029:350",
+      "parent": "2029:351",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 11.158,
+      "y": 11.139,
+      "width": 3.036,
+      "height": 3.028,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "2029:404",
+      "parent": "11001:11948",
+      "type": "COMPONENT",
+      "name": "日历",
+      "x": 123,
+      "y": 464,
+      "width": 16,
+      "height": 16,
+      "visibleFills": [],
+      "url": "https://www.figma.com/design/AE5JoL7Rvkjttf7UTWdGZS/DesignSystem?node-id=2029-404"
+    },
+    {
+      "id": "2029:397",
+      "parent": "2029:404",
+      "type": "GROUP",
+      "name": "Group 8",
+      "x": 2,
+      "y": 1.785,
+      "width": 12,
+      "height": 12.429
+    },
+    {
+      "id": "2029:398",
+      "parent": "2029:397",
+      "type": "RECTANGLE",
+      "name": "Rectangle 7",
+      "x": 2,
+      "y": 1.785,
+      "width": 12,
+      "height": 12.429,
+      "visibleStroke": {
+        "width": 1,
+        "align": "INSIDE",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "2029:399",
+      "parent": "2029:397",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 5,
+      "y": 4.035,
+      "width": 1.5,
+      "height": 0,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "2029:400",
+      "parent": "2029:397",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 2.75,
+      "y": 5.535,
+      "width": 10.5,
+      "height": 0,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "2029:401",
+      "parent": "2029:397",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 9.5,
+      "y": 4.035,
+      "width": 1.5,
+      "height": 0,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "2029:402",
+      "parent": "2029:397",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 7.007,
+      "y": 8.348,
+      "width": 1.201,
+      "height": 3.375,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "2045:468",
+      "parent": "11001:11948",
+      "type": "COMPONENT",
+      "name": "警告",
+      "x": 95,
+      "y": 575,
+      "width": 16,
+      "height": 16,
+      "visibleFills": [],
+      "url": "https://www.figma.com/design/AE5JoL7Rvkjttf7UTWdGZS/DesignSystem?node-id=2045-468"
+    },
+    {
+      "id": "2045:465",
+      "parent": "2045:468",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 2,
+      "y": 2.83,
+      "width": 12.333,
+      "height": 11.054,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "2045:466",
+      "parent": "2045:468",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 8.178,
+      "y": 7.833,
+      "width": 0,
+      "height": 1.867,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "2045:467",
+      "parent": "2045:468",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 8.174,
+      "y": 11.559,
+      "width": 0.006,
+      "height": 0,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "2045:501",
+      "parent": "11001:11948",
+      "type": "COMPONENT",
+      "name": "提示",
+      "x": 119,
+      "y": 575,
+      "width": 16,
+      "height": 16,
+      "visibleFills": [],
+      "url": "https://www.figma.com/design/AE5JoL7Rvkjttf7UTWdGZS/DesignSystem?node-id=2045-501"
+    },
+    {
+      "id": "2045:498",
+      "parent": "2045:501",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 2,
+      "y": 2.19,
+      "width": 12.333,
+      "height": 12.333,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "2045:499",
+      "parent": "2045:501",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 8.163,
+      "y": 5.826,
+      "width": 0,
+      "height": 2.946,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "2045:500",
+      "parent": "2045:501",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 8.163,
+      "y": 10.887,
+      "width": 0.007,
+      "height": 0,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "2062:1059",
+      "parent": "11001:11948",
+      "type": "COMPONENT_SET",
+      "name": "多选",
+      "x": 316,
+      "y": 12,
+      "width": 80.667,
+      "height": 56,
+      "radius": 5,
+      "visibleStroke": {
+        "width": 1,
+        "align": "INSIDE",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#8A38F5",
+            "alpha": 1
+          }
+        ]
+      },
+      "url": "https://www.figma.com/design/AE5JoL7Rvkjttf7UTWdGZS/DesignSystem?node-id=2062-1059"
+    },
+    {
+      "id": "2062:1052",
+      "parent": "2062:1059",
+      "type": "COMPONENT",
+      "name": "状态=多选",
+      "x": 20,
+      "y": 20,
+      "width": 16,
+      "height": 16,
+      "visibleFills": [],
+      "url": "https://www.figma.com/design/AE5JoL7Rvkjttf7UTWdGZS/DesignSystem?node-id=2062-1052"
+    },
+    {
+      "id": "2062:1042",
+      "parent": "2062:1052",
+      "type": "RECTANGLE",
+      "name": "Rectangle 8",
+      "x": 1,
+      "y": 1,
+      "width": 14,
+      "height": 14,
+      "visibleFills": [],
+      "visibleStroke": {
+        "width": 1,
+        "align": "INSIDE",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FE8812",
+            "alpha": 1,
+            "token": "color/other/main"
+          }
+        ]
+      },
+      "bindings": {
+        "fills": "color/text/quinary",
+        "strokes": "color/other/main"
+      }
+    },
+    {
+      "id": "2062:1044",
+      "parent": "2062:1052",
+      "type": "VECTOR",
+      "name": "Vector 17",
+      "x": 5.916,
+      "y": 4.362,
+      "width": 5.5,
+      "height": 5.196,
+      "rotation": -13.193,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FE8812",
+            "alpha": 1,
+            "token": "color/other/main"
+          }
+        ]
+      },
+      "bindings": {
+        "strokes": "color/other/main"
+      }
+    },
+    {
+      "id": "2062:1053",
+      "parent": "2062:1059",
+      "type": "COMPONENT",
+      "name": "状态=多选-未选",
+      "x": 44.667,
+      "y": 20,
+      "width": 16,
+      "height": 16,
+      "visibleFills": [],
+      "url": "https://www.figma.com/design/AE5JoL7Rvkjttf7UTWdGZS/DesignSystem?node-id=2062-1053"
+    },
+    {
+      "id": "2062:1050",
+      "parent": "2062:1053",
+      "type": "RECTANGLE",
+      "name": "Rectangle 8",
+      "x": 1,
+      "y": 1,
+      "width": 14,
+      "height": 14,
+      "visibleStroke": {
+        "width": 1,
+        "align": "INSIDE",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 0.8,
+            "token": "boder/press"
+          }
+        ]
+      },
+      "bindings": {
+        "strokes": "boder/press"
+      }
+    },
+    {
+      "id": "2065:22853",
+      "parent": "11001:11948",
+      "type": "COMPONENT_SET",
+      "name": "单选",
+      "x": 316,
+      "y": 77,
+      "width": 81.667,
+      "height": 56,
+      "radius": 5,
+      "visibleStroke": {
+        "width": 1,
+        "align": "INSIDE",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#8A38F5",
+            "alpha": 1
+          }
+        ]
+      },
+      "url": "https://www.figma.com/design/AE5JoL7Rvkjttf7UTWdGZS/DesignSystem?node-id=2065-22853"
+    },
+    {
+      "id": "2065:22852",
+      "parent": "2065:22853",
+      "type": "COMPONENT",
+      "name": "状态=选中",
+      "x": 20,
+      "y": 20,
+      "width": 16,
+      "height": 16,
+      "visibleFills": [],
+      "url": "https://www.figma.com/design/AE5JoL7Rvkjttf7UTWdGZS/DesignSystem?node-id=2065-22852"
+    },
+    {
+      "id": "2065:22845",
+      "parent": "2065:22852",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 1.833,
+      "y": 1.833,
+      "width": 12.333,
+      "height": 12.333,
+      "visibleFills": [],
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FE8812",
+            "alpha": 1,
+            "token": "color/other/main"
+          }
+        ]
+      },
+      "bindings": {
+        "fills": "color/text/quinary",
+        "strokes": "color/other/main"
+      }
+    },
+    {
+      "id": "2065:22846",
+      "parent": "2065:22852",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 6.008,
+      "y": 5.993,
+      "width": 4,
+      "height": 4,
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FE8812",
+          "alpha": 1,
+          "token": "color/other/main"
+        }
+      ],
+      "bindings": {
+        "fills": "color/other/main"
+      }
+    },
+    {
+      "id": "2065:22851",
+      "parent": "2065:22853",
+      "type": "COMPONENT",
+      "name": "状态=默认",
+      "x": 45.667,
+      "y": 20,
+      "width": 16,
+      "height": 16,
+      "visibleFills": [],
+      "url": "https://www.figma.com/design/AE5JoL7Rvkjttf7UTWdGZS/DesignSystem?node-id=2065-22851"
+    },
+    {
+      "id": "2065:22849",
+      "parent": "2065:22851",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 2,
+      "y": 1.833,
+      "width": 12.333,
+      "height": 12.333,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 0.8,
+            "token": "boder/press"
+          }
+        ]
+      },
+      "bindings": {
+        "strokes": "boder/press"
+      }
+    },
+    {
+      "id": "2065:23247",
+      "parent": "11001:11948",
+      "type": "COMPONENT",
+      "name": "链接",
+      "x": 146,
+      "y": 575,
+      "width": 16,
+      "height": 16,
+      "visibleFills": [],
+      "url": "https://www.figma.com/design/AE5JoL7Rvkjttf7UTWdGZS/DesignSystem?node-id=2065-23247"
+    },
+    {
+      "id": "2065:23242",
+      "parent": "2065:23247",
+      "type": "VECTOR",
+      "name": "Vector 18",
+      "x": 6.32,
+      "y": 1.186,
+      "width": 8.658,
+      "height": 8.717,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "2065:23243",
+      "parent": "2065:23247",
+      "type": "VECTOR",
+      "name": "Vector 19",
+      "x": 9.513,
+      "y": 14.4,
+      "width": 8.535,
+      "height": 8.463,
+      "rotation": -180,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "2065:23244",
+      "parent": "2065:23247",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 5.999,
+      "y": 6.254,
+      "width": 3.73,
+      "height": 3.437,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "2095:2466",
+      "parent": "11001:11948",
+      "type": "COMPONENT",
+      "name": "拖拽",
+      "x": 198,
+      "y": 518,
+      "width": 16,
+      "height": 16,
+      "url": "https://www.figma.com/design/AE5JoL7Rvkjttf7UTWdGZS/DesignSystem?node-id=2095-2466"
+    },
+    {
+      "id": "2095:2462",
+      "parent": "2095:2466",
+      "type": "VECTOR",
+      "name": "Vector 20",
+      "x": 6.111,
+      "y": 1.5,
+      "width": 3.778,
+      "height": 13,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "2095:2463",
+      "parent": "2095:2466",
+      "type": "VECTOR",
+      "name": "Vector 21",
+      "x": 1.5,
+      "y": 10.028,
+      "width": 3.778,
+      "height": 13,
+      "rotation": 90,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "2097:2629",
+      "parent": "11001:11948",
+      "type": "COMPONENT",
+      "name": "更多",
+      "x": 71,
+      "y": 436,
+      "width": 16,
+      "height": 16,
+      "url": "https://www.figma.com/design/AE5JoL7Rvkjttf7UTWdGZS/DesignSystem?node-id=2097-2629"
+    },
+    {
+      "id": "2097:2625",
+      "parent": "2097:2629",
+      "type": "ELLIPSE",
+      "name": "Ellipse 8",
+      "x": 3,
+      "y": 7,
+      "width": 2,
+      "height": 2,
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 1
+        }
+      ],
+      "suggestedBindings": {
+        "fills": "color/text/primary"
+      }
+    },
+    {
+      "id": "2097:2626",
+      "parent": "2097:2629",
+      "type": "ELLIPSE",
+      "name": "Ellipse 9",
+      "x": 7,
+      "y": 7,
+      "width": 2,
+      "height": 2,
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 1
+        }
+      ],
+      "suggestedBindings": {
+        "fills": "color/text/primary"
+      }
+    },
+    {
+      "id": "2097:2627",
+      "parent": "2097:2629",
+      "type": "ELLIPSE",
+      "name": "Ellipse 10",
+      "x": 11,
+      "y": 7,
+      "width": 2,
+      "height": 2,
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 1
+        }
+      ],
+      "suggestedBindings": {
+        "fills": "color/text/primary"
+      }
+    },
+    {
+      "id": "2112:2223",
+      "parent": "11001:11948",
+      "type": "COMPONENT",
+      "name": "视频",
+      "x": 18,
+      "y": 612,
+      "width": 21.046,
+      "height": 24,
+      "visibleFills": [],
+      "url": "https://www.figma.com/design/AE5JoL7Rvkjttf7UTWdGZS/DesignSystem?node-id=2112-2223"
+    },
+    {
+      "id": "2112:2221",
+      "parent": "2112:2223",
+      "type": "RECTANGLE",
+      "name": "视频",
+      "x": 0,
+      "y": 0,
+      "width": 21.046,
+      "height": 24,
+      "visibleFills": [
+        {
+          "type": "IMAGE"
+        }
+      ]
+    },
+    {
+      "id": "2113:2148",
+      "parent": "11001:11948",
+      "type": "COMPONENT",
+      "name": "视频",
+      "x": 54,
+      "y": 613,
+      "width": 21,
+      "height": 23,
+      "visibleFills": [],
+      "url": "https://www.figma.com/design/AE5JoL7Rvkjttf7UTWdGZS/DesignSystem?node-id=2113-2148"
+    },
+    {
+      "id": "2112:2227",
+      "parent": "2113:2148",
+      "type": "RECTANGLE",
+      "name": "视频",
+      "x": 0,
+      "y": 0,
+      "width": 21,
+      "height": 23,
+      "visibleFills": [
+        {
+          "type": "IMAGE"
+        }
+      ]
+    },
+    {
+      "id": "2138:2988",
+      "parent": "11001:11948",
+      "type": "COMPONENT",
+      "name": "保存",
+      "x": 170,
+      "y": 576,
+      "width": 16,
+      "height": 16,
+      "url": "https://www.figma.com/design/AE5JoL7Rvkjttf7UTWdGZS/DesignSystem?node-id=2138-2988"
+    },
+    {
+      "id": "2138:2984",
+      "parent": "2138:2988",
+      "type": "RECTANGLE",
+      "name": "Rectangle 9",
+      "x": 2,
+      "y": 2,
+      "width": 12,
+      "height": 12,
+      "visibleStroke": {
+        "width": 0.8571428656578064,
+        "align": "INSIDE",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "2138:2985",
+      "parent": "2138:2988",
+      "type": "RECTANGLE",
+      "name": "Rectangle 10",
+      "x": 5.429,
+      "y": 2,
+      "width": 5.143,
+      "height": 4.286,
+      "visibleStroke": {
+        "width": 0.8571428656578064,
+        "align": "INSIDE",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "2138:2986",
+      "parent": "2138:2988",
+      "type": "RECTANGLE",
+      "name": "Rectangle 11",
+      "x": 8,
+      "y": 3.714,
+      "width": 0.857,
+      "height": 0.857,
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 1
+        }
+      ],
+      "suggestedBindings": {
+        "fills": "color/text/primary"
+      }
+    },
+    {
+      "id": "2138:7459",
+      "parent": "11001:11948",
+      "type": "COMPONENT",
+      "name": "关闭",
+      "x": 97,
+      "y": 436,
+      "width": 16,
+      "height": 16,
+      "visibleFills": [],
+      "url": "https://www.figma.com/design/AE5JoL7Rvkjttf7UTWdGZS/DesignSystem?node-id=2138-7459"
+    },
+    {
+      "id": "2138:7457",
+      "parent": "2138:7459",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 3.76,
+      "y": 3.763,
+      "width": 0,
+      "height": 11.989,
+      "rotation": 45,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "2138:7458",
+      "parent": "2138:7459",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 3.757,
+      "y": 12.242,
+      "width": 12,
+      "height": 0,
+      "rotation": 45,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "2463:2958",
+      "parent": "11001:11948",
+      "type": "COMPONENT_SET",
+      "name": "折叠",
+      "x": 109.242,
+      "y": 156.808,
+      "width": 82,
+      "height": 56,
+      "radius": 5,
+      "visibleStroke": {
+        "width": 1,
+        "align": "INSIDE",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#8A38F5",
+            "alpha": 1
+          }
+        ]
+      },
+      "url": "https://www.figma.com/design/AE5JoL7Rvkjttf7UTWdGZS/DesignSystem?node-id=2463-2958"
+    },
+    {
+      "id": "2463:2956",
+      "parent": "2463:2958",
+      "type": "COMPONENT",
+      "name": "状态=展开",
+      "x": 20,
+      "y": 20,
+      "width": 16,
+      "height": 16,
+      "url": "https://www.figma.com/design/AE5JoL7Rvkjttf7UTWdGZS/DesignSystem?node-id=2463-2956"
+    },
+    {
+      "id": "2463:2919",
+      "parent": "2463:2956",
+      "type": "RECTANGLE",
+      "name": "Rectangle 12",
+      "x": 1.5,
+      "y": 2.808,
+      "width": 13,
+      "height": 10.383,
+      "visibleStroke": {
+        "width": 1,
+        "align": "INSIDE",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "2463:2921",
+      "parent": "2463:2956",
+      "type": "LINE",
+      "name": "Line 4",
+      "x": 5.471,
+      "y": 2.808,
+      "width": 10.383,
+      "height": 0,
+      "rotation": -90,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "2463:2957",
+      "parent": "2463:2958",
+      "type": "COMPONENT",
+      "name": "状态=折叠",
+      "x": 48,
+      "y": 20,
+      "width": 16,
+      "height": 16,
+      "url": "https://www.figma.com/design/AE5JoL7Rvkjttf7UTWdGZS/DesignSystem?node-id=2463-2957"
+    },
+    {
+      "id": "2463:2952",
+      "parent": "2463:2957",
+      "type": "RECTANGLE",
+      "name": "Rectangle 12",
+      "x": 1.5,
+      "y": 2.808,
+      "width": 13,
+      "height": 10.383,
+      "visibleStroke": {
+        "width": 1,
+        "align": "INSIDE",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "2463:2953",
+      "parent": "2463:2957",
+      "type": "LINE",
+      "name": "Line 4",
+      "x": 9.593,
+      "y": 2.808,
+      "width": 10.383,
+      "height": 0,
+      "rotation": -90,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "2648:2937",
+      "parent": "11001:11948",
+      "type": "COMPONENT",
+      "name": "无链接",
+      "x": 195,
+      "y": 576,
+      "width": 16,
+      "height": 16,
+      "visibleFills": [],
+      "url": "https://www.figma.com/design/AE5JoL7Rvkjttf7UTWdGZS/DesignSystem?node-id=2648-2937"
+    },
+    {
+      "id": "2648:2929",
+      "parent": "2648:2937",
+      "type": "VECTOR",
+      "name": "Vector 18 (Stroke)",
+      "x": 7.5,
+      "y": 0.487,
+      "width": 8.195,
+      "height": 10.291,
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 1
+        }
+      ],
+      "suggestedBindings": {
+        "fills": "color/text/primary"
+      }
+    },
+    {
+      "id": "2648:2931",
+      "parent": "2648:2937",
+      "type": "VECTOR",
+      "name": "Vector 18 (Stroke)",
+      "x": 8.069,
+      "y": 15.33,
+      "width": 7.813,
+      "height": 10.145,
+      "rotation": -180,
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 1
+        }
+      ],
+      "suggestedBindings": {
+        "fills": "color/text/primary"
+      }
+    },
+    {
+      "id": "2648:2938",
+      "parent": "2648:2937",
+      "type": "VECTOR",
+      "name": "Vector (Stroke)",
+      "x": 1.585,
+      "y": 10.404,
+      "width": 9.499,
+      "height": 9.485,
+      "rotation": 68.247,
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 1
+        }
+      ],
+      "suggestedBindings": {
+        "fills": "color/text/primary"
+      }
+    },
+    {
+      "id": "2648:2936",
+      "parent": "2648:2937",
+      "type": "VECTOR",
+      "name": "Vector (Stroke)",
+      "x": 4.807,
+      "y": 8.871,
+      "width": 1.975,
+      "height": 2.254,
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 1
+        }
+      ],
+      "suggestedBindings": {
+        "fills": "color/text/primary"
+      }
+    },
+    {
+      "id": "2648:2939",
+      "parent": "2648:2937",
+      "type": "VECTOR",
+      "name": "Vector (Stroke)",
+      "x": 11.154,
+      "y": 7.346,
+      "width": 1.975,
+      "height": 2.254,
+      "rotation": -180,
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 1
+        }
+      ],
+      "suggestedBindings": {
+        "fills": "color/text/primary"
+      }
+    },
+    {
+      "id": "2709:2954",
+      "parent": "11001:11948",
+      "type": "COMPONENT",
+      "name": "提示",
+      "x": 221,
+      "y": 576,
+      "width": 16,
+      "height": 16,
+      "visibleFills": [],
+      "url": "https://www.figma.com/design/AE5JoL7Rvkjttf7UTWdGZS/DesignSystem?node-id=2709-2954"
+    },
+    {
+      "id": "2709:2951",
+      "parent": "2709:2954",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 8.163,
+      "y": 8.356,
+      "width": 0,
+      "height": 2.667,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "2709:2952",
+      "parent": "2709:2954",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 8.16,
+      "y": 5.826,
+      "width": 0.007,
+      "height": 0,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "2709:2953",
+      "parent": "2709:2954",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 2,
+      "y": 2.19,
+      "width": 12.333,
+      "height": 12.333,
+      "radius": 40,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "3061:3196",
+      "parent": "11001:11948",
+      "type": "COMPONENT",
+      "name": "筛选",
+      "x": 245,
+      "y": 576,
+      "width": 16,
+      "height": 16,
+      "visibleFills": [],
+      "url": "https://www.figma.com/design/AE5JoL7Rvkjttf7UTWdGZS/DesignSystem?node-id=3061-3196"
+    },
+    {
+      "id": "3061:3166",
+      "parent": "3061:3196",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 3,
+      "y": 3,
+      "width": 10,
+      "height": 11,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "3073:5447",
+      "parent": "11001:11948",
+      "type": "COMPONENT",
+      "name": "配置",
+      "x": 268,
+      "y": 576,
+      "width": 16,
+      "height": 16,
+      "visibleFills": [],
+      "url": "https://www.figma.com/design/AE5JoL7Rvkjttf7UTWdGZS/DesignSystem?node-id=3073-5447"
+    },
+    {
+      "id": "3073:5443",
+      "parent": "3073:5447",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 6.077,
+      "y": 5.029,
+      "width": 6.171,
+      "height": 0,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "3073:5444",
+      "parent": "3073:5447",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 2.72,
+      "y": 3.319,
+      "width": 3.367,
+      "height": 3.343,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "3073:5445",
+      "parent": "3073:5447",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 3.432,
+      "y": 11.181,
+      "width": 6.171,
+      "height": 0,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "3073:5446",
+      "parent": "3073:5447",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 9.593,
+      "y": 9.471,
+      "width": 3.367,
+      "height": 3.343,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "3492:5320",
+      "parent": "11001:11948",
+      "type": "COMPONENT",
+      "name": "左转",
+      "x": 121,
+      "y": 436,
+      "width": 16,
+      "height": 16,
+      "visibleFills": [],
+      "url": "https://www.figma.com/design/AE5JoL7Rvkjttf7UTWdGZS/DesignSystem?node-id=3492-5320"
+    },
+    {
+      "id": "3492:5317",
+      "parent": "3492:5320",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 2.667,
+      "y": 3.555,
+      "width": 2.035,
+      "height": 4.072,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "3492:5318",
+      "parent": "3492:5320",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 3.104,
+      "y": 5.591,
+      "width": 10.23,
+      "height": 6.857,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "6116:14940",
+      "parent": "11001:11948",
+      "type": "COMPONENT_SET",
+      "name": "删除",
+      "x": 10,
+      "y": 156.808,
+      "width": 86,
+      "height": 56,
+      "radius": 5,
+      "visibleStroke": {
+        "width": 1,
+        "align": "INSIDE",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#8A38F5",
+            "alpha": 1
+          }
+        ]
+      },
+      "url": "https://www.figma.com/design/AE5JoL7Rvkjttf7UTWdGZS/DesignSystem?node-id=6116-14940"
+    },
+    {
+      "id": "3073:4407",
+      "parent": "6116:14940",
+      "type": "COMPONENT",
+      "name": "类型=线性",
+      "x": 20,
+      "y": 20,
+      "width": 16,
+      "height": 16,
+      "visibleFills": [],
+      "url": "https://www.figma.com/design/AE5JoL7Rvkjttf7UTWdGZS/DesignSystem?node-id=3073-4407"
+    },
+    {
+      "id": "3073:4405",
+      "parent": "3073:4407",
+      "type": "GROUP",
+      "name": "Group 10",
+      "x": 6,
+      "y": 6,
+      "width": 4,
+      "height": 4
+    },
+    {
+      "id": "3073:4403",
+      "parent": "3073:4405",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 6.001,
+      "y": 6.002,
+      "width": 0,
+      "height": 5.652,
+      "rotation": 45,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "3073:4404",
+      "parent": "3073:4405",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 6,
+      "y": 10,
+      "width": 5.657,
+      "height": 0,
+      "rotation": 45,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "3073:4406",
+      "parent": "3073:4407",
+      "type": "ELLIPSE",
+      "name": "Ellipse 84",
+      "x": 1,
+      "y": 1,
+      "width": 14,
+      "height": 14,
+      "visibleStroke": {
+        "width": 1,
+        "align": "INSIDE",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "6116:14939",
+      "parent": "6116:14940",
+      "type": "COMPONENT",
+      "name": "类型=面性",
+      "x": 50,
+      "y": 20,
+      "width": 16,
+      "height": 16,
+      "visibleFills": [],
+      "url": "https://www.figma.com/design/AE5JoL7Rvkjttf7UTWdGZS/DesignSystem?node-id=6116-14939"
+    },
+    {
+      "id": "6116:14938",
+      "parent": "6116:14939",
+      "type": "ELLIPSE",
+      "name": "Ellipse 84",
+      "x": 1,
+      "y": 1,
+      "width": 14,
+      "height": 14,
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#0A0A0A",
+          "alpha": 0.8
+        }
+      ],
+      "suggestedBindings": {
+        "fills": "color/bg/primary"
+      },
+      "tokenOverrides": {
+        "fills": {
+          "alpha": 0.8
+        }
+      }
+    },
+    {
+      "id": "6116:14935",
+      "parent": "6116:14939",
+      "type": "GROUP",
+      "name": "Group 10",
+      "x": 6,
+      "y": 6,
+      "width": 4,
+      "height": 4
+    },
+    {
+      "id": "6116:14936",
+      "parent": "6116:14935",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 6.001,
+      "y": 6.002,
+      "width": 0,
+      "height": 5.652,
+      "rotation": 45,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "6116:14937",
+      "parent": "6116:14935",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 6,
+      "y": 10,
+      "width": 5.657,
+      "height": 0,
+      "rotation": 45,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "6419:9411",
+      "parent": "11001:11948",
+      "type": "COMPONENT_SET",
+      "name": "路径",
+      "x": 11,
+      "y": 223.616,
+      "width": 82,
+      "height": 56,
+      "radius": 5,
+      "visibleStroke": {
+        "width": 1,
+        "align": "INSIDE",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#8A38F5",
+            "alpha": 1
+          }
+        ]
+      },
+      "url": "https://www.figma.com/design/AE5JoL7Rvkjttf7UTWdGZS/DesignSystem?node-id=6419-9411"
+    },
+    {
+      "id": "6400:8061",
+      "parent": "6419:9411",
+      "type": "COMPONENT",
+      "name": "类型=贝塞尔",
+      "x": 16,
+      "y": 20,
+      "width": 16,
+      "height": 16,
+      "visibleFills": [],
+      "url": "https://www.figma.com/design/AE5JoL7Rvkjttf7UTWdGZS/DesignSystem?node-id=6400-8061"
+    },
+    {
+      "id": "6400:8057",
+      "parent": "6400:8061",
+      "type": "GROUP",
+      "name": "Group 6",
+      "x": 2,
+      "y": 1,
+      "width": 12,
+      "height": 14
+    },
+    {
+      "id": "6400:8058",
+      "parent": "6400:8057",
+      "type": "VECTOR",
+      "name": "Vector 11",
+      "x": 14,
+      "y": 3,
+      "width": 10,
+      "height": 12,
+      "rotation": -90,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "6400:8059",
+      "parent": "6400:8057",
+      "type": "RECTANGLE",
+      "name": "Rectangle 5",
+      "x": 13,
+      "y": 1,
+      "width": 4,
+      "height": 5,
+      "rotation": -90,
+      "radius": 34,
+      "visibleStroke": {
+        "width": 1,
+        "align": "INSIDE",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "cornerRadius": "raidos/radius-full",
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "6400:8060",
+      "parent": "6400:8057",
+      "type": "RECTANGLE",
+      "name": "Rectangle 6",
+      "x": 8,
+      "y": 11,
+      "width": 4,
+      "height": 5,
+      "rotation": -90,
+      "radius": 29,
+      "visibleStroke": {
+        "width": 1,
+        "align": "INSIDE",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "cornerRadius": "raidos/radius-full",
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "6419:9412",
+      "parent": "6419:9411",
+      "type": "COMPONENT",
+      "name": "类型=直线",
+      "x": 50,
+      "y": 20,
+      "width": 16,
+      "height": 16,
+      "visibleFills": [],
+      "url": "https://www.figma.com/design/AE5JoL7Rvkjttf7UTWdGZS/DesignSystem?node-id=6419-9412"
+    },
+    {
+      "id": "6419:9413",
+      "parent": "6419:9412",
+      "type": "GROUP",
+      "name": "Group 6",
+      "x": 3,
+      "y": 1,
+      "width": 10,
+      "height": 14
+    },
+    {
+      "id": "6419:9414",
+      "parent": "6419:9413",
+      "type": "VECTOR",
+      "name": "Vector 11",
+      "x": 13,
+      "y": 3,
+      "width": 10,
+      "height": 10,
+      "rotation": -90,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "6419:9415",
+      "parent": "6419:9413",
+      "type": "RECTANGLE",
+      "name": "Rectangle 5",
+      "x": 13,
+      "y": 1,
+      "width": 4,
+      "height": 5,
+      "rotation": -90,
+      "visibleStroke": {
+        "width": 1,
+        "align": "INSIDE",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "6419:9416",
+      "parent": "6419:9413",
+      "type": "RECTANGLE",
+      "name": "Rectangle 6",
+      "x": 8,
+      "y": 11,
+      "width": 4,
+      "height": 5,
+      "rotation": -90,
+      "visibleStroke": {
+        "width": 1,
+        "align": "INSIDE",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "6601:7794",
+      "parent": "11001:11948",
+      "type": "COMPONENT",
+      "name": "Frame",
+      "x": 225,
+      "y": 546,
+      "width": 16,
+      "height": 16,
+      "visibleFills": [],
+      "url": "https://www.figma.com/design/AE5JoL7Rvkjttf7UTWdGZS/DesignSystem?node-id=6601-7794"
+    },
+    {
+      "id": "6601:7789",
+      "parent": "6601:7794",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 2,
+      "y": 2.317,
+      "width": 12,
+      "height": 3.6,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "6601:7790",
+      "parent": "6601:7794",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 2,
+      "y": 5.467,
+      "width": 12,
+      "height": 3.15,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "6601:7791",
+      "parent": "6601:7794",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 2,
+      "y": 8.167,
+      "width": 12,
+      "height": 3.15,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "6601:7792",
+      "parent": "6601:7794",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 2,
+      "y": 10.867,
+      "width": 12,
+      "height": 3.15,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "6680:8494",
+      "parent": "11001:11948",
+      "type": "COMPONENT_SET",
+      "name": "点位",
+      "x": 111,
+      "y": 228,
+      "width": 121,
+      "height": 52,
+      "radius": 5,
+      "visibleStroke": {
+        "width": 1,
+        "align": "INSIDE",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#8A38F5",
+            "alpha": 1
+          }
+        ]
+      },
+      "url": "https://www.figma.com/design/AE5JoL7Rvkjttf7UTWdGZS/DesignSystem?node-id=6680-8494"
+    },
+    {
+      "id": "6400:8006",
+      "parent": "6680:8494",
+      "type": "COMPONENT",
+      "name": "类型=普通",
+      "x": 14.242,
+      "y": 19.616,
+      "width": 16,
+      "height": 16,
+      "visibleFills": [],
+      "url": "https://www.figma.com/design/AE5JoL7Rvkjttf7UTWdGZS/DesignSystem?node-id=6400-8006"
+    },
+    {
+      "id": "6400:7976",
+      "parent": "6400:8006",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 3.45,
+      "y": 1.5,
+      "width": 9.1,
+      "height": 13,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "6680:8501",
+      "parent": "6680:8494",
+      "type": "COMPONENT",
+      "name": "类型=托盘",
+      "x": 51.121,
+      "y": 19.616,
+      "width": 16,
+      "height": 16,
+      "visibleFills": [],
+      "url": "https://www.figma.com/design/AE5JoL7Rvkjttf7UTWdGZS/DesignSystem?node-id=6680-8501"
+    },
+    {
+      "id": "6680:8503",
+      "parent": "6680:8501",
+      "type": "VECTOR",
+      "name": "Vector 27",
+      "x": 2.082,
+      "y": 11.648,
+      "width": 11.837,
+      "height": 2.526,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "6680:8504",
+      "parent": "6680:8501",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 5.283,
+      "y": 1.76,
+      "width": 5.435,
+      "height": 7.764,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "7563:11800",
+      "parent": "6680:8494",
+      "type": "COMPONENT",
+      "name": "类型=禁止区域",
+      "x": 88,
+      "y": 19.616,
+      "width": 16,
+      "height": 16,
+      "url": "https://www.figma.com/design/AE5JoL7Rvkjttf7UTWdGZS/DesignSystem?node-id=7563-11800"
+    },
+    {
+      "id": "7563:11796",
+      "parent": "7563:11800",
+      "type": "VECTOR",
+      "name": "Vector 28",
+      "x": 1.5,
+      "y": 2.227,
+      "width": 13,
+      "height": 11.546,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "7563:11797",
+      "parent": "7563:11800",
+      "type": "ELLIPSE",
+      "name": "Ellipse 85",
+      "x": 5.151,
+      "y": 4.919,
+      "width": 5.918,
+      "height": 6.162,
+      "visibleStroke": {
+        "width": 1,
+        "align": "INSIDE",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "7563:11798",
+      "parent": "7563:11800",
+      "type": "VECTOR",
+      "name": "Vector 29",
+      "x": 5.656,
+      "y": 8,
+      "width": 4.64,
+      "height": 0,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "6863:7790",
+      "parent": "11001:11948",
+      "type": "COMPONENT",
+      "name": "成功",
+      "x": 292,
+      "y": 576,
+      "width": 16,
+      "height": 16,
+      "visibleFills": [],
+      "url": "https://www.figma.com/design/AE5JoL7Rvkjttf7UTWdGZS/DesignSystem?node-id=6863-7790"
+    },
+    {
+      "id": "6863:7759",
+      "parent": "6863:7790",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 1.333,
+      "y": 1.333,
+      "width": 13.333,
+      "height": 13.333,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "6863:7760",
+      "parent": "6863:7790",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 5.333,
+      "y": 6,
+      "width": 6,
+      "height": 4,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "7074:8681",
+      "parent": "11001:11948",
+      "type": "COMPONENT",
+      "name": "成功",
+      "x": 72,
+      "y": 410,
+      "width": 16,
+      "height": 16,
+      "visibleFills": [],
+      "url": "https://www.figma.com/design/AE5JoL7Rvkjttf7UTWdGZS/DesignSystem?node-id=7074-8681"
+    },
+    {
+      "id": "7074:8679",
+      "parent": "7074:8681",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 1.667,
+      "y": 3.667,
+      "width": 12.667,
+      "height": 8.667,
+      "visibleStroke": {
+        "width": 1.2799999713897705,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "7571:12203",
+      "parent": "11001:11948",
+      "type": "COMPONENT",
+      "name": "擦除",
+      "x": 244,
+      "y": 247.616,
+      "width": 16,
+      "height": 16,
+      "visibleFills": [],
+      "url": "https://www.figma.com/design/AE5JoL7Rvkjttf7UTWdGZS/DesignSystem?node-id=7571-12203"
+    },
+    {
+      "id": "7571:12200",
+      "parent": "7571:12203",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 1.333,
+      "y": 14,
+      "width": 13.333,
+      "height": 0,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "7571:12201",
+      "parent": "7571:12203",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 2.333,
+      "y": 1.333,
+      "width": 11.333,
+      "height": 10,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "7572:12862",
+      "parent": "11001:11948",
+      "type": "COMPONENT_SET",
+      "name": "刷新旋转",
+      "x": 11,
+      "y": 290,
+      "width": 122,
+      "height": 56,
+      "radius": 5,
+      "visibleStroke": {
+        "width": 1,
+        "align": "INSIDE",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#8A38F5",
+            "alpha": 1
+          }
+        ]
+      },
+      "url": "https://www.figma.com/design/AE5JoL7Rvkjttf7UTWdGZS/DesignSystem?node-id=7572-12862"
+    },
+    {
+      "id": "2178:2481",
+      "parent": "7572:12862",
+      "type": "COMPONENT",
+      "name": "类型=旋转",
+      "x": 18,
+      "y": 21,
+      "width": 16,
+      "height": 16,
+      "visibleFills": [],
+      "url": "https://www.figma.com/design/AE5JoL7Rvkjttf7UTWdGZS/DesignSystem?node-id=2178-2481"
+    },
+    {
+      "id": "2178:2480",
+      "parent": "2178:2481",
+      "type": "GROUP",
+      "name": "Group 9",
+      "x": 1.235,
+      "y": 2,
+      "width": 13.274,
+      "height": 12
+    },
+    {
+      "id": "2178:2477",
+      "parent": "2178:2480",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 1.235,
+      "y": 2,
+      "width": 11.98,
+      "height": 12,
+      "visibleStroke": {
+        "width": 1.0909091234207153,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "2178:2478",
+      "parent": "2178:2480",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 9.943,
+      "y": 4.693,
+      "width": 4.566,
+      "height": 3.222,
+      "visibleStroke": {
+        "width": 1.0909091234207153,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "7572:12868",
+      "parent": "7572:12862",
+      "type": "COMPONENT",
+      "name": "类型=刷新",
+      "x": 48,
+      "y": 21,
+      "width": 16,
+      "height": 16,
+      "visibleFills": [],
+      "url": "https://www.figma.com/design/AE5JoL7Rvkjttf7UTWdGZS/DesignSystem?node-id=7572-12868"
+    },
+    {
+      "id": "7572:12864",
+      "parent": "7572:12868",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 14,
+      "y": 2.667,
+      "width": 0,
+      "height": 5.333,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "7572:12865",
+      "parent": "7572:12868",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 2,
+      "y": 8,
+      "width": 0,
+      "height": 5.333,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "7572:12866",
+      "parent": "7572:12868",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 2,
+      "y": 2,
+      "width": 12,
+      "height": 12,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "7572:13578",
+      "parent": "7572:12862",
+      "type": "COMPONENT",
+      "name": "类型=重置",
+      "x": 78,
+      "y": 21,
+      "width": 16,
+      "height": 16,
+      "visibleFills": [],
+      "url": "https://www.figma.com/design/AE5JoL7Rvkjttf7UTWdGZS/DesignSystem?node-id=7572-13578"
+    },
+    {
+      "id": "7572:13553",
+      "parent": "7572:13578",
+      "type": "GROUP",
+      "name": "Group 9",
+      "x": 13.321,
+      "y": 3.194,
+      "width": 10.87,
+      "height": 4.914,
+      "rotation": -180
+    },
+    {
+      "id": "7572:13554",
+      "parent": "7572:13553",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 13.321,
+      "y": 3.194,
+      "width": 9.811,
+      "height": 4.914,
+      "rotation": -180,
+      "visibleStroke": {
+        "width": 0.893369197845459,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "7572:13555",
+      "parent": "7572:13553",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 6.19,
+      "y": 5.4,
+      "width": 3.739,
+      "height": 2.638,
+      "rotation": -180,
+      "visibleStroke": {
+        "width": 0.893369197845459,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "7572:13556",
+      "parent": "7572:13578",
+      "type": "LINE",
+      "name": "Line 5",
+      "x": 2,
+      "y": 12.806,
+      "width": 12,
+      "height": 0,
+      "visibleStroke": {
+        "width": 0.893369197845459,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "7793:9105",
+      "parent": "11001:11948",
+      "type": "COMPONENT",
+      "name": "wifi",
+      "x": 149,
+      "y": 437,
+      "width": 16,
+      "height": 16,
+      "visibleFills": [],
+      "url": "https://www.figma.com/design/AE5JoL7Rvkjttf7UTWdGZS/DesignSystem?node-id=7793-9105"
+    },
+    {
+      "id": "7793:9100",
+      "parent": "7793:9105",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 1.455,
+      "y": 2.909,
+      "width": 13.333,
+      "height": 2.655,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "7793:9101",
+      "parent": "7793:9105",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 3.455,
+      "y": 5.909,
+      "width": 9.333,
+      "height": 1.933,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "7793:9102",
+      "parent": "7793:9105",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 5.455,
+      "y": 8.909,
+      "width": 5.333,
+      "height": 1.105,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "7793:9103",
+      "parent": "7793:9105",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 7.295,
+      "y": 10.909,
+      "width": 1.667,
+      "height": 1.667,
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 1
+        }
+      ],
+      "suggestedBindings": {
+        "fills": "color/text/primary"
+      }
+    },
+    {
+      "id": "8154:13015",
+      "parent": "11001:11948",
+      "type": "COMPONENT",
+      "name": "同步",
+      "x": 96,
+      "y": 408,
+      "width": 16,
+      "height": 16,
+      "visibleFills": [],
+      "url": "https://www.figma.com/design/AE5JoL7Rvkjttf7UTWdGZS/DesignSystem?node-id=8154-13015"
+    },
+    {
+      "id": "8153:13010",
+      "parent": "8154:13015",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 6,
+      "y": 1.667,
+      "width": 6.667,
+      "height": 8.667,
+      "visibleStroke": {
+        "width": 0.8899999856948853,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "8153:13011",
+      "parent": "8154:13015",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 3.333,
+      "y": 7,
+      "width": 6.667,
+      "height": 7.333,
+      "visibleStroke": {
+        "width": 0.8899999856948853,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "8153:13012",
+      "parent": "8154:13015",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 10.667,
+      "y": 1.667,
+      "width": 4,
+      "height": 2,
+      "visibleStroke": {
+        "width": 0.8899999856948853,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "8153:13013",
+      "parent": "8154:13015",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 1.333,
+      "y": 12.333,
+      "width": 4,
+      "height": 2,
+      "visibleStroke": {
+        "width": 0.8899999856948853,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "8204:13880",
+      "parent": "11001:11948",
+      "type": "COMPONENT",
+      "name": "图层",
+      "x": 179,
+      "y": 436,
+      "width": 16,
+      "height": 16,
+      "visibleFills": [],
+      "url": "https://www.figma.com/design/AE5JoL7Rvkjttf7UTWdGZS/DesignSystem?node-id=8204-13880"
+    },
+    {
+      "id": "8204:13847",
+      "parent": "8204:13880",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 2.005,
+      "y": 2.3,
+      "width": 12,
+      "height": 4.2,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "8204:13848",
+      "parent": "8204:13880",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 2.005,
+      "y": 6.8,
+      "width": 12,
+      "height": 2.1,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "8204:13849",
+      "parent": "8204:13880",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 2.005,
+      "y": 9.201,
+      "width": 12,
+      "height": 2.1,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "8204:13850",
+      "parent": "8204:13880",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 2.005,
+      "y": 11.601,
+      "width": 12,
+      "height": 2.1,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "8206:14146",
+      "parent": "11001:11948",
+      "type": "COMPONENT_SET",
+      "name": "眼睛",
+      "x": 148,
+      "y": 293,
+      "width": 123,
+      "height": 56,
+      "radius": 5,
+      "visibleStroke": {
+        "width": 1,
+        "align": "INSIDE",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#8A38F5",
+            "alpha": 1
+          }
+        ]
+      },
+      "url": "https://www.figma.com/design/AE5JoL7Rvkjttf7UTWdGZS/DesignSystem?node-id=8206-14146"
+    },
+    {
+      "id": "6116:15402",
+      "parent": "8206:14146",
+      "type": "COMPONENT",
+      "name": "状态=显示",
+      "x": 20,
+      "y": 20,
+      "width": 16,
+      "height": 16,
+      "visibleFills": [],
+      "url": "https://www.figma.com/design/AE5JoL7Rvkjttf7UTWdGZS/DesignSystem?node-id=6116-15402"
+    },
+    {
+      "id": "6116:15399",
+      "parent": "6116:15402",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 1.333,
+      "y": 4,
+      "width": 13.333,
+      "height": 8,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "6116:15400",
+      "parent": "6116:15402",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 6.333,
+      "y": 6.333,
+      "width": 3.333,
+      "height": 3.333,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "8206:14147",
+      "parent": "8206:14146",
+      "type": "COMPONENT",
+      "name": "状态=隐藏",
+      "x": 65,
+      "y": 20,
+      "width": 16,
+      "height": 16,
+      "visibleFills": [],
+      "url": "https://www.figma.com/design/AE5JoL7Rvkjttf7UTWdGZS/DesignSystem?node-id=8206-14147"
+    },
+    {
+      "id": "8206:14156",
+      "parent": "8206:14147",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 1.333,
+      "y": 4,
+      "width": 13.333,
+      "height": 8,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "8206:14157",
+      "parent": "8206:14147",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 6.333,
+      "y": 6.874,
+      "width": 2.833,
+      "height": 2.793,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "8206:14158",
+      "parent": "8206:14147",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 3,
+      "y": 2.5,
+      "width": 10.5,
+      "height": 11,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "8206:14206",
+      "parent": "11001:11948",
+      "type": "COMPONENT",
+      "name": "尺子",
+      "x": 149,
+      "y": 463,
+      "width": 16,
+      "height": 16,
+      "visibleFills": [],
+      "url": "https://www.figma.com/design/AE5JoL7Rvkjttf7UTWdGZS/DesignSystem?node-id=8206-14206"
+    },
+    {
+      "id": "8206:14198",
+      "parent": "8206:14206",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 1.333,
+      "y": 1.333,
+      "width": 13.333,
+      "height": 13.333,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "8206:14199",
+      "parent": "8206:14206",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 2.583,
+      "y": 2.583,
+      "width": 7.5,
+      "height": 7.5,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "8206:14200",
+      "parent": "8206:14206",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 3,
+      "y": 9.667,
+      "width": 1.333,
+      "height": 1.333,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "8206:14201",
+      "parent": "8206:14206",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 4.667,
+      "y": 8,
+      "width": 2,
+      "height": 2,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "8206:14202",
+      "parent": "8206:14206",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 6.333,
+      "y": 6.333,
+      "width": 1.333,
+      "height": 1.333,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "8206:14203",
+      "parent": "8206:14206",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 8,
+      "y": 4.667,
+      "width": 2,
+      "height": 2,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "8206:14204",
+      "parent": "8206:14206",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 9.667,
+      "y": 3,
+      "width": 1.333,
+      "height": 1.333,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "8206:14578",
+      "parent": "11001:11948",
+      "type": "COMPONENT",
+      "name": "定位",
+      "x": 178,
+      "y": 463,
+      "width": 16,
+      "height": 16,
+      "url": "https://www.figma.com/design/AE5JoL7Rvkjttf7UTWdGZS/DesignSystem?node-id=8206-14578"
+    },
+    {
+      "id": "8206:14573",
+      "parent": "8206:14578",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 3,
+      "y": 2,
+      "width": 10.065,
+      "height": 12,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "8206:14574",
+      "parent": "8206:14578",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 6.097,
+      "y": 5.097,
+      "width": 3.871,
+      "height": 3.871,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "8237:17194",
+      "parent": "11001:11948",
+      "type": "COMPONENT",
+      "name": "放大",
+      "x": 206,
+      "y": 462,
+      "width": 16,
+      "height": 16,
+      "visibleFills": [],
+      "url": "https://www.figma.com/design/AE5JoL7Rvkjttf7UTWdGZS/DesignSystem?node-id=8237-17194"
+    },
+    {
+      "id": "8237:17185",
+      "parent": "8237:17194",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 2,
+      "y": 2,
+      "width": 3.333,
+      "height": 3.3,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "8237:17186",
+      "parent": "8237:17194",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 2,
+      "y": 10.667,
+      "width": 3.333,
+      "height": 3.3,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "8237:17187",
+      "parent": "8237:17194",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 10.7,
+      "y": 10.667,
+      "width": 3.3,
+      "height": 3.3,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "8237:17188",
+      "parent": "8237:17194",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 10.667,
+      "y": 2,
+      "width": 3.3,
+      "height": 3.3,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "8237:17189",
+      "parent": "8237:17194",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 11,
+      "y": 2,
+      "width": 3,
+      "height": 3,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "8237:17190",
+      "parent": "8237:17194",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 11,
+      "y": 11,
+      "width": 3,
+      "height": 3,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "8237:17191",
+      "parent": "8237:17194",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 2,
+      "y": 11,
+      "width": 3,
+      "height": 3,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "8237:17192",
+      "parent": "8237:17194",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 2,
+      "y": 2,
+      "width": 3,
+      "height": 3,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "color/text/primary"
+      }
+    }
+  ],
+  "bindingSummary": {
+    "originalProperties": 9,
+    "inferredExact": 190,
+    "inferredFullRadius": 2,
+    "inferredWithPaintAlpha": 1
+  }
+}

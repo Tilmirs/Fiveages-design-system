@@ -1,0 +1,206 @@
+{
+  "title": "开关",
+  "page": "Switch",
+  "pageId": "11001:11898",
+  "frame": "dark",
+  "frameId": "11001:11899",
+  "figma": "https://www.figma.com/design/AE5JoL7Rvkjttf7UTWdGZS/DesignSystem?node-id=11001-11899",
+  "image": "../../assets/examples/switch.png",
+  "units": "px",
+  "layers": [
+    {
+      "id": "11001:11899",
+      "parent": "11001:11898",
+      "type": "FRAME",
+      "name": "dark",
+      "x": 14,
+      "y": 26,
+      "width": 376,
+      "height": 380,
+      "radius": 2,
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#000000",
+          "alpha": 1
+        }
+      ],
+      "visibleStroke": {
+        "width": 1,
+        "align": "INSIDE",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 0.1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "cornerRadius": "raidos/radius-2",
+        "strokes": "base/white/600"
+      }
+    },
+    {
+      "id": "3064:3829",
+      "parent": "11001:11899",
+      "type": "COMPONENT_SET",
+      "name": "开关",
+      "x": 141,
+      "y": 143,
+      "width": 95,
+      "height": 94,
+      "radius": 5,
+      "visibleStroke": {
+        "width": 1,
+        "align": "INSIDE",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#8A38F5",
+            "alpha": 1
+          }
+        ]
+      },
+      "url": "https://www.figma.com/design/AE5JoL7Rvkjttf7UTWdGZS/DesignSystem?node-id=3064-3829"
+    },
+    {
+      "id": "3064:3827",
+      "parent": "3064:3829",
+      "type": "COMPONENT",
+      "name": "开关=on",
+      "x": 17,
+      "y": 15,
+      "width": 46,
+      "height": 24,
+      "layout": {
+        "direction": "HORIZONTAL",
+        "primaryAxisAlign": "MAX",
+        "counterAxisAlign": "CENTER",
+        "gap": 10,
+        "paddingTop": 4,
+        "paddingRight": 4,
+        "paddingBottom": 4,
+        "paddingLeft": 8
+      },
+      "radius": 55,
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FE8812",
+          "alpha": 1,
+          "token": "color/other/main"
+        }
+      ],
+      "bindings": {
+        "fills": "color/other/main"
+      },
+      "url": "https://www.figma.com/design/AE5JoL7Rvkjttf7UTWdGZS/DesignSystem?node-id=3064-3827",
+      "suggestedBindings": {
+        "itemSpacing": "Spacing/spacing-10",
+        "paddingTop": "Spacing/spacing-4",
+        "paddingRight": "Spacing/spacing-4",
+        "paddingBottom": "Spacing/spacing-4",
+        "paddingLeft": "Spacing/spacing-8",
+        "cornerRadius": "raidos/radius-full"
+      }
+    },
+    {
+      "id": "3064:3823",
+      "parent": "3064:3827",
+      "type": "RECTANGLE",
+      "name": "Rectangle 14",
+      "x": 28,
+      "y": 5,
+      "width": 14,
+      "height": 14,
+      "radius": 57,
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 1,
+          "token": "color/text/primary"
+        }
+      ],
+      "bindings": {
+        "fills": "color/text/primary"
+      },
+      "suggestedBindings": {
+        "cornerRadius": "raidos/radius-full"
+      }
+    },
+    {
+      "id": "3064:3828",
+      "parent": "3064:3829",
+      "type": "COMPONENT",
+      "name": "开关=off",
+      "x": 17,
+      "y": 53,
+      "width": 46,
+      "height": 24,
+      "layout": {
+        "direction": "HORIZONTAL",
+        "primaryAxisAlign": "MIN",
+        "counterAxisAlign": "CENTER",
+        "gap": 10,
+        "paddingTop": 4,
+        "paddingRight": 4,
+        "paddingBottom": 4,
+        "paddingLeft": 4
+      },
+      "radius": 55,
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 0.07,
+          "token": "color/fill/primary"
+        }
+      ],
+      "bindings": {
+        "fills": "color/fill/primary"
+      },
+      "url": "https://www.figma.com/design/AE5JoL7Rvkjttf7UTWdGZS/DesignSystem?node-id=3064-3828",
+      "suggestedBindings": {
+        "itemSpacing": "Spacing/spacing-10",
+        "paddingTop": "Spacing/spacing-4",
+        "paddingRight": "Spacing/spacing-4",
+        "paddingBottom": "Spacing/spacing-4",
+        "paddingLeft": "Spacing/spacing-4",
+        "cornerRadius": "raidos/radius-full"
+      }
+    },
+    {
+      "id": "3064:3826",
+      "parent": "3064:3828",
+      "type": "RECTANGLE",
+      "name": "Rectangle 14",
+      "x": 4,
+      "y": 5,
+      "width": 14,
+      "height": 14,
+      "radius": 57,
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 0.4,
+          "token": "color/text/quaternary"
+        }
+      ],
+      "bindings": {
+        "fills": "color/text/quaternary"
+      },
+      "suggestedBindings": {
+        "cornerRadius": "raidos/radius-full"
+      }
+    }
+  ],
+  "bindingSummary": {
+    "originalProperties": 4,
+    "inferredExact": 12,
+    "inferredFullRadius": 4,
+    "inferredWithPaintAlpha": 0
+  }
+}

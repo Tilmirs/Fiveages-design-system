@@ -1,0 +1,4397 @@
+{
+  "title": "表格与分页",
+  "page": "Calendar",
+  "pageId": "11001:11767",
+  "frame": "example",
+  "frameId": "11001:11769",
+  "figma": "https://www.figma.com/design/AE5JoL7Rvkjttf7UTWdGZS/DesignSystem?node-id=11001-11769",
+  "image": "../../assets/examples/calendar.png",
+  "units": "px",
+  "layers": [
+    {
+      "id": "11001:11769",
+      "parent": "11001:11767",
+      "type": "FRAME",
+      "name": "example",
+      "x": 0,
+      "y": 0,
+      "width": 1237,
+      "height": 989,
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#000000",
+          "alpha": 1
+        }
+      ]
+    },
+    {
+      "id": "2062:20968",
+      "parent": "11001:11769",
+      "type": "COMPONENT",
+      "name": "导航",
+      "x": 81,
+      "y": 621,
+      "width": 562.222,
+      "height": 28,
+      "layout": {
+        "direction": "HORIZONTAL",
+        "primaryAxisAlign": "MIN",
+        "counterAxisAlign": "CENTER",
+        "gap": 18,
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0
+      },
+      "url": "https://www.figma.com/design/AE5JoL7Rvkjttf7UTWdGZS/DesignSystem?node-id=2062-20968"
+    },
+    {
+      "id": "2062:21618",
+      "parent": "2062:20968",
+      "type": "TEXT",
+      "name": "共23页",
+      "x": 0,
+      "y": 7,
+      "width": 107,
+      "height": 14,
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 0.6,
+          "token": "color/text/tertiary"
+        }
+      ],
+      "text": {
+        "content": "第 1 页/共 24 页",
+        "family": null,
+        "style": null,
+        "size": 14,
+        "weight": null,
+        "lineHeight": 14,
+        "lineHeightUnit": "PIXELS",
+        "align": "LEFT",
+        "letterSpacing": 0,
+        "letterSpacingUnit": "PIXELS"
+      },
+      "textRuns": [
+        {
+          "start": 0,
+          "end": 2,
+          "family": "Alibaba PuHuiTi 3.0",
+          "style": "45 Light",
+          "weight": 300,
+          "size": 14
+        },
+        {
+          "start": 2,
+          "end": 3,
+          "family": "Alibaba PuHuiTi 3.0",
+          "style": "55 Regular L3",
+          "weight": 400,
+          "size": 14
+        },
+        {
+          "start": 3,
+          "end": 7,
+          "family": "Alibaba PuHuiTi 3.0",
+          "style": "45 Light",
+          "weight": 300,
+          "size": 14
+        },
+        {
+          "start": 7,
+          "end": 11,
+          "family": "Alibaba PuHuiTi 3.0",
+          "style": "55 Regular L3",
+          "weight": 400,
+          "size": 14
+        },
+        {
+          "start": 11,
+          "end": 12,
+          "family": "Alibaba PuHuiTi 3.0",
+          "style": "45 Light",
+          "weight": 300,
+          "size": 14
+        }
+      ],
+      "bindings": {
+        "fills": "color/text/tertiary",
+        "fontWeight": [
+          "font/weight/meidum",
+          "font/weight/regular"
+        ],
+        "textRangeFills": "color/text/tertiary"
+      },
+      "suggestedBindings": {
+        "fontSize": "font/size/secondary"
+      }
+    },
+    {
+      "id": "2062:20936",
+      "parent": "2062:20968",
+      "type": "FRAME",
+      "name": "Frame 1171275157",
+      "x": 125,
+      "y": 0,
+      "width": 313.222,
+      "height": 28,
+      "layout": {
+        "direction": "HORIZONTAL",
+        "primaryAxisAlign": "MIN",
+        "counterAxisAlign": "CENTER",
+        "gap": 16,
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0
+      },
+      "suggestedBindings": {
+        "itemSpacing": "Spacing/spacing-16"
+      }
+    },
+    {
+      "id": "2062:20937",
+      "parent": "2062:20936",
+      "type": "FRAME",
+      "name": "Frame 1171275158",
+      "x": 0,
+      "y": 0,
+      "width": 28,
+      "height": 28,
+      "layout": {
+        "direction": "HORIZONTAL",
+        "primaryAxisAlign": "MIN",
+        "counterAxisAlign": "MIN",
+        "gap": 10,
+        "paddingTop": 6,
+        "paddingRight": 6,
+        "paddingBottom": 6,
+        "paddingLeft": 6
+      },
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 0.12,
+            "token": "boder/secondary"
+          }
+        ]
+      },
+      "bindings": {
+        "strokes": "boder/secondary"
+      },
+      "suggestedBindings": {
+        "itemSpacing": "Spacing/spacing-10",
+        "paddingTop": "Spacing/spacing-6",
+        "paddingRight": "Spacing/spacing-6",
+        "paddingBottom": "Spacing/spacing-6",
+        "paddingLeft": "Spacing/spacing-6"
+      }
+    },
+    {
+      "id": "2062:20938",
+      "parent": "2062:20937",
+      "type": "INSTANCE",
+      "name": "下拉",
+      "x": 6,
+      "y": 6,
+      "width": 16,
+      "height": 16,
+      "variant": {
+        "方向": "左"
+      }
+    },
+    {
+      "id": "I2062:20938;295:748",
+      "parent": "2062:20938",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 5.833,
+      "y": 3.333,
+      "width": 4.667,
+      "height": 9.333,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 0.4,
+            "token": "boder/primary"
+          }
+        ]
+      },
+      "bindings": {
+        "strokes": "boder/primary"
+      }
+    },
+    {
+      "id": "2062:20939",
+      "parent": "2062:20936",
+      "type": "FRAME",
+      "name": "Frame 1171275160",
+      "x": 44,
+      "y": 0,
+      "width": 225.222,
+      "height": 28,
+      "layout": {
+        "direction": "HORIZONTAL",
+        "primaryAxisAlign": "MIN",
+        "counterAxisAlign": "CENTER",
+        "gap": 8,
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0
+      },
+      "suggestedBindings": {
+        "itemSpacing": "Spacing/spacing-8"
+      }
+    },
+    {
+      "id": "2062:20940",
+      "parent": "2062:20939",
+      "type": "FRAME",
+      "name": "Frame 1171275156",
+      "x": 0,
+      "y": 0,
+      "width": 28,
+      "height": 28,
+      "layout": {
+        "direction": "VERTICAL",
+        "primaryAxisAlign": "CENTER",
+        "counterAxisAlign": "CENTER",
+        "gap": 10,
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0
+      },
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 0.07,
+          "token": "color/fill/primary"
+        }
+      ],
+      "bindings": {
+        "fills": "color/fill/primary"
+      },
+      "suggestedBindings": {
+        "itemSpacing": "Spacing/spacing-10"
+      }
+    },
+    {
+      "id": "2062:20941",
+      "parent": "2062:20940",
+      "type": "TEXT",
+      "name": "1",
+      "x": 9.5,
+      "y": 4,
+      "width": 9,
+      "height": 20,
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 1
+        }
+      ],
+      "text": {
+        "content": "1",
+        "family": "Alibaba PuHuiTi 3.0",
+        "style": "55 Regular L3",
+        "size": 14,
+        "weight": 400,
+        "lineHeight": "AUTO",
+        "lineHeightUnit": "AUTO",
+        "align": "LEFT",
+        "letterSpacing": 0,
+        "letterSpacingUnit": "PIXELS"
+      },
+      "bindings": {
+        "fontWeight": "font/weight/meidum"
+      },
+      "suggestedBindings": {
+        "fontSize": "font/size/secondary",
+        "fills": "color/text/primary"
+      }
+    },
+    {
+      "id": "2062:20942",
+      "parent": "2062:20939",
+      "type": "FRAME",
+      "name": "Frame 1171275151",
+      "x": 36,
+      "y": 0,
+      "width": 28,
+      "height": 28,
+      "layout": {
+        "direction": "VERTICAL",
+        "primaryAxisAlign": "CENTER",
+        "counterAxisAlign": "CENTER",
+        "gap": 10,
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0
+      },
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 0.12,
+            "token": "boder/secondary"
+          }
+        ]
+      },
+      "bindings": {
+        "strokes": "boder/secondary"
+      },
+      "suggestedBindings": {
+        "itemSpacing": "Spacing/spacing-10"
+      }
+    },
+    {
+      "id": "2062:20943",
+      "parent": "2062:20942",
+      "type": "TEXT",
+      "name": "2",
+      "x": 10,
+      "y": 7,
+      "width": 8,
+      "height": 14,
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 0.8,
+          "token": "color/text/secondary"
+        }
+      ],
+      "text": {
+        "content": "2",
+        "family": "Alibaba PuHuiTi 3.0",
+        "style": "45 Light",
+        "size": 14,
+        "weight": 300,
+        "lineHeight": 14,
+        "lineHeightUnit": "PIXELS",
+        "align": "RIGHT",
+        "letterSpacing": 0,
+        "letterSpacingUnit": "PIXELS"
+      },
+      "bindings": {
+        "fills": "color/text/secondary",
+        "fontWeight": "font/weight/regular"
+      },
+      "suggestedBindings": {
+        "fontSize": "font/size/secondary"
+      }
+    },
+    {
+      "id": "2062:20944",
+      "parent": "2062:20939",
+      "type": "FRAME",
+      "name": "Frame 1171275152",
+      "x": 72,
+      "y": 0,
+      "width": 28,
+      "height": 28,
+      "layout": {
+        "direction": "VERTICAL",
+        "primaryAxisAlign": "CENTER",
+        "counterAxisAlign": "CENTER",
+        "gap": 10,
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0
+      },
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 0.12,
+            "token": "boder/secondary"
+          }
+        ]
+      },
+      "bindings": {
+        "strokes": "boder/secondary"
+      },
+      "suggestedBindings": {
+        "itemSpacing": "Spacing/spacing-10"
+      }
+    },
+    {
+      "id": "2062:20945",
+      "parent": "2062:20944",
+      "type": "TEXT",
+      "name": "3",
+      "x": 10,
+      "y": 7,
+      "width": 8,
+      "height": 14,
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 0.8,
+          "token": "color/text/secondary"
+        }
+      ],
+      "text": {
+        "content": "3",
+        "family": "Alibaba PuHuiTi 3.0",
+        "style": "45 Light",
+        "size": 14,
+        "weight": 300,
+        "lineHeight": 14,
+        "lineHeightUnit": "PIXELS",
+        "align": "RIGHT",
+        "letterSpacing": 0,
+        "letterSpacingUnit": "PIXELS"
+      },
+      "bindings": {
+        "fills": "color/text/secondary",
+        "fontWeight": "font/weight/regular"
+      },
+      "suggestedBindings": {
+        "fontSize": "font/size/secondary"
+      }
+    },
+    {
+      "id": "2062:20946",
+      "parent": "2062:20939",
+      "type": "FRAME",
+      "name": "Frame 1171275153",
+      "x": 108,
+      "y": 0,
+      "width": 28,
+      "height": 28,
+      "layout": {
+        "direction": "VERTICAL",
+        "primaryAxisAlign": "CENTER",
+        "counterAxisAlign": "CENTER",
+        "gap": 10,
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0
+      },
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 0.12,
+            "token": "boder/secondary"
+          }
+        ]
+      },
+      "bindings": {
+        "strokes": "boder/secondary"
+      },
+      "suggestedBindings": {
+        "itemSpacing": "Spacing/spacing-10"
+      }
+    },
+    {
+      "id": "2062:20947",
+      "parent": "2062:20946",
+      "type": "TEXT",
+      "name": "17",
+      "x": 10,
+      "y": 7,
+      "width": 8,
+      "height": 14,
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 0.8,
+          "token": "color/text/secondary"
+        }
+      ],
+      "text": {
+        "content": "4",
+        "family": "Alibaba PuHuiTi 3.0",
+        "style": "45 Light",
+        "size": 14,
+        "weight": 300,
+        "lineHeight": 14,
+        "lineHeightUnit": "PIXELS",
+        "align": "RIGHT",
+        "letterSpacing": 0,
+        "letterSpacingUnit": "PIXELS"
+      },
+      "bindings": {
+        "fills": "color/text/secondary",
+        "fontWeight": "font/weight/regular"
+      },
+      "suggestedBindings": {
+        "fontSize": "font/size/secondary"
+      }
+    },
+    {
+      "id": "2062:20948",
+      "parent": "2062:20939",
+      "type": "FRAME",
+      "name": "Frame 1171275154",
+      "x": 144,
+      "y": 0,
+      "width": 28,
+      "height": 28,
+      "layout": {
+        "direction": "VERTICAL",
+        "primaryAxisAlign": "CENTER",
+        "counterAxisAlign": "CENTER",
+        "gap": 10,
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0
+      },
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 0.12,
+            "token": "boder/secondary"
+          }
+        ]
+      },
+      "bindings": {
+        "strokes": "boder/secondary"
+      },
+      "suggestedBindings": {
+        "itemSpacing": "Spacing/spacing-10"
+      }
+    },
+    {
+      "id": "2062:20949",
+      "parent": "2062:20948",
+      "type": "TEXT",
+      "name": "16",
+      "x": 10,
+      "y": 7,
+      "width": 8,
+      "height": 14,
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 0.8,
+          "token": "color/text/secondary"
+        }
+      ],
+      "text": {
+        "content": "5",
+        "family": "Alibaba PuHuiTi 3.0",
+        "style": "45 Light",
+        "size": 14,
+        "weight": 300,
+        "lineHeight": 14,
+        "lineHeightUnit": "PIXELS",
+        "align": "RIGHT",
+        "letterSpacing": 0,
+        "letterSpacingUnit": "PIXELS"
+      },
+      "bindings": {
+        "fills": "color/text/secondary",
+        "fontWeight": "font/weight/regular"
+      },
+      "suggestedBindings": {
+        "fontSize": "font/size/secondary"
+      }
+    },
+    {
+      "id": "2062:20950",
+      "parent": "2062:20939",
+      "type": "GROUP",
+      "name": "......",
+      "x": 180,
+      "y": 13.272,
+      "width": 9.222,
+      "height": 1.456
+    },
+    {
+      "id": "2062:20951",
+      "parent": "2062:20950",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 187.766,
+      "y": 13.272,
+      "width": 1.456,
+      "height": 1.456,
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 0.8,
+          "token": "color/text/secondary"
+        }
+      ],
+      "bindings": {
+        "fills": "color/text/secondary"
+      }
+    },
+    {
+      "id": "2062:20952",
+      "parent": "2062:20950",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 183.883,
+      "y": 13.272,
+      "width": 1.456,
+      "height": 1.456,
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 0.8,
+          "token": "color/text/secondary"
+        }
+      ],
+      "bindings": {
+        "fills": "color/text/secondary"
+      }
+    },
+    {
+      "id": "2062:20953",
+      "parent": "2062:20950",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 180,
+      "y": 13.272,
+      "width": 1.456,
+      "height": 1.456,
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 0.8,
+          "token": "color/text/secondary"
+        }
+      ],
+      "bindings": {
+        "fills": "color/text/secondary"
+      }
+    },
+    {
+      "id": "2062:20954",
+      "parent": "2062:20939",
+      "type": "FRAME",
+      "name": "Frame 1171275155",
+      "x": 197.222,
+      "y": 0,
+      "width": 28,
+      "height": 28,
+      "layout": {
+        "direction": "VERTICAL",
+        "primaryAxisAlign": "CENTER",
+        "counterAxisAlign": "CENTER",
+        "gap": 10,
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0
+      },
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 0.12,
+            "token": "boder/secondary"
+          }
+        ]
+      },
+      "bindings": {
+        "strokes": "boder/secondary"
+      },
+      "suggestedBindings": {
+        "itemSpacing": "Spacing/spacing-10"
+      }
+    },
+    {
+      "id": "2062:20955",
+      "parent": "2062:20954",
+      "type": "TEXT",
+      "name": "15",
+      "x": 6,
+      "y": 7,
+      "width": 16,
+      "height": 14,
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 0.8,
+          "token": "color/text/secondary"
+        }
+      ],
+      "text": {
+        "content": "15",
+        "family": "Alibaba PuHuiTi 3.0",
+        "style": "45 Light",
+        "size": 14,
+        "weight": 300,
+        "lineHeight": 14,
+        "lineHeightUnit": "PIXELS",
+        "align": "RIGHT",
+        "letterSpacing": 0,
+        "letterSpacingUnit": "PIXELS"
+      },
+      "bindings": {
+        "fills": "color/text/secondary",
+        "fontWeight": "font/weight/regular"
+      },
+      "suggestedBindings": {
+        "fontSize": "font/size/secondary"
+      }
+    },
+    {
+      "id": "2062:20956",
+      "parent": "2062:20936",
+      "type": "FRAME",
+      "name": "Frame 1171275159",
+      "x": 285.222,
+      "y": 0,
+      "width": 28,
+      "height": 28,
+      "layout": {
+        "direction": "HORIZONTAL",
+        "primaryAxisAlign": "MIN",
+        "counterAxisAlign": "MIN",
+        "gap": 10,
+        "paddingTop": 6,
+        "paddingRight": 6,
+        "paddingBottom": 6,
+        "paddingLeft": 6
+      },
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 0.12,
+            "token": "boder/secondary"
+          }
+        ]
+      },
+      "bindings": {
+        "strokes": "boder/secondary"
+      },
+      "suggestedBindings": {
+        "itemSpacing": "Spacing/spacing-10",
+        "paddingTop": "Spacing/spacing-6",
+        "paddingRight": "Spacing/spacing-6",
+        "paddingBottom": "Spacing/spacing-6",
+        "paddingLeft": "Spacing/spacing-6"
+      }
+    },
+    {
+      "id": "2062:20957",
+      "parent": "2062:20956",
+      "type": "INSTANCE",
+      "name": "下拉",
+      "x": 6,
+      "y": 6,
+      "width": 16,
+      "height": 16,
+      "variant": {
+        "方向": "右"
+      }
+    },
+    {
+      "id": "I2062:20957;295:752",
+      "parent": "2062:20957",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 10.5,
+      "y": 3.333,
+      "width": 4.667,
+      "height": 9.333,
+      "rotation": -180,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 0.8,
+            "token": "boder/press"
+          }
+        ]
+      },
+      "bindings": {
+        "strokes": "boder/press"
+      }
+    },
+    {
+      "id": "2062:20961",
+      "parent": "2062:20968",
+      "type": "TEXT",
+      "name": "9条/页",
+      "x": 456.222,
+      "y": 4,
+      "width": 28,
+      "height": 20,
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 0.4,
+          "token": "color/text/quaternary"
+        }
+      ],
+      "text": {
+        "content": "跳至",
+        "family": "Alibaba PuHuiTi 3.0",
+        "style": "45 Light",
+        "size": 14,
+        "weight": 300,
+        "lineHeight": "AUTO",
+        "lineHeightUnit": "AUTO",
+        "align": "LEFT",
+        "letterSpacing": 0,
+        "letterSpacingUnit": "PIXELS"
+      },
+      "bindings": {
+        "fills": "color/text/quaternary",
+        "fontWeight": "font/weight/regular"
+      },
+      "suggestedBindings": {
+        "fontSize": "font/size/secondary"
+      }
+    },
+    {
+      "id": "2062:20962",
+      "parent": "2062:20968",
+      "type": "FRAME",
+      "name": "Frame 1171275163",
+      "x": 502.222,
+      "y": 0,
+      "width": 28,
+      "height": 28,
+      "layout": {
+        "direction": "HORIZONTAL",
+        "primaryAxisAlign": "CENTER",
+        "counterAxisAlign": "CENTER",
+        "gap": 6,
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0
+      },
+      "visibleStroke": {
+        "width": 1,
+        "align": "INSIDE",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 0.12,
+            "token": "boder/secondary"
+          }
+        ]
+      },
+      "bindings": {
+        "strokes": "boder/secondary"
+      },
+      "suggestedBindings": {
+        "itemSpacing": "Spacing/spacing-6"
+      }
+    },
+    {
+      "id": "2062:20963",
+      "parent": "2062:20968",
+      "type": "TEXT",
+      "name": "9条/页",
+      "x": 548.222,
+      "y": 4,
+      "width": 14,
+      "height": 20,
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 0.4,
+          "token": "color/text/quaternary"
+        }
+      ],
+      "text": {
+        "content": "页",
+        "family": "Alibaba PuHuiTi 3.0",
+        "style": "45 Light",
+        "size": 14,
+        "weight": 300,
+        "lineHeight": "AUTO",
+        "lineHeightUnit": "AUTO",
+        "align": "LEFT",
+        "letterSpacing": 0,
+        "letterSpacingUnit": "PIXELS"
+      },
+      "bindings": {
+        "fills": "color/text/quaternary",
+        "fontWeight": "font/weight/regular"
+      },
+      "suggestedBindings": {
+        "fontSize": "font/size/secondary"
+      }
+    },
+    {
+      "id": "11001:11770",
+      "parent": "11001:11769",
+      "type": "FRAME",
+      "name": "表格",
+      "x": 81,
+      "y": 120,
+      "width": 1024,
+      "height": 432,
+      "layout": {
+        "direction": "HORIZONTAL",
+        "primaryAxisAlign": "MIN",
+        "counterAxisAlign": "CENTER",
+        "gap": 0,
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0
+      }
+    },
+    {
+      "id": "11001:11771",
+      "parent": "11001:11770",
+      "type": "FRAME",
+      "name": "Frame 1171275125",
+      "x": 0,
+      "y": 0,
+      "width": 311.667,
+      "height": 432,
+      "layout": {
+        "direction": "VERTICAL",
+        "primaryAxisAlign": "MIN",
+        "counterAxisAlign": "MIN",
+        "gap": 0,
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0
+      }
+    },
+    {
+      "id": "11001:11772",
+      "parent": "11001:11771",
+      "type": "FRAME",
+      "name": "Frame 1171275123",
+      "x": 0,
+      "y": 0,
+      "width": 311.667,
+      "height": 48,
+      "layout": {
+        "direction": "HORIZONTAL",
+        "primaryAxisAlign": "MIN",
+        "counterAxisAlign": "CENTER",
+        "gap": 16,
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 16
+      },
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 0.04,
+          "token": "color/fill/secondary"
+        }
+      ],
+      "bindings": {
+        "fills": "color/fill/secondary"
+      },
+      "suggestedBindings": {
+        "itemSpacing": "Spacing/spacing-16",
+        "paddingLeft": "Spacing/spacing-16"
+      }
+    },
+    {
+      "id": "11001:11773",
+      "parent": "11001:11772",
+      "type": "INSTANCE",
+      "name": "多选",
+      "x": 16,
+      "y": 16,
+      "width": 16,
+      "height": 16,
+      "variant": {
+        "状态": "多选-未选"
+      },
+      "visibleFills": []
+    },
+    {
+      "id": "I11001:11773;2062:1050",
+      "parent": "11001:11773",
+      "type": "RECTANGLE",
+      "name": "Rectangle 8",
+      "x": 1,
+      "y": 1,
+      "width": 14,
+      "height": 14,
+      "visibleStroke": {
+        "width": 1,
+        "align": "INSIDE",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 0.4,
+            "token": "boder/primary"
+          }
+        ]
+      },
+      "bindings": {
+        "strokes": "boder/primary"
+      }
+    },
+    {
+      "id": "11001:11774",
+      "parent": "11001:11772",
+      "type": "TEXT",
+      "name": "姿态",
+      "x": 48,
+      "y": 14,
+      "width": 28,
+      "height": 20,
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 0.6,
+          "token": "color/text/tertiary"
+        }
+      ],
+      "text": {
+        "content": "姿态",
+        "family": "Alibaba PuHuiTi 3.0",
+        "style": "55 Regular L3",
+        "size": 14,
+        "weight": 400,
+        "lineHeight": "AUTO",
+        "lineHeightUnit": "AUTO",
+        "align": "LEFT",
+        "letterSpacing": 0,
+        "letterSpacingUnit": "PERCENT"
+      },
+      "bindings": {
+        "fills": "color/text/tertiary",
+        "fontSize": "font/size/secondary",
+        "fontWeight": "font/weight/meidum"
+      }
+    },
+    {
+      "id": "11001:11775",
+      "parent": "11001:11771",
+      "type": "FRAME",
+      "name": "Frame 1171275124",
+      "x": 0,
+      "y": 48,
+      "width": 311.667,
+      "height": 48,
+      "layout": {
+        "direction": "HORIZONTAL",
+        "primaryAxisAlign": "MIN",
+        "counterAxisAlign": "CENTER",
+        "gap": 16,
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 16
+      },
+      "visibleFills": [],
+      "bindings": {
+        "fills": "color/fill/primary"
+      },
+      "suggestedBindings": {
+        "itemSpacing": "Spacing/spacing-16",
+        "paddingLeft": "Spacing/spacing-16"
+      }
+    },
+    {
+      "id": "11001:11776",
+      "parent": "11001:11775",
+      "type": "INSTANCE",
+      "name": "多选",
+      "x": 16,
+      "y": 16,
+      "width": 16,
+      "height": 16,
+      "variant": {
+        "状态": "多选-未选"
+      },
+      "visibleFills": []
+    },
+    {
+      "id": "I11001:11776;2062:1050",
+      "parent": "11001:11776",
+      "type": "RECTANGLE",
+      "name": "Rectangle 8",
+      "x": 1,
+      "y": 1,
+      "width": 14,
+      "height": 14,
+      "visibleStroke": {
+        "width": 1,
+        "align": "INSIDE",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 0.4,
+            "token": "boder/primary"
+          }
+        ]
+      },
+      "bindings": {
+        "strokes": "boder/primary"
+      }
+    },
+    {
+      "id": "11001:11777",
+      "parent": "11001:11775",
+      "type": "TEXT",
+      "name": "加油-握枪姿态",
+      "x": 48,
+      "y": 14,
+      "width": 89,
+      "height": 20,
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 1,
+          "token": "color/text/primary"
+        }
+      ],
+      "text": {
+        "content": "加油-握枪姿态",
+        "family": "Alibaba PuHuiTi 3.0",
+        "style": "55 Regular L3",
+        "size": 14,
+        "weight": 400,
+        "lineHeight": "AUTO",
+        "lineHeightUnit": "AUTO",
+        "align": "LEFT",
+        "letterSpacing": 0,
+        "letterSpacingUnit": "PERCENT"
+      },
+      "bindings": {
+        "fills": "color/text/primary",
+        "fontWeight": "font/weight/meidum"
+      },
+      "suggestedBindings": {
+        "fontSize": "font/size/secondary"
+      }
+    },
+    {
+      "id": "11001:11778",
+      "parent": "11001:11771",
+      "type": "FRAME",
+      "name": "Frame 1171275125",
+      "x": 0,
+      "y": 96,
+      "width": 311.667,
+      "height": 48,
+      "strokeWidthsTRBL": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "layout": {
+        "direction": "HORIZONTAL",
+        "primaryAxisAlign": "MIN",
+        "counterAxisAlign": "CENTER",
+        "gap": 16,
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 16
+      },
+      "visibleFills": [],
+      "visibleStroke": {
+        "width": null,
+        "align": "INSIDE",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 0.12,
+            "token": "boder/secondary"
+          }
+        ]
+      },
+      "bindings": {
+        "fills": "color/fill/secondary",
+        "strokes": "boder/secondary"
+      },
+      "suggestedBindings": {
+        "itemSpacing": "Spacing/spacing-16",
+        "paddingLeft": "Spacing/spacing-16"
+      }
+    },
+    {
+      "id": "11001:11779",
+      "parent": "11001:11778",
+      "type": "INSTANCE",
+      "name": "多选",
+      "x": 16,
+      "y": 16,
+      "width": 16,
+      "height": 16,
+      "variant": {
+        "状态": "多选-未选"
+      },
+      "visibleFills": []
+    },
+    {
+      "id": "I11001:11779;2062:1050",
+      "parent": "11001:11779",
+      "type": "RECTANGLE",
+      "name": "Rectangle 8",
+      "x": 1,
+      "y": 1,
+      "width": 14,
+      "height": 14,
+      "visibleStroke": {
+        "width": 1,
+        "align": "INSIDE",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 0.4,
+            "token": "boder/primary"
+          }
+        ]
+      },
+      "bindings": {
+        "strokes": "boder/primary"
+      }
+    },
+    {
+      "id": "11001:11780",
+      "parent": "11001:11778",
+      "type": "TEXT",
+      "name": "敬礼",
+      "x": 48,
+      "y": 14,
+      "width": 28,
+      "height": 20,
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 1,
+          "token": "color/text/primary"
+        }
+      ],
+      "text": {
+        "content": "敬礼",
+        "family": "Alibaba PuHuiTi 3.0",
+        "style": "55 Regular L3",
+        "size": 14,
+        "weight": 400,
+        "lineHeight": "AUTO",
+        "lineHeightUnit": "AUTO",
+        "align": "LEFT",
+        "letterSpacing": 0,
+        "letterSpacingUnit": "PERCENT"
+      },
+      "bindings": {
+        "fills": "color/text/primary",
+        "fontSize": "font/size/secondary",
+        "fontWeight": "font/weight/meidum"
+      }
+    },
+    {
+      "id": "11001:11781",
+      "parent": "11001:11771",
+      "type": "FRAME",
+      "name": "Frame 1171275126",
+      "x": 0,
+      "y": 144,
+      "width": 311.667,
+      "height": 48,
+      "layout": {
+        "direction": "HORIZONTAL",
+        "primaryAxisAlign": "MIN",
+        "counterAxisAlign": "CENTER",
+        "gap": 16,
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 16
+      },
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 0.07,
+          "token": "color/fill/primary"
+        }
+      ],
+      "bindings": {
+        "fills": "color/fill/primary"
+      },
+      "suggestedBindings": {
+        "itemSpacing": "Spacing/spacing-16",
+        "paddingLeft": "Spacing/spacing-16"
+      }
+    },
+    {
+      "id": "11001:11782",
+      "parent": "11001:11781",
+      "type": "INSTANCE",
+      "name": "多选",
+      "x": 16,
+      "y": 16,
+      "width": 16,
+      "height": 16,
+      "variant": {
+        "状态": "多选"
+      },
+      "visibleFills": []
+    },
+    {
+      "id": "I11001:11782;2062:1042",
+      "parent": "11001:11782",
+      "type": "RECTANGLE",
+      "name": "Rectangle 8",
+      "x": 1,
+      "y": 1,
+      "width": 14,
+      "height": 14,
+      "visibleFills": [],
+      "visibleStroke": {
+        "width": 1,
+        "align": "INSIDE",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FE8812",
+            "alpha": 1,
+            "token": "color/other/main"
+          }
+        ]
+      },
+      "bindings": {
+        "fills": "color/text/quinary",
+        "strokes": "color/other/main"
+      }
+    },
+    {
+      "id": "I11001:11782;2062:1044",
+      "parent": "11001:11782",
+      "type": "VECTOR",
+      "name": "Vector 17",
+      "x": 5.916,
+      "y": 4.362,
+      "width": 5.5,
+      "height": 5.196,
+      "rotation": -13.193,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FE8812",
+            "alpha": 1,
+            "token": "color/other/main"
+          }
+        ]
+      },
+      "bindings": {
+        "strokes": "color/other/main"
+      }
+    },
+    {
+      "id": "11001:11783",
+      "parent": "11001:11781",
+      "type": "TEXT",
+      "name": "打招呼-过渡位",
+      "x": 48,
+      "y": 14,
+      "width": 89,
+      "height": 20,
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 1,
+          "token": "color/text/primary"
+        }
+      ],
+      "text": {
+        "content": "打招呼-过渡位",
+        "family": "Alibaba PuHuiTi 3.0",
+        "style": "55 Regular L3",
+        "size": 14,
+        "weight": 400,
+        "lineHeight": "AUTO",
+        "lineHeightUnit": "AUTO",
+        "align": "LEFT",
+        "letterSpacing": 0,
+        "letterSpacingUnit": "PERCENT"
+      },
+      "bindings": {
+        "fills": "color/text/primary",
+        "fontWeight": "font/weight/meidum"
+      },
+      "suggestedBindings": {
+        "fontSize": "font/size/secondary"
+      }
+    },
+    {
+      "id": "11001:11784",
+      "parent": "11001:11771",
+      "type": "FRAME",
+      "name": "Frame 1171275127",
+      "x": 0,
+      "y": 192,
+      "width": 311.667,
+      "height": 48,
+      "strokeWidthsTRBL": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "layout": {
+        "direction": "HORIZONTAL",
+        "primaryAxisAlign": "MIN",
+        "counterAxisAlign": "CENTER",
+        "gap": 16,
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 16
+      },
+      "visibleFills": [],
+      "visibleStroke": {
+        "width": null,
+        "align": "INSIDE",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 0.12,
+            "token": "boder/secondary"
+          }
+        ]
+      },
+      "bindings": {
+        "fills": "color/fill/secondary",
+        "strokes": "boder/secondary"
+      },
+      "suggestedBindings": {
+        "itemSpacing": "Spacing/spacing-16",
+        "paddingLeft": "Spacing/spacing-16"
+      }
+    },
+    {
+      "id": "11001:11785",
+      "parent": "11001:11784",
+      "type": "INSTANCE",
+      "name": "多选",
+      "x": 16,
+      "y": 16,
+      "width": 16,
+      "height": 16,
+      "variant": {
+        "状态": "多选-未选"
+      },
+      "visibleFills": []
+    },
+    {
+      "id": "I11001:11785;2062:1050",
+      "parent": "11001:11785",
+      "type": "RECTANGLE",
+      "name": "Rectangle 8",
+      "x": 1,
+      "y": 1,
+      "width": 14,
+      "height": 14,
+      "visibleStroke": {
+        "width": 1,
+        "align": "INSIDE",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 0.4,
+            "token": "boder/primary"
+          }
+        ]
+      },
+      "bindings": {
+        "strokes": "boder/primary"
+      }
+    },
+    {
+      "id": "11001:11786",
+      "parent": "11001:11784",
+      "type": "TEXT",
+      "name": "下蹲",
+      "x": 48,
+      "y": 14,
+      "width": 28,
+      "height": 20,
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 1,
+          "token": "color/text/primary"
+        }
+      ],
+      "text": {
+        "content": "下蹲",
+        "family": "Alibaba PuHuiTi 3.0",
+        "style": "55 Regular L3",
+        "size": 14,
+        "weight": 400,
+        "lineHeight": "AUTO",
+        "lineHeightUnit": "AUTO",
+        "align": "LEFT",
+        "letterSpacing": 0,
+        "letterSpacingUnit": "PERCENT"
+      },
+      "bindings": {
+        "fills": "color/text/primary",
+        "fontSize": "font/size/secondary",
+        "fontWeight": "font/weight/meidum"
+      }
+    },
+    {
+      "id": "11001:11787",
+      "parent": "11001:11771",
+      "type": "FRAME",
+      "name": "Frame 1171275128",
+      "x": 0,
+      "y": 240,
+      "width": 311.667,
+      "height": 48,
+      "layout": {
+        "direction": "HORIZONTAL",
+        "primaryAxisAlign": "MIN",
+        "counterAxisAlign": "CENTER",
+        "gap": 16,
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 16
+      },
+      "visibleFills": [],
+      "bindings": {
+        "fills": "color/fill/primary"
+      },
+      "suggestedBindings": {
+        "itemSpacing": "Spacing/spacing-16",
+        "paddingLeft": "Spacing/spacing-16"
+      }
+    },
+    {
+      "id": "11001:11788",
+      "parent": "11001:11787",
+      "type": "INSTANCE",
+      "name": "多选",
+      "x": 16,
+      "y": 16,
+      "width": 16,
+      "height": 16,
+      "variant": {
+        "状态": "多选-未选"
+      },
+      "visibleFills": []
+    },
+    {
+      "id": "I11001:11788;2062:1050",
+      "parent": "11001:11788",
+      "type": "RECTANGLE",
+      "name": "Rectangle 8",
+      "x": 1,
+      "y": 1,
+      "width": 14,
+      "height": 14,
+      "visibleStroke": {
+        "width": 1,
+        "align": "INSIDE",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 0.4,
+            "token": "boder/primary"
+          }
+        ]
+      },
+      "bindings": {
+        "strokes": "boder/primary"
+      }
+    },
+    {
+      "id": "11001:11789",
+      "parent": "11001:11787",
+      "type": "TEXT",
+      "name": "鞠躬",
+      "x": 48,
+      "y": 14,
+      "width": 28,
+      "height": 20,
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 1,
+          "token": "color/text/primary"
+        }
+      ],
+      "text": {
+        "content": "鞠躬",
+        "family": "Alibaba PuHuiTi 3.0",
+        "style": "55 Regular L3",
+        "size": 14,
+        "weight": 400,
+        "lineHeight": "AUTO",
+        "lineHeightUnit": "AUTO",
+        "align": "LEFT",
+        "letterSpacing": 0,
+        "letterSpacingUnit": "PERCENT"
+      },
+      "bindings": {
+        "fills": "color/text/primary",
+        "fontWeight": "font/weight/meidum"
+      },
+      "suggestedBindings": {
+        "fontSize": "font/size/secondary"
+      }
+    },
+    {
+      "id": "11001:11790",
+      "parent": "11001:11771",
+      "type": "FRAME",
+      "name": "Frame 1171275129",
+      "x": 0,
+      "y": 288,
+      "width": 311.667,
+      "height": 48,
+      "strokeWidthsTRBL": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "layout": {
+        "direction": "HORIZONTAL",
+        "primaryAxisAlign": "MIN",
+        "counterAxisAlign": "CENTER",
+        "gap": 16,
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 16
+      },
+      "visibleFills": [],
+      "visibleStroke": {
+        "width": null,
+        "align": "INSIDE",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 0.12,
+            "token": "boder/secondary"
+          }
+        ]
+      },
+      "bindings": {
+        "fills": "color/fill/secondary",
+        "strokes": "boder/secondary"
+      },
+      "suggestedBindings": {
+        "itemSpacing": "Spacing/spacing-16",
+        "paddingLeft": "Spacing/spacing-16"
+      }
+    },
+    {
+      "id": "11001:11791",
+      "parent": "11001:11790",
+      "type": "INSTANCE",
+      "name": "多选",
+      "x": 16,
+      "y": 16,
+      "width": 16,
+      "height": 16,
+      "variant": {
+        "状态": "多选-未选"
+      },
+      "visibleFills": []
+    },
+    {
+      "id": "I11001:11791;2062:1050",
+      "parent": "11001:11791",
+      "type": "RECTANGLE",
+      "name": "Rectangle 8",
+      "x": 1,
+      "y": 1,
+      "width": 14,
+      "height": 14,
+      "visibleStroke": {
+        "width": 1,
+        "align": "INSIDE",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 0.4,
+            "token": "boder/primary"
+          }
+        ]
+      },
+      "bindings": {
+        "strokes": "boder/primary"
+      }
+    },
+    {
+      "id": "11001:11792",
+      "parent": "11001:11790",
+      "type": "TEXT",
+      "name": "举手",
+      "x": 48,
+      "y": 14,
+      "width": 28,
+      "height": 20,
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 1,
+          "token": "color/text/primary"
+        }
+      ],
+      "text": {
+        "content": "举手",
+        "family": "Alibaba PuHuiTi 3.0",
+        "style": "55 Regular L3",
+        "size": 14,
+        "weight": 400,
+        "lineHeight": "AUTO",
+        "lineHeightUnit": "AUTO",
+        "align": "LEFT",
+        "letterSpacing": 0,
+        "letterSpacingUnit": "PERCENT"
+      },
+      "bindings": {
+        "fills": "color/text/primary",
+        "fontSize": "font/size/secondary",
+        "fontWeight": "font/weight/meidum"
+      }
+    },
+    {
+      "id": "11001:11793",
+      "parent": "11001:11771",
+      "type": "FRAME",
+      "name": "Frame 1171275130",
+      "x": 0,
+      "y": 336,
+      "width": 311.667,
+      "height": 48,
+      "layout": {
+        "direction": "HORIZONTAL",
+        "primaryAxisAlign": "MIN",
+        "counterAxisAlign": "CENTER",
+        "gap": 16,
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 16
+      },
+      "visibleFills": [],
+      "bindings": {
+        "fills": "color/fill/secondary"
+      },
+      "suggestedBindings": {
+        "itemSpacing": "Spacing/spacing-16",
+        "paddingLeft": "Spacing/spacing-16"
+      }
+    },
+    {
+      "id": "11001:11794",
+      "parent": "11001:11793",
+      "type": "INSTANCE",
+      "name": "多选",
+      "x": 16,
+      "y": 16,
+      "width": 16,
+      "height": 16,
+      "variant": {
+        "状态": "多选-未选"
+      },
+      "visibleFills": []
+    },
+    {
+      "id": "I11001:11794;2062:1050",
+      "parent": "11001:11794",
+      "type": "RECTANGLE",
+      "name": "Rectangle 8",
+      "x": 1,
+      "y": 1,
+      "width": 14,
+      "height": 14,
+      "visibleStroke": {
+        "width": 1,
+        "align": "INSIDE",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 0.4,
+            "token": "boder/primary"
+          }
+        ]
+      },
+      "bindings": {
+        "strokes": "boder/primary"
+      }
+    },
+    {
+      "id": "11001:11795",
+      "parent": "11001:11793",
+      "type": "TEXT",
+      "name": "举手",
+      "x": 48,
+      "y": 14,
+      "width": 28,
+      "height": 20,
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 1,
+          "token": "color/text/primary"
+        }
+      ],
+      "text": {
+        "content": "举手",
+        "family": "Alibaba PuHuiTi 3.0",
+        "style": "55 Regular L3",
+        "size": 14,
+        "weight": 400,
+        "lineHeight": "AUTO",
+        "lineHeightUnit": "AUTO",
+        "align": "LEFT",
+        "letterSpacing": 0,
+        "letterSpacingUnit": "PERCENT"
+      },
+      "bindings": {
+        "fills": "color/text/primary",
+        "fontSize": "font/size/secondary",
+        "fontWeight": "font/weight/meidum"
+      }
+    },
+    {
+      "id": "11001:11796",
+      "parent": "11001:11771",
+      "type": "FRAME",
+      "name": "Frame 1171275131",
+      "x": 0,
+      "y": 384,
+      "width": 311.667,
+      "height": 48,
+      "strokeWidthsTRBL": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "layout": {
+        "direction": "HORIZONTAL",
+        "primaryAxisAlign": "MIN",
+        "counterAxisAlign": "CENTER",
+        "gap": 16,
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 16
+      },
+      "visibleFills": [],
+      "visibleStroke": {
+        "width": null,
+        "align": "INSIDE",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 0.12,
+            "token": "boder/secondary"
+          }
+        ]
+      },
+      "bindings": {
+        "fills": "color/fill/secondary",
+        "strokes": "boder/secondary"
+      },
+      "suggestedBindings": {
+        "itemSpacing": "Spacing/spacing-16",
+        "paddingLeft": "Spacing/spacing-16"
+      }
+    },
+    {
+      "id": "11001:11797",
+      "parent": "11001:11796",
+      "type": "INSTANCE",
+      "name": "多选",
+      "x": 16,
+      "y": 16,
+      "width": 16,
+      "height": 16,
+      "variant": {
+        "状态": "多选-未选"
+      },
+      "visibleFills": []
+    },
+    {
+      "id": "I11001:11797;2062:1050",
+      "parent": "11001:11797",
+      "type": "RECTANGLE",
+      "name": "Rectangle 8",
+      "x": 1,
+      "y": 1,
+      "width": 14,
+      "height": 14,
+      "visibleStroke": {
+        "width": 1,
+        "align": "INSIDE",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 0.4,
+            "token": "boder/primary"
+          }
+        ]
+      },
+      "bindings": {
+        "strokes": "boder/primary"
+      }
+    },
+    {
+      "id": "11001:11798",
+      "parent": "11001:11796",
+      "type": "TEXT",
+      "name": "举手",
+      "x": 48,
+      "y": 14,
+      "width": 28,
+      "height": 20,
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 1,
+          "token": "color/text/primary"
+        }
+      ],
+      "text": {
+        "content": "举手",
+        "family": "Alibaba PuHuiTi 3.0",
+        "style": "55 Regular L3",
+        "size": 14,
+        "weight": 400,
+        "lineHeight": "AUTO",
+        "lineHeightUnit": "AUTO",
+        "align": "LEFT",
+        "letterSpacing": 0,
+        "letterSpacingUnit": "PERCENT"
+      },
+      "bindings": {
+        "fills": "color/text/primary",
+        "fontSize": "font/size/secondary",
+        "fontWeight": "font/weight/meidum"
+      }
+    },
+    {
+      "id": "11001:11799",
+      "parent": "11001:11770",
+      "type": "FRAME",
+      "name": "Frame 1171275127",
+      "x": 311.667,
+      "y": 0,
+      "width": 311.667,
+      "height": 432,
+      "layout": {
+        "direction": "VERTICAL",
+        "primaryAxisAlign": "CENTER",
+        "counterAxisAlign": "MIN",
+        "gap": 0,
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0
+      }
+    },
+    {
+      "id": "11001:11800",
+      "parent": "11001:11799",
+      "type": "FRAME",
+      "name": "Frame 1171275123",
+      "x": 0,
+      "y": 0,
+      "width": 311.667,
+      "height": 48,
+      "layout": {
+        "direction": "HORIZONTAL",
+        "primaryAxisAlign": "MIN",
+        "counterAxisAlign": "CENTER",
+        "gap": 16,
+        "paddingTop": 0,
+        "paddingRight": 16,
+        "paddingBottom": 0,
+        "paddingLeft": 16
+      },
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 0.04,
+          "token": "color/fill/secondary"
+        }
+      ],
+      "bindings": {
+        "fills": "color/fill/secondary"
+      },
+      "suggestedBindings": {
+        "itemSpacing": "Spacing/spacing-16",
+        "paddingRight": "Spacing/spacing-16",
+        "paddingLeft": "Spacing/spacing-16"
+      }
+    },
+    {
+      "id": "11001:11801",
+      "parent": "11001:11800",
+      "type": "TEXT",
+      "name": "状态",
+      "x": 16,
+      "y": 14,
+      "width": 28,
+      "height": 20,
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 0.6,
+          "token": "color/text/tertiary"
+        }
+      ],
+      "text": {
+        "content": "状态",
+        "family": "Alibaba PuHuiTi 3.0",
+        "style": "55 Regular L3",
+        "size": 14,
+        "weight": 400,
+        "lineHeight": "AUTO",
+        "lineHeightUnit": "AUTO",
+        "align": "LEFT",
+        "letterSpacing": 0,
+        "letterSpacingUnit": "PERCENT"
+      },
+      "bindings": {
+        "fills": "color/text/tertiary",
+        "fontSize": "font/size/secondary",
+        "fontWeight": "font/weight/meidum"
+      }
+    },
+    {
+      "id": "11001:11802",
+      "parent": "11001:11799",
+      "type": "FRAME",
+      "name": "Frame 1171275124",
+      "x": 0,
+      "y": 48,
+      "width": 311.667,
+      "height": 48,
+      "layout": {
+        "direction": "HORIZONTAL",
+        "primaryAxisAlign": "MIN",
+        "counterAxisAlign": "CENTER",
+        "gap": 16,
+        "paddingTop": 0,
+        "paddingRight": 16,
+        "paddingBottom": 0,
+        "paddingLeft": 16
+      },
+      "visibleFills": [],
+      "bindings": {
+        "fills": "color/fill/primary"
+      },
+      "suggestedBindings": {
+        "itemSpacing": "Spacing/spacing-16",
+        "paddingRight": "Spacing/spacing-16",
+        "paddingLeft": "Spacing/spacing-16"
+      }
+    },
+    {
+      "id": "11001:11803",
+      "parent": "11001:11802",
+      "type": "INSTANCE",
+      "name": "显示",
+      "x": 16,
+      "y": 22,
+      "width": 4,
+      "height": 4,
+      "variant": {
+        "Property 1": "安全"
+      },
+      "visibleFills": []
+    },
+    {
+      "id": "I11001:11803;290:572",
+      "parent": "11001:11803",
+      "type": "ELLIPSE",
+      "name": "Ellipse 1",
+      "x": 0,
+      "y": 0,
+      "width": 4,
+      "height": 4,
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#9FEEBC",
+          "alpha": 1,
+          "token": "base/green/300"
+        }
+      ],
+      "bindings": {
+        "fills": "base/green/300"
+      }
+    },
+    {
+      "id": "11001:11804",
+      "parent": "11001:11802",
+      "type": "TEXT",
+      "name": "应用中",
+      "x": 36,
+      "y": 14,
+      "width": 42,
+      "height": 20,
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 1,
+          "token": "color/text/primary"
+        }
+      ],
+      "text": {
+        "content": "应用中",
+        "family": "Alibaba PuHuiTi 3.0",
+        "style": "55 Regular L3",
+        "size": 14,
+        "weight": 400,
+        "lineHeight": "AUTO",
+        "lineHeightUnit": "AUTO",
+        "align": "LEFT",
+        "letterSpacing": 0,
+        "letterSpacingUnit": "PERCENT"
+      },
+      "bindings": {
+        "fills": "color/text/primary",
+        "fontWeight": "font/weight/meidum"
+      },
+      "suggestedBindings": {
+        "fontSize": "font/size/secondary"
+      }
+    },
+    {
+      "id": "11001:11805",
+      "parent": "11001:11799",
+      "type": "FRAME",
+      "name": "Frame 1171275125",
+      "x": 0,
+      "y": 96,
+      "width": 311.667,
+      "height": 48,
+      "strokeWidthsTRBL": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "layout": {
+        "direction": "HORIZONTAL",
+        "primaryAxisAlign": "MIN",
+        "counterAxisAlign": "CENTER",
+        "gap": 16,
+        "paddingTop": 0,
+        "paddingRight": 16,
+        "paddingBottom": 0,
+        "paddingLeft": 16
+      },
+      "visibleFills": [],
+      "visibleStroke": {
+        "width": null,
+        "align": "INSIDE",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 0.12,
+            "token": "boder/secondary"
+          }
+        ]
+      },
+      "bindings": {
+        "fills": "color/fill/secondary",
+        "strokes": "boder/secondary"
+      },
+      "suggestedBindings": {
+        "itemSpacing": "Spacing/spacing-16",
+        "paddingRight": "Spacing/spacing-16",
+        "paddingLeft": "Spacing/spacing-16"
+      }
+    },
+    {
+      "id": "11001:11806",
+      "parent": "11001:11805",
+      "type": "INSTANCE",
+      "name": "显示",
+      "x": 16,
+      "y": 22,
+      "width": 4,
+      "height": 4,
+      "variant": {
+        "Property 1": "安全"
+      },
+      "visibleFills": []
+    },
+    {
+      "id": "I11001:11806;290:572",
+      "parent": "11001:11806",
+      "type": "ELLIPSE",
+      "name": "Ellipse 1",
+      "x": 0,
+      "y": 0,
+      "width": 4,
+      "height": 4,
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 0.6,
+          "token": "color/text/tertiary"
+        }
+      ],
+      "bindings": {
+        "fills": "color/text/tertiary"
+      }
+    },
+    {
+      "id": "11001:11807",
+      "parent": "11001:11805",
+      "type": "TEXT",
+      "name": "未应用",
+      "x": 36,
+      "y": 14,
+      "width": 42,
+      "height": 20,
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 0.8,
+          "token": "color/text/secondary"
+        }
+      ],
+      "text": {
+        "content": "未应用",
+        "family": "Alibaba PuHuiTi 3.0",
+        "style": "45 Light",
+        "size": 14,
+        "weight": 300,
+        "lineHeight": "AUTO",
+        "lineHeightUnit": "AUTO",
+        "align": "LEFT",
+        "letterSpacing": 0,
+        "letterSpacingUnit": "PERCENT"
+      },
+      "bindings": {
+        "fills": "color/text/secondary",
+        "fontSize": "font/size/secondary",
+        "fontWeight": "font/weight/regular"
+      }
+    },
+    {
+      "id": "11001:11808",
+      "parent": "11001:11799",
+      "type": "FRAME",
+      "name": "Frame 1171275126",
+      "x": 0,
+      "y": 144,
+      "width": 311.667,
+      "height": 48,
+      "layout": {
+        "direction": "HORIZONTAL",
+        "primaryAxisAlign": "MIN",
+        "counterAxisAlign": "CENTER",
+        "gap": 16,
+        "paddingTop": 0,
+        "paddingRight": 16,
+        "paddingBottom": 0,
+        "paddingLeft": 16
+      },
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 0.07,
+          "token": "color/fill/primary"
+        }
+      ],
+      "bindings": {
+        "fills": "color/fill/primary"
+      },
+      "suggestedBindings": {
+        "itemSpacing": "Spacing/spacing-16",
+        "paddingRight": "Spacing/spacing-16",
+        "paddingLeft": "Spacing/spacing-16"
+      }
+    },
+    {
+      "id": "11001:11809",
+      "parent": "11001:11808",
+      "type": "INSTANCE",
+      "name": "显示",
+      "x": 16,
+      "y": 22,
+      "width": 4,
+      "height": 4,
+      "variant": {
+        "Property 1": "安全"
+      },
+      "visibleFills": []
+    },
+    {
+      "id": "I11001:11809;290:572",
+      "parent": "11001:11809",
+      "type": "ELLIPSE",
+      "name": "Ellipse 1",
+      "x": 0,
+      "y": 0,
+      "width": 4,
+      "height": 4,
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 0.6,
+          "token": "color/text/tertiary"
+        }
+      ],
+      "bindings": {
+        "fills": "color/text/tertiary"
+      }
+    },
+    {
+      "id": "11001:11810",
+      "parent": "11001:11808",
+      "type": "TEXT",
+      "name": "未应用",
+      "x": 36,
+      "y": 14,
+      "width": 42,
+      "height": 20,
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 0.8,
+          "token": "color/text/secondary"
+        }
+      ],
+      "text": {
+        "content": "未应用",
+        "family": "Alibaba PuHuiTi 3.0",
+        "style": "45 Light",
+        "size": 14,
+        "weight": 300,
+        "lineHeight": "AUTO",
+        "lineHeightUnit": "AUTO",
+        "align": "LEFT",
+        "letterSpacing": 0,
+        "letterSpacingUnit": "PERCENT"
+      },
+      "bindings": {
+        "fills": "color/text/secondary",
+        "fontSize": "font/size/secondary",
+        "fontWeight": "font/weight/regular"
+      }
+    },
+    {
+      "id": "11001:11811",
+      "parent": "11001:11799",
+      "type": "FRAME",
+      "name": "Frame 1171275127",
+      "x": 0,
+      "y": 192,
+      "width": 311.667,
+      "height": 48,
+      "strokeWidthsTRBL": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "layout": {
+        "direction": "HORIZONTAL",
+        "primaryAxisAlign": "MIN",
+        "counterAxisAlign": "CENTER",
+        "gap": 16,
+        "paddingTop": 0,
+        "paddingRight": 16,
+        "paddingBottom": 0,
+        "paddingLeft": 16
+      },
+      "visibleFills": [],
+      "visibleStroke": {
+        "width": null,
+        "align": "INSIDE",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 0.12,
+            "token": "boder/secondary"
+          }
+        ]
+      },
+      "bindings": {
+        "fills": "color/fill/secondary",
+        "strokes": "boder/secondary"
+      },
+      "suggestedBindings": {
+        "itemSpacing": "Spacing/spacing-16",
+        "paddingRight": "Spacing/spacing-16",
+        "paddingLeft": "Spacing/spacing-16"
+      }
+    },
+    {
+      "id": "11001:11812",
+      "parent": "11001:11811",
+      "type": "INSTANCE",
+      "name": "显示",
+      "x": 16,
+      "y": 22,
+      "width": 4,
+      "height": 4,
+      "variant": {
+        "Property 1": "安全"
+      },
+      "visibleFills": []
+    },
+    {
+      "id": "I11001:11812;290:572",
+      "parent": "11001:11812",
+      "type": "ELLIPSE",
+      "name": "Ellipse 1",
+      "x": 0,
+      "y": 0,
+      "width": 4,
+      "height": 4,
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 0.6,
+          "token": "color/text/tertiary"
+        }
+      ],
+      "bindings": {
+        "fills": "color/text/tertiary"
+      }
+    },
+    {
+      "id": "11001:11813",
+      "parent": "11001:11811",
+      "type": "TEXT",
+      "name": "未应用",
+      "x": 36,
+      "y": 14,
+      "width": 42,
+      "height": 20,
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 0.8,
+          "token": "color/text/secondary"
+        }
+      ],
+      "text": {
+        "content": "未应用",
+        "family": "Alibaba PuHuiTi 3.0",
+        "style": "45 Light",
+        "size": 14,
+        "weight": 300,
+        "lineHeight": "AUTO",
+        "lineHeightUnit": "AUTO",
+        "align": "LEFT",
+        "letterSpacing": 0,
+        "letterSpacingUnit": "PERCENT"
+      },
+      "bindings": {
+        "fills": "color/text/secondary",
+        "fontSize": "font/size/secondary",
+        "fontWeight": "font/weight/regular"
+      }
+    },
+    {
+      "id": "11001:11814",
+      "parent": "11001:11799",
+      "type": "FRAME",
+      "name": "Frame 1171275128",
+      "x": 0,
+      "y": 240,
+      "width": 311.667,
+      "height": 48,
+      "layout": {
+        "direction": "HORIZONTAL",
+        "primaryAxisAlign": "MIN",
+        "counterAxisAlign": "CENTER",
+        "gap": 16,
+        "paddingTop": 0,
+        "paddingRight": 16,
+        "paddingBottom": 0,
+        "paddingLeft": 16
+      },
+      "visibleFills": [],
+      "bindings": {
+        "fills": "color/fill/primary"
+      },
+      "suggestedBindings": {
+        "itemSpacing": "Spacing/spacing-16",
+        "paddingRight": "Spacing/spacing-16",
+        "paddingLeft": "Spacing/spacing-16"
+      }
+    },
+    {
+      "id": "11001:11815",
+      "parent": "11001:11814",
+      "type": "INSTANCE",
+      "name": "显示",
+      "x": 16,
+      "y": 22,
+      "width": 4,
+      "height": 4,
+      "variant": {
+        "Property 1": "安全"
+      },
+      "visibleFills": []
+    },
+    {
+      "id": "I11001:11815;290:572",
+      "parent": "11001:11815",
+      "type": "ELLIPSE",
+      "name": "Ellipse 1",
+      "x": 0,
+      "y": 0,
+      "width": 4,
+      "height": 4,
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 0.6,
+          "token": "color/text/tertiary"
+        }
+      ],
+      "bindings": {
+        "fills": "color/text/tertiary"
+      }
+    },
+    {
+      "id": "11001:11816",
+      "parent": "11001:11814",
+      "type": "TEXT",
+      "name": "未应用",
+      "x": 36,
+      "y": 14,
+      "width": 42,
+      "height": 20,
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 0.8,
+          "token": "color/text/secondary"
+        }
+      ],
+      "text": {
+        "content": "未应用",
+        "family": "Alibaba PuHuiTi 3.0",
+        "style": "45 Light",
+        "size": 14,
+        "weight": 300,
+        "lineHeight": "AUTO",
+        "lineHeightUnit": "AUTO",
+        "align": "LEFT",
+        "letterSpacing": 0,
+        "letterSpacingUnit": "PERCENT"
+      },
+      "bindings": {
+        "fills": "color/text/secondary",
+        "fontSize": "font/size/secondary",
+        "fontWeight": "font/weight/regular"
+      }
+    },
+    {
+      "id": "11001:11817",
+      "parent": "11001:11799",
+      "type": "FRAME",
+      "name": "Frame 1171275129",
+      "x": 0,
+      "y": 288,
+      "width": 311.667,
+      "height": 48,
+      "strokeWidthsTRBL": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "layout": {
+        "direction": "HORIZONTAL",
+        "primaryAxisAlign": "MIN",
+        "counterAxisAlign": "CENTER",
+        "gap": 16,
+        "paddingTop": 0,
+        "paddingRight": 16,
+        "paddingBottom": 0,
+        "paddingLeft": 16
+      },
+      "visibleFills": [],
+      "visibleStroke": {
+        "width": null,
+        "align": "INSIDE",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 0.12,
+            "token": "boder/secondary"
+          }
+        ]
+      },
+      "bindings": {
+        "fills": "color/fill/secondary",
+        "strokes": "boder/secondary"
+      },
+      "suggestedBindings": {
+        "itemSpacing": "Spacing/spacing-16",
+        "paddingRight": "Spacing/spacing-16",
+        "paddingLeft": "Spacing/spacing-16"
+      }
+    },
+    {
+      "id": "11001:11818",
+      "parent": "11001:11817",
+      "type": "INSTANCE",
+      "name": "显示",
+      "x": 16,
+      "y": 22,
+      "width": 4,
+      "height": 4,
+      "variant": {
+        "Property 1": "安全"
+      },
+      "visibleFills": []
+    },
+    {
+      "id": "I11001:11818;290:572",
+      "parent": "11001:11818",
+      "type": "ELLIPSE",
+      "name": "Ellipse 1",
+      "x": 0,
+      "y": 0,
+      "width": 4,
+      "height": 4,
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 0.6,
+          "token": "color/text/tertiary"
+        }
+      ],
+      "bindings": {
+        "fills": "color/text/tertiary"
+      }
+    },
+    {
+      "id": "11001:11819",
+      "parent": "11001:11817",
+      "type": "TEXT",
+      "name": "未应用",
+      "x": 36,
+      "y": 14,
+      "width": 42,
+      "height": 20,
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 0.8,
+          "token": "color/text/secondary"
+        }
+      ],
+      "text": {
+        "content": "未应用",
+        "family": "Alibaba PuHuiTi 3.0",
+        "style": "45 Light",
+        "size": 14,
+        "weight": 300,
+        "lineHeight": "AUTO",
+        "lineHeightUnit": "AUTO",
+        "align": "LEFT",
+        "letterSpacing": 0,
+        "letterSpacingUnit": "PERCENT"
+      },
+      "bindings": {
+        "fills": "color/text/secondary",
+        "fontSize": "font/size/secondary",
+        "fontWeight": "font/weight/regular"
+      }
+    },
+    {
+      "id": "11001:11820",
+      "parent": "11001:11799",
+      "type": "FRAME",
+      "name": "Frame 1171275130",
+      "x": 0,
+      "y": 336,
+      "width": 311.667,
+      "height": 48,
+      "layout": {
+        "direction": "HORIZONTAL",
+        "primaryAxisAlign": "MIN",
+        "counterAxisAlign": "CENTER",
+        "gap": 16,
+        "paddingTop": 0,
+        "paddingRight": 16,
+        "paddingBottom": 0,
+        "paddingLeft": 16
+      },
+      "visibleFills": [],
+      "bindings": {
+        "fills": "color/fill/secondary"
+      },
+      "suggestedBindings": {
+        "itemSpacing": "Spacing/spacing-16",
+        "paddingRight": "Spacing/spacing-16",
+        "paddingLeft": "Spacing/spacing-16"
+      }
+    },
+    {
+      "id": "11001:11821",
+      "parent": "11001:11820",
+      "type": "INSTANCE",
+      "name": "显示",
+      "x": 16,
+      "y": 22,
+      "width": 4,
+      "height": 4,
+      "variant": {
+        "Property 1": "安全"
+      },
+      "visibleFills": []
+    },
+    {
+      "id": "I11001:11821;290:572",
+      "parent": "11001:11821",
+      "type": "ELLIPSE",
+      "name": "Ellipse 1",
+      "x": 0,
+      "y": 0,
+      "width": 4,
+      "height": 4,
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 0.6,
+          "token": "color/text/tertiary"
+        }
+      ],
+      "bindings": {
+        "fills": "color/text/tertiary"
+      }
+    },
+    {
+      "id": "11001:11822",
+      "parent": "11001:11820",
+      "type": "TEXT",
+      "name": "未应用",
+      "x": 36,
+      "y": 14,
+      "width": 42,
+      "height": 20,
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 0.8,
+          "token": "color/text/secondary"
+        }
+      ],
+      "text": {
+        "content": "未应用",
+        "family": "Alibaba PuHuiTi 3.0",
+        "style": "45 Light",
+        "size": 14,
+        "weight": 300,
+        "lineHeight": "AUTO",
+        "lineHeightUnit": "AUTO",
+        "align": "LEFT",
+        "letterSpacing": 0,
+        "letterSpacingUnit": "PERCENT"
+      },
+      "bindings": {
+        "fills": "color/text/secondary",
+        "fontSize": "font/size/secondary",
+        "fontWeight": "font/weight/regular"
+      }
+    },
+    {
+      "id": "11001:11823",
+      "parent": "11001:11799",
+      "type": "FRAME",
+      "name": "Frame 1171275131",
+      "x": 0,
+      "y": 384,
+      "width": 311.667,
+      "height": 48,
+      "strokeWidthsTRBL": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "layout": {
+        "direction": "HORIZONTAL",
+        "primaryAxisAlign": "MIN",
+        "counterAxisAlign": "CENTER",
+        "gap": 16,
+        "paddingTop": 0,
+        "paddingRight": 16,
+        "paddingBottom": 0,
+        "paddingLeft": 16
+      },
+      "visibleFills": [],
+      "visibleStroke": {
+        "width": null,
+        "align": "INSIDE",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 0.12,
+            "token": "boder/secondary"
+          }
+        ]
+      },
+      "bindings": {
+        "fills": "color/fill/secondary",
+        "strokes": "boder/secondary"
+      },
+      "suggestedBindings": {
+        "itemSpacing": "Spacing/spacing-16",
+        "paddingRight": "Spacing/spacing-16",
+        "paddingLeft": "Spacing/spacing-16"
+      }
+    },
+    {
+      "id": "11001:11824",
+      "parent": "11001:11823",
+      "type": "INSTANCE",
+      "name": "显示",
+      "x": 16,
+      "y": 22,
+      "width": 4,
+      "height": 4,
+      "variant": {
+        "Property 1": "安全"
+      },
+      "visibleFills": []
+    },
+    {
+      "id": "I11001:11824;290:572",
+      "parent": "11001:11824",
+      "type": "ELLIPSE",
+      "name": "Ellipse 1",
+      "x": 0,
+      "y": 0,
+      "width": 4,
+      "height": 4,
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 0.6,
+          "token": "color/text/tertiary"
+        }
+      ],
+      "bindings": {
+        "fills": "color/text/tertiary"
+      }
+    },
+    {
+      "id": "11001:11825",
+      "parent": "11001:11823",
+      "type": "TEXT",
+      "name": "未应用",
+      "x": 36,
+      "y": 14,
+      "width": 42,
+      "height": 20,
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 0.8,
+          "token": "color/text/secondary"
+        }
+      ],
+      "text": {
+        "content": "未应用",
+        "family": "Alibaba PuHuiTi 3.0",
+        "style": "45 Light",
+        "size": 14,
+        "weight": 300,
+        "lineHeight": "AUTO",
+        "lineHeightUnit": "AUTO",
+        "align": "LEFT",
+        "letterSpacing": 0,
+        "letterSpacingUnit": "PERCENT"
+      },
+      "bindings": {
+        "fills": "color/text/secondary",
+        "fontSize": "font/size/secondary",
+        "fontWeight": "font/weight/regular"
+      }
+    },
+    {
+      "id": "11001:11826",
+      "parent": "11001:11770",
+      "type": "FRAME",
+      "name": "Frame 1171275128",
+      "x": 623.333,
+      "y": 0,
+      "width": 311.667,
+      "height": 432,
+      "layout": {
+        "direction": "VERTICAL",
+        "primaryAxisAlign": "MIN",
+        "counterAxisAlign": "MIN",
+        "gap": 0,
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0
+      }
+    },
+    {
+      "id": "11001:11827",
+      "parent": "11001:11826",
+      "type": "FRAME",
+      "name": "Frame 1171275123",
+      "x": 0,
+      "y": 0,
+      "width": 311.667,
+      "height": 48,
+      "layout": {
+        "direction": "HORIZONTAL",
+        "primaryAxisAlign": "MIN",
+        "counterAxisAlign": "CENTER",
+        "gap": 16,
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 16
+      },
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 0.04,
+          "token": "color/fill/secondary"
+        }
+      ],
+      "bindings": {
+        "fills": "color/fill/secondary"
+      },
+      "suggestedBindings": {
+        "itemSpacing": "Spacing/spacing-16",
+        "paddingLeft": "Spacing/spacing-16"
+      }
+    },
+    {
+      "id": "11001:11828",
+      "parent": "11001:11827",
+      "type": "TEXT",
+      "name": "引用此姿态的任务文件",
+      "x": 16,
+      "y": 14,
+      "width": 140,
+      "height": 20,
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 0.6,
+          "token": "color/text/tertiary"
+        }
+      ],
+      "text": {
+        "content": "引用此姿态的任务文件",
+        "family": "Alibaba PuHuiTi 3.0",
+        "style": "55 Regular L3",
+        "size": 14,
+        "weight": 400,
+        "lineHeight": "AUTO",
+        "lineHeightUnit": "AUTO",
+        "align": "LEFT",
+        "letterSpacing": 0,
+        "letterSpacingUnit": "PERCENT"
+      },
+      "bindings": {
+        "fills": "color/text/tertiary",
+        "fontSize": "font/size/secondary",
+        "fontWeight": "font/weight/meidum"
+      }
+    },
+    {
+      "id": "11001:11829",
+      "parent": "11001:11826",
+      "type": "FRAME",
+      "name": "Frame 1171275124",
+      "x": 0,
+      "y": 48,
+      "width": 311.667,
+      "height": 48,
+      "layout": {
+        "direction": "HORIZONTAL",
+        "primaryAxisAlign": "MIN",
+        "counterAxisAlign": "CENTER",
+        "gap": 16,
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 16
+      },
+      "visibleFills": [],
+      "bindings": {
+        "fills": "color/fill/primary"
+      },
+      "suggestedBindings": {
+        "itemSpacing": "Spacing/spacing-16",
+        "paddingLeft": "Spacing/spacing-16"
+      }
+    },
+    {
+      "id": "11001:11830",
+      "parent": "11001:11829",
+      "type": "TEXT",
+      "name": "3",
+      "x": 16,
+      "y": 14,
+      "width": 9,
+      "height": 20,
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 1,
+          "token": "color/text/primary"
+        }
+      ],
+      "text": {
+        "content": "3",
+        "family": "Alibaba PuHuiTi 3.0",
+        "style": "55 Regular L3",
+        "size": 14,
+        "weight": 400,
+        "lineHeight": "AUTO",
+        "lineHeightUnit": "AUTO",
+        "align": "LEFT",
+        "letterSpacing": 0,
+        "letterSpacingUnit": "PERCENT"
+      },
+      "bindings": {
+        "fills": "color/text/primary",
+        "fontWeight": "font/weight/meidum"
+      },
+      "suggestedBindings": {
+        "fontSize": "font/size/secondary"
+      }
+    },
+    {
+      "id": "11001:11831",
+      "parent": "11001:11826",
+      "type": "FRAME",
+      "name": "Frame 1171275125",
+      "x": 0,
+      "y": 96,
+      "width": 311.667,
+      "height": 48,
+      "strokeWidthsTRBL": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "layout": {
+        "direction": "HORIZONTAL",
+        "primaryAxisAlign": "MIN",
+        "counterAxisAlign": "CENTER",
+        "gap": 16,
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 16
+      },
+      "visibleFills": [],
+      "visibleStroke": {
+        "width": null,
+        "align": "INSIDE",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 0.12,
+            "token": "boder/secondary"
+          }
+        ]
+      },
+      "bindings": {
+        "fills": "color/fill/secondary",
+        "strokes": "boder/secondary"
+      },
+      "suggestedBindings": {
+        "itemSpacing": "Spacing/spacing-16",
+        "paddingLeft": "Spacing/spacing-16"
+      }
+    },
+    {
+      "id": "11001:11832",
+      "parent": "11001:11831",
+      "type": "TEXT",
+      "name": "4",
+      "x": 16,
+      "y": 14,
+      "width": 9,
+      "height": 20,
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 1,
+          "token": "color/text/primary"
+        }
+      ],
+      "text": {
+        "content": "4",
+        "family": "Alibaba PuHuiTi 3.0",
+        "style": "55 Regular L3",
+        "size": 14,
+        "weight": 400,
+        "lineHeight": "AUTO",
+        "lineHeightUnit": "AUTO",
+        "align": "LEFT",
+        "letterSpacing": 0,
+        "letterSpacingUnit": "PERCENT"
+      },
+      "bindings": {
+        "fills": "color/text/primary",
+        "fontSize": "font/size/secondary",
+        "fontWeight": "font/weight/meidum"
+      }
+    },
+    {
+      "id": "11001:11833",
+      "parent": "11001:11826",
+      "type": "FRAME",
+      "name": "Frame 1171275126",
+      "x": 0,
+      "y": 144,
+      "width": 311.667,
+      "height": 48,
+      "layout": {
+        "direction": "HORIZONTAL",
+        "primaryAxisAlign": "MIN",
+        "counterAxisAlign": "CENTER",
+        "gap": 16,
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 16
+      },
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 0.07,
+          "token": "color/fill/primary"
+        }
+      ],
+      "bindings": {
+        "fills": "color/fill/primary"
+      },
+      "suggestedBindings": {
+        "itemSpacing": "Spacing/spacing-16",
+        "paddingLeft": "Spacing/spacing-16"
+      }
+    },
+    {
+      "id": "11001:11834",
+      "parent": "11001:11833",
+      "type": "TEXT",
+      "name": "12",
+      "x": 16,
+      "y": 14,
+      "width": 17,
+      "height": 20,
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 1,
+          "token": "color/text/primary"
+        }
+      ],
+      "text": {
+        "content": "12",
+        "family": "Alibaba PuHuiTi 3.0",
+        "style": "55 Regular L3",
+        "size": 14,
+        "weight": 400,
+        "lineHeight": "AUTO",
+        "lineHeightUnit": "AUTO",
+        "align": "LEFT",
+        "letterSpacing": 0,
+        "letterSpacingUnit": "PERCENT"
+      },
+      "bindings": {
+        "fills": "color/text/primary",
+        "fontWeight": "font/weight/meidum"
+      },
+      "suggestedBindings": {
+        "fontSize": "font/size/secondary"
+      }
+    },
+    {
+      "id": "11001:11835",
+      "parent": "11001:11826",
+      "type": "FRAME",
+      "name": "Frame 1171275127",
+      "x": 0,
+      "y": 192,
+      "width": 311.667,
+      "height": 48,
+      "strokeWidthsTRBL": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "layout": {
+        "direction": "HORIZONTAL",
+        "primaryAxisAlign": "MIN",
+        "counterAxisAlign": "CENTER",
+        "gap": 16,
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 16
+      },
+      "visibleFills": [],
+      "visibleStroke": {
+        "width": null,
+        "align": "INSIDE",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 0.12,
+            "token": "boder/secondary"
+          }
+        ]
+      },
+      "bindings": {
+        "fills": "color/fill/secondary",
+        "strokes": "boder/secondary"
+      },
+      "suggestedBindings": {
+        "itemSpacing": "Spacing/spacing-16",
+        "paddingLeft": "Spacing/spacing-16"
+      }
+    },
+    {
+      "id": "11001:11836",
+      "parent": "11001:11835",
+      "type": "TEXT",
+      "name": "1",
+      "x": 16,
+      "y": 14,
+      "width": 9,
+      "height": 20,
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 1,
+          "token": "color/text/primary"
+        }
+      ],
+      "text": {
+        "content": "1",
+        "family": "Alibaba PuHuiTi 3.0",
+        "style": "55 Regular L3",
+        "size": 14,
+        "weight": 400,
+        "lineHeight": "AUTO",
+        "lineHeightUnit": "AUTO",
+        "align": "LEFT",
+        "letterSpacing": 0,
+        "letterSpacingUnit": "PERCENT"
+      },
+      "bindings": {
+        "fills": "color/text/primary",
+        "fontSize": "font/size/secondary",
+        "fontWeight": "font/weight/meidum"
+      }
+    },
+    {
+      "id": "11001:11837",
+      "parent": "11001:11826",
+      "type": "FRAME",
+      "name": "Frame 1171275128",
+      "x": 0,
+      "y": 240,
+      "width": 311.667,
+      "height": 48,
+      "layout": {
+        "direction": "HORIZONTAL",
+        "primaryAxisAlign": "MIN",
+        "counterAxisAlign": "CENTER",
+        "gap": 16,
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 16
+      },
+      "visibleFills": [],
+      "bindings": {
+        "fills": "color/fill/primary"
+      },
+      "suggestedBindings": {
+        "itemSpacing": "Spacing/spacing-16",
+        "paddingLeft": "Spacing/spacing-16"
+      }
+    },
+    {
+      "id": "11001:11838",
+      "parent": "11001:11837",
+      "type": "TEXT",
+      "name": "2",
+      "x": 16,
+      "y": 14,
+      "width": 9,
+      "height": 20,
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 1,
+          "token": "color/text/primary"
+        }
+      ],
+      "text": {
+        "content": "2",
+        "family": "Alibaba PuHuiTi 3.0",
+        "style": "55 Regular L3",
+        "size": 14,
+        "weight": 400,
+        "lineHeight": "AUTO",
+        "lineHeightUnit": "AUTO",
+        "align": "LEFT",
+        "letterSpacing": 0,
+        "letterSpacingUnit": "PERCENT"
+      },
+      "bindings": {
+        "fills": "color/text/primary",
+        "fontWeight": "font/weight/meidum"
+      },
+      "suggestedBindings": {
+        "fontSize": "font/size/secondary"
+      }
+    },
+    {
+      "id": "11001:11839",
+      "parent": "11001:11826",
+      "type": "FRAME",
+      "name": "Frame 1171275129",
+      "x": 0,
+      "y": 288,
+      "width": 311.667,
+      "height": 48,
+      "strokeWidthsTRBL": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "layout": {
+        "direction": "HORIZONTAL",
+        "primaryAxisAlign": "MIN",
+        "counterAxisAlign": "CENTER",
+        "gap": 16,
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 16
+      },
+      "visibleFills": [],
+      "visibleStroke": {
+        "width": null,
+        "align": "INSIDE",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 0.12,
+            "token": "boder/secondary"
+          }
+        ]
+      },
+      "bindings": {
+        "fills": "color/fill/secondary",
+        "strokes": "boder/secondary"
+      },
+      "suggestedBindings": {
+        "itemSpacing": "Spacing/spacing-16",
+        "paddingLeft": "Spacing/spacing-16"
+      }
+    },
+    {
+      "id": "11001:11840",
+      "parent": "11001:11839",
+      "type": "TEXT",
+      "name": "3",
+      "x": 16,
+      "y": 14,
+      "width": 9,
+      "height": 20,
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 1,
+          "token": "color/text/primary"
+        }
+      ],
+      "text": {
+        "content": "3",
+        "family": "Alibaba PuHuiTi 3.0",
+        "style": "55 Regular L3",
+        "size": 14,
+        "weight": 400,
+        "lineHeight": "AUTO",
+        "lineHeightUnit": "AUTO",
+        "align": "LEFT",
+        "letterSpacing": 0,
+        "letterSpacingUnit": "PERCENT"
+      },
+      "bindings": {
+        "fills": "color/text/primary",
+        "fontSize": "font/size/secondary",
+        "fontWeight": "font/weight/meidum"
+      }
+    },
+    {
+      "id": "11001:11841",
+      "parent": "11001:11826",
+      "type": "FRAME",
+      "name": "Frame 1171275130",
+      "x": 0,
+      "y": 336,
+      "width": 311.667,
+      "height": 48,
+      "layout": {
+        "direction": "HORIZONTAL",
+        "primaryAxisAlign": "MIN",
+        "counterAxisAlign": "CENTER",
+        "gap": 16,
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 16
+      },
+      "visibleFills": [],
+      "bindings": {
+        "fills": "color/fill/secondary"
+      },
+      "suggestedBindings": {
+        "itemSpacing": "Spacing/spacing-16",
+        "paddingLeft": "Spacing/spacing-16"
+      }
+    },
+    {
+      "id": "11001:11842",
+      "parent": "11001:11841",
+      "type": "TEXT",
+      "name": "3",
+      "x": 16,
+      "y": 14,
+      "width": 9,
+      "height": 20,
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 1,
+          "token": "color/text/primary"
+        }
+      ],
+      "text": {
+        "content": "3",
+        "family": "Alibaba PuHuiTi 3.0",
+        "style": "55 Regular L3",
+        "size": 14,
+        "weight": 400,
+        "lineHeight": "AUTO",
+        "lineHeightUnit": "AUTO",
+        "align": "LEFT",
+        "letterSpacing": 0,
+        "letterSpacingUnit": "PERCENT"
+      },
+      "bindings": {
+        "fills": "color/text/primary",
+        "fontSize": "font/size/secondary",
+        "fontWeight": "font/weight/meidum"
+      }
+    },
+    {
+      "id": "11001:11843",
+      "parent": "11001:11826",
+      "type": "FRAME",
+      "name": "Frame 1171275131",
+      "x": 0,
+      "y": 384,
+      "width": 311.667,
+      "height": 48,
+      "strokeWidthsTRBL": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "layout": {
+        "direction": "HORIZONTAL",
+        "primaryAxisAlign": "MIN",
+        "counterAxisAlign": "CENTER",
+        "gap": 16,
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 16
+      },
+      "visibleFills": [],
+      "visibleStroke": {
+        "width": null,
+        "align": "INSIDE",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 0.12,
+            "token": "boder/secondary"
+          }
+        ]
+      },
+      "bindings": {
+        "fills": "color/fill/secondary",
+        "strokes": "boder/secondary"
+      },
+      "suggestedBindings": {
+        "itemSpacing": "Spacing/spacing-16",
+        "paddingLeft": "Spacing/spacing-16"
+      }
+    },
+    {
+      "id": "11001:11844",
+      "parent": "11001:11843",
+      "type": "TEXT",
+      "name": "3",
+      "x": 16,
+      "y": 14,
+      "width": 9,
+      "height": 20,
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 1,
+          "token": "color/text/primary"
+        }
+      ],
+      "text": {
+        "content": "3",
+        "family": "Alibaba PuHuiTi 3.0",
+        "style": "55 Regular L3",
+        "size": 14,
+        "weight": 400,
+        "lineHeight": "AUTO",
+        "lineHeightUnit": "AUTO",
+        "align": "LEFT",
+        "letterSpacing": 0,
+        "letterSpacingUnit": "PERCENT"
+      },
+      "bindings": {
+        "fills": "color/text/primary",
+        "fontSize": "font/size/secondary",
+        "fontWeight": "font/weight/meidum"
+      }
+    },
+    {
+      "id": "11001:11845",
+      "parent": "11001:11770",
+      "type": "FRAME",
+      "name": "Frame 1171275129",
+      "x": 935,
+      "y": 0,
+      "width": 89,
+      "height": 432,
+      "layout": {
+        "direction": "VERTICAL",
+        "primaryAxisAlign": "CENTER",
+        "counterAxisAlign": "MAX",
+        "gap": 0,
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0
+      }
+    },
+    {
+      "id": "11001:11846",
+      "parent": "11001:11845",
+      "type": "FRAME",
+      "name": "Frame 1171275123",
+      "x": 0,
+      "y": 0,
+      "width": 89,
+      "height": 48,
+      "layout": {
+        "direction": "HORIZONTAL",
+        "primaryAxisAlign": "MAX",
+        "counterAxisAlign": "CENTER",
+        "gap": 16,
+        "paddingTop": 0,
+        "paddingRight": 16,
+        "paddingBottom": 0,
+        "paddingLeft": 16
+      },
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 0.04,
+          "token": "color/fill/secondary"
+        }
+      ],
+      "bindings": {
+        "fills": "color/fill/secondary"
+      },
+      "suggestedBindings": {
+        "itemSpacing": "Spacing/spacing-16",
+        "paddingRight": "Spacing/spacing-16",
+        "paddingLeft": "Spacing/spacing-16"
+      }
+    },
+    {
+      "id": "11001:11847",
+      "parent": "11001:11846",
+      "type": "TEXT",
+      "name": "操作",
+      "x": 45,
+      "y": 14,
+      "width": 28,
+      "height": 20,
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 0.6,
+          "token": "color/text/tertiary"
+        }
+      ],
+      "text": {
+        "content": "操作",
+        "family": "Alibaba PuHuiTi 3.0",
+        "style": "55 Regular L3",
+        "size": 14,
+        "weight": 400,
+        "lineHeight": "AUTO",
+        "lineHeightUnit": "AUTO",
+        "align": "LEFT",
+        "letterSpacing": 0,
+        "letterSpacingUnit": "PERCENT"
+      },
+      "bindings": {
+        "fills": "color/text/tertiary",
+        "fontSize": "font/size/secondary",
+        "fontWeight": "font/weight/meidum"
+      }
+    },
+    {
+      "id": "11001:11848",
+      "parent": "11001:11845",
+      "type": "FRAME",
+      "name": "Frame 1171275124",
+      "x": 0,
+      "y": 48,
+      "width": 89,
+      "height": 48,
+      "layout": {
+        "direction": "HORIZONTAL",
+        "primaryAxisAlign": "MAX",
+        "counterAxisAlign": "CENTER",
+        "gap": 16,
+        "paddingTop": 0,
+        "paddingRight": 16,
+        "paddingBottom": 0,
+        "paddingLeft": 16
+      },
+      "visibleFills": [],
+      "bindings": {
+        "fills": "color/fill/primary"
+      },
+      "suggestedBindings": {
+        "itemSpacing": "Spacing/spacing-16",
+        "paddingRight": "Spacing/spacing-16",
+        "paddingLeft": "Spacing/spacing-16"
+      }
+    },
+    {
+      "id": "11001:11849",
+      "parent": "11001:11848",
+      "type": "TEXT",
+      "name": "停用",
+      "x": 45,
+      "y": 14,
+      "width": 28,
+      "height": 20,
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 1,
+          "token": "color/text/primary"
+        }
+      ],
+      "text": {
+        "content": "停用",
+        "family": "Alibaba PuHuiTi 3.0",
+        "style": "45 Light",
+        "size": 14,
+        "weight": 300,
+        "lineHeight": "AUTO",
+        "lineHeightUnit": "AUTO",
+        "align": "LEFT",
+        "letterSpacing": 0,
+        "letterSpacingUnit": "PERCENT"
+      },
+      "bindings": {
+        "fills": "color/text/primary",
+        "fontWeight": "font/weight/regular"
+      },
+      "suggestedBindings": {
+        "fontSize": "font/size/secondary"
+      }
+    },
+    {
+      "id": "11001:11850",
+      "parent": "11001:11845",
+      "type": "FRAME",
+      "name": "Frame 1171275125",
+      "x": 0,
+      "y": 96,
+      "width": 89,
+      "height": 48,
+      "strokeWidthsTRBL": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "layout": {
+        "direction": "HORIZONTAL",
+        "primaryAxisAlign": "MAX",
+        "counterAxisAlign": "CENTER",
+        "gap": 16,
+        "paddingTop": 0,
+        "paddingRight": 16,
+        "paddingBottom": 0,
+        "paddingLeft": 16
+      },
+      "visibleFills": [],
+      "visibleStroke": {
+        "width": null,
+        "align": "INSIDE",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 0.12,
+            "token": "boder/secondary"
+          }
+        ]
+      },
+      "bindings": {
+        "fills": "color/fill/secondary",
+        "strokes": "boder/secondary"
+      },
+      "suggestedBindings": {
+        "itemSpacing": "Spacing/spacing-16",
+        "paddingRight": "Spacing/spacing-16",
+        "paddingLeft": "Spacing/spacing-16"
+      }
+    },
+    {
+      "id": "11001:11851",
+      "parent": "11001:11850",
+      "type": "TEXT",
+      "name": "应用",
+      "x": 45,
+      "y": 14,
+      "width": 28,
+      "height": 20,
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 0.4,
+          "token": "color/text/quaternary"
+        }
+      ],
+      "text": {
+        "content": "应用",
+        "family": "Alibaba PuHuiTi 3.0",
+        "style": "45 Light",
+        "size": 14,
+        "weight": 300,
+        "lineHeight": "AUTO",
+        "lineHeightUnit": "AUTO",
+        "align": "LEFT",
+        "letterSpacing": 0,
+        "letterSpacingUnit": "PERCENT"
+      },
+      "bindings": {
+        "fills": "color/text/quaternary",
+        "fontSize": "font/size/secondary",
+        "fontWeight": "font/weight/regular"
+      }
+    },
+    {
+      "id": "11001:11852",
+      "parent": "11001:11845",
+      "type": "FRAME",
+      "name": "Frame 1171275126",
+      "x": 0,
+      "y": 144,
+      "width": 89,
+      "height": 48,
+      "layout": {
+        "direction": "HORIZONTAL",
+        "primaryAxisAlign": "MAX",
+        "counterAxisAlign": "CENTER",
+        "gap": 16,
+        "paddingTop": 0,
+        "paddingRight": 16,
+        "paddingBottom": 0,
+        "paddingLeft": 16
+      },
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 0.07,
+          "token": "color/fill/primary"
+        }
+      ],
+      "bindings": {
+        "fills": "color/fill/primary"
+      },
+      "suggestedBindings": {
+        "itemSpacing": "Spacing/spacing-16",
+        "paddingRight": "Spacing/spacing-16",
+        "paddingLeft": "Spacing/spacing-16"
+      }
+    },
+    {
+      "id": "11001:11853",
+      "parent": "11001:11852",
+      "type": "TEXT",
+      "name": "应用",
+      "x": 45,
+      "y": 14,
+      "width": 28,
+      "height": 20,
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 0.4,
+          "token": "color/text/quaternary"
+        }
+      ],
+      "text": {
+        "content": "应用",
+        "family": "Alibaba PuHuiTi 3.0",
+        "style": "45 Light",
+        "size": 14,
+        "weight": 300,
+        "lineHeight": "AUTO",
+        "lineHeightUnit": "AUTO",
+        "align": "LEFT",
+        "letterSpacing": 0,
+        "letterSpacingUnit": "PERCENT"
+      },
+      "bindings": {
+        "fills": "color/text/quaternary",
+        "fontSize": "font/size/secondary",
+        "fontWeight": "font/weight/regular"
+      }
+    },
+    {
+      "id": "11001:11854",
+      "parent": "11001:11845",
+      "type": "FRAME",
+      "name": "Frame 1171275127",
+      "x": 0,
+      "y": 192,
+      "width": 89,
+      "height": 48,
+      "strokeWidthsTRBL": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "layout": {
+        "direction": "HORIZONTAL",
+        "primaryAxisAlign": "MAX",
+        "counterAxisAlign": "CENTER",
+        "gap": 16,
+        "paddingTop": 0,
+        "paddingRight": 16,
+        "paddingBottom": 0,
+        "paddingLeft": 16
+      },
+      "visibleFills": [],
+      "visibleStroke": {
+        "width": null,
+        "align": "INSIDE",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 0.12,
+            "token": "boder/secondary"
+          }
+        ]
+      },
+      "bindings": {
+        "fills": "color/fill/secondary",
+        "strokes": "boder/secondary"
+      },
+      "suggestedBindings": {
+        "itemSpacing": "Spacing/spacing-16",
+        "paddingRight": "Spacing/spacing-16",
+        "paddingLeft": "Spacing/spacing-16"
+      }
+    },
+    {
+      "id": "11001:11855",
+      "parent": "11001:11854",
+      "type": "TEXT",
+      "name": "应用",
+      "x": 45,
+      "y": 14,
+      "width": 28,
+      "height": 20,
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 0.4,
+          "token": "color/text/quaternary"
+        }
+      ],
+      "text": {
+        "content": "应用",
+        "family": "Alibaba PuHuiTi 3.0",
+        "style": "45 Light",
+        "size": 14,
+        "weight": 300,
+        "lineHeight": "AUTO",
+        "lineHeightUnit": "AUTO",
+        "align": "LEFT",
+        "letterSpacing": 0,
+        "letterSpacingUnit": "PERCENT"
+      },
+      "bindings": {
+        "fills": "color/text/quaternary",
+        "fontSize": "font/size/secondary",
+        "fontWeight": "font/weight/regular"
+      }
+    },
+    {
+      "id": "11001:11856",
+      "parent": "11001:11845",
+      "type": "FRAME",
+      "name": "Frame 1171275128",
+      "x": 0,
+      "y": 240,
+      "width": 89,
+      "height": 48,
+      "layout": {
+        "direction": "HORIZONTAL",
+        "primaryAxisAlign": "MAX",
+        "counterAxisAlign": "CENTER",
+        "gap": 16,
+        "paddingTop": 0,
+        "paddingRight": 16,
+        "paddingBottom": 0,
+        "paddingLeft": 16
+      },
+      "visibleFills": [],
+      "bindings": {
+        "fills": "color/fill/primary"
+      },
+      "suggestedBindings": {
+        "itemSpacing": "Spacing/spacing-16",
+        "paddingRight": "Spacing/spacing-16",
+        "paddingLeft": "Spacing/spacing-16"
+      }
+    },
+    {
+      "id": "11001:11857",
+      "parent": "11001:11856",
+      "type": "TEXT",
+      "name": "应用",
+      "x": 45,
+      "y": 14,
+      "width": 28,
+      "height": 20,
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 0.4,
+          "token": "color/text/quaternary"
+        }
+      ],
+      "text": {
+        "content": "应用",
+        "family": "Alibaba PuHuiTi 3.0",
+        "style": "45 Light",
+        "size": 14,
+        "weight": 300,
+        "lineHeight": "AUTO",
+        "lineHeightUnit": "AUTO",
+        "align": "LEFT",
+        "letterSpacing": 0,
+        "letterSpacingUnit": "PERCENT"
+      },
+      "bindings": {
+        "fills": "color/text/quaternary",
+        "fontSize": "font/size/secondary",
+        "fontWeight": "font/weight/regular"
+      }
+    },
+    {
+      "id": "11001:11858",
+      "parent": "11001:11845",
+      "type": "FRAME",
+      "name": "Frame 1171275129",
+      "x": 0,
+      "y": 288,
+      "width": 89,
+      "height": 48,
+      "strokeWidthsTRBL": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "layout": {
+        "direction": "HORIZONTAL",
+        "primaryAxisAlign": "MAX",
+        "counterAxisAlign": "CENTER",
+        "gap": 16,
+        "paddingTop": 0,
+        "paddingRight": 16,
+        "paddingBottom": 0,
+        "paddingLeft": 16
+      },
+      "visibleFills": [],
+      "visibleStroke": {
+        "width": null,
+        "align": "INSIDE",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 0.12,
+            "token": "boder/secondary"
+          }
+        ]
+      },
+      "bindings": {
+        "fills": "color/fill/secondary",
+        "strokes": "boder/secondary"
+      },
+      "suggestedBindings": {
+        "itemSpacing": "Spacing/spacing-16",
+        "paddingRight": "Spacing/spacing-16",
+        "paddingLeft": "Spacing/spacing-16"
+      }
+    },
+    {
+      "id": "11001:11859",
+      "parent": "11001:11858",
+      "type": "TEXT",
+      "name": "应用",
+      "x": 45,
+      "y": 14,
+      "width": 28,
+      "height": 20,
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 0.4,
+          "token": "color/text/quaternary"
+        }
+      ],
+      "text": {
+        "content": "应用",
+        "family": "Alibaba PuHuiTi 3.0",
+        "style": "45 Light",
+        "size": 14,
+        "weight": 300,
+        "lineHeight": "AUTO",
+        "lineHeightUnit": "AUTO",
+        "align": "LEFT",
+        "letterSpacing": 0,
+        "letterSpacingUnit": "PERCENT"
+      },
+      "bindings": {
+        "fills": "color/text/quaternary",
+        "fontSize": "font/size/secondary",
+        "fontWeight": "font/weight/regular"
+      }
+    },
+    {
+      "id": "11001:11860",
+      "parent": "11001:11845",
+      "type": "FRAME",
+      "name": "Frame 1171275130",
+      "x": 0,
+      "y": 336,
+      "width": 89,
+      "height": 48,
+      "layout": {
+        "direction": "HORIZONTAL",
+        "primaryAxisAlign": "MAX",
+        "counterAxisAlign": "CENTER",
+        "gap": 16,
+        "paddingTop": 0,
+        "paddingRight": 16,
+        "paddingBottom": 0,
+        "paddingLeft": 16
+      },
+      "visibleFills": [],
+      "bindings": {
+        "fills": "color/fill/secondary"
+      },
+      "suggestedBindings": {
+        "itemSpacing": "Spacing/spacing-16",
+        "paddingRight": "Spacing/spacing-16",
+        "paddingLeft": "Spacing/spacing-16"
+      }
+    },
+    {
+      "id": "11001:11861",
+      "parent": "11001:11860",
+      "type": "TEXT",
+      "name": "应用",
+      "x": 45,
+      "y": 14,
+      "width": 28,
+      "height": 20,
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 0.4,
+          "token": "color/text/quaternary"
+        }
+      ],
+      "text": {
+        "content": "应用",
+        "family": "Alibaba PuHuiTi 3.0",
+        "style": "45 Light",
+        "size": 14,
+        "weight": 300,
+        "lineHeight": "AUTO",
+        "lineHeightUnit": "AUTO",
+        "align": "LEFT",
+        "letterSpacing": 0,
+        "letterSpacingUnit": "PERCENT"
+      },
+      "bindings": {
+        "fills": "color/text/quaternary",
+        "fontSize": "font/size/secondary",
+        "fontWeight": "font/weight/regular"
+      }
+    },
+    {
+      "id": "11001:11862",
+      "parent": "11001:11845",
+      "type": "FRAME",
+      "name": "Frame 1171275131",
+      "x": 0,
+      "y": 384,
+      "width": 89,
+      "height": 48,
+      "strokeWidthsTRBL": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "layout": {
+        "direction": "HORIZONTAL",
+        "primaryAxisAlign": "MAX",
+        "counterAxisAlign": "CENTER",
+        "gap": 16,
+        "paddingTop": 0,
+        "paddingRight": 16,
+        "paddingBottom": 0,
+        "paddingLeft": 16
+      },
+      "visibleFills": [],
+      "visibleStroke": {
+        "width": null,
+        "align": "INSIDE",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 0.12,
+            "token": "boder/secondary"
+          }
+        ]
+      },
+      "bindings": {
+        "fills": "color/fill/secondary",
+        "strokes": "boder/secondary"
+      },
+      "suggestedBindings": {
+        "itemSpacing": "Spacing/spacing-16",
+        "paddingRight": "Spacing/spacing-16",
+        "paddingLeft": "Spacing/spacing-16"
+      }
+    },
+    {
+      "id": "11001:11863",
+      "parent": "11001:11862",
+      "type": "TEXT",
+      "name": "应用",
+      "x": 45,
+      "y": 14,
+      "width": 28,
+      "height": 20,
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 0.4,
+          "token": "color/text/quaternary"
+        }
+      ],
+      "text": {
+        "content": "应用",
+        "family": "Alibaba PuHuiTi 3.0",
+        "style": "45 Light",
+        "size": 14,
+        "weight": 300,
+        "lineHeight": "AUTO",
+        "lineHeightUnit": "AUTO",
+        "align": "LEFT",
+        "letterSpacing": 0,
+        "letterSpacingUnit": "PERCENT"
+      },
+      "bindings": {
+        "fills": "color/text/quaternary",
+        "fontSize": "font/size/secondary",
+        "fontWeight": "font/weight/regular"
+      }
+    }
+  ],
+  "bindingSummary": {
+    "originalProperties": 203,
+    "inferredExact": 127,
+    "inferredFullRadius": 0,
+    "inferredWithPaintAlpha": 0
+  }
+}

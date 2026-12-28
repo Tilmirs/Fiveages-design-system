@@ -1,0 +1,1959 @@
+{
+  "title": "按钮",
+  "page": "Button",
+  "pageId": "11001:11675",
+  "frame": "dark",
+  "frameId": "11001:11676",
+  "figma": "https://www.figma.com/design/AE5JoL7Rvkjttf7UTWdGZS/DesignSystem?node-id=11001-11676",
+  "image": "../../assets/examples/button.png",
+  "units": "px",
+  "layers": [
+    {
+      "id": "11001:11676",
+      "parent": "11001:11675",
+      "type": "FRAME",
+      "name": "dark",
+      "x": 0,
+      "y": 0,
+      "width": 721,
+      "height": 989,
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#000000",
+          "alpha": 1
+        }
+      ]
+    },
+    {
+      "id": "11001:11677",
+      "parent": "11001:11676",
+      "type": "TEXT",
+      "name": "按钮",
+      "x": 60,
+      "y": 39,
+      "width": 28,
+      "height": 20,
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 1
+        }
+      ],
+      "text": {
+        "content": "按钮",
+        "family": "Alibaba PuHuiTi 3.0",
+        "style": "65 Medium",
+        "size": 14,
+        "weight": 500,
+        "lineHeight": "AUTO",
+        "lineHeightUnit": "AUTO",
+        "align": "LEFT",
+        "letterSpacing": 0,
+        "letterSpacingUnit": "PERCENT"
+      },
+      "suggestedBindings": {
+        "fontSize": "font/size/secondary",
+        "fontWeight": "font/weight/bold",
+        "fills": "color/text/primary"
+      }
+    },
+    {
+      "id": "2005:512",
+      "parent": "11001:11676",
+      "type": "COMPONENT_SET",
+      "name": "按钮组",
+      "x": 60,
+      "y": 88,
+      "width": 535,
+      "height": 378,
+      "radius": 5,
+      "visibleStroke": {
+        "width": 1,
+        "align": "INSIDE",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#8A38F5",
+            "alpha": 1
+          }
+        ]
+      },
+      "url": "https://www.figma.com/design/AE5JoL7Rvkjttf7UTWdGZS/DesignSystem?node-id=2005-512"
+    },
+    {
+      "id": "2005:292",
+      "parent": "2005:512",
+      "type": "COMPONENT",
+      "name": "尺寸=大号, 功能=一级",
+      "x": 27,
+      "y": 117,
+      "width": 96,
+      "height": 36,
+      "layout": {
+        "direction": "HORIZONTAL",
+        "primaryAxisAlign": "CENTER",
+        "counterAxisAlign": "CENTER",
+        "gap": 4,
+        "paddingTop": 0,
+        "paddingRight": 12,
+        "paddingBottom": 0,
+        "paddingLeft": 12
+      },
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FE8812",
+          "alpha": 1,
+          "token": "color/other/main"
+        }
+      ],
+      "bindings": {
+        "paddingLeft": "Spacing/spacing-12",
+        "paddingRight": "Spacing/spacing-12",
+        "fills": "color/other/main"
+      },
+      "url": "https://www.figma.com/design/AE5JoL7Rvkjttf7UTWdGZS/DesignSystem?node-id=2005-292",
+      "suggestedBindings": {
+        "itemSpacing": "Spacing/spacing-4"
+      }
+    },
+    {
+      "id": "708:1739",
+      "parent": "2005:292",
+      "type": "TEXT",
+      "name": "Simulate Label",
+      "x": 24,
+      "y": 8,
+      "width": 28,
+      "height": 20,
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 1,
+          "token": "color/text/primary"
+        }
+      ],
+      "text": {
+        "content": "模拟",
+        "family": "Alibaba PuHuiTi 3.0",
+        "style": "55 Regular",
+        "size": 14,
+        "weight": 400,
+        "lineHeight": "AUTO",
+        "lineHeightUnit": "AUTO",
+        "align": "LEFT",
+        "letterSpacing": 0,
+        "letterSpacingUnit": "PERCENT"
+      },
+      "bindings": {
+        "fills": "color/text/primary"
+      },
+      "suggestedBindings": {
+        "fontSize": "font/size/secondary",
+        "fontWeight": "font/weight/meidum"
+      }
+    },
+    {
+      "id": "2005:396",
+      "parent": "2005:292",
+      "type": "INSTANCE",
+      "name": "Chassis Icon",
+      "x": 56,
+      "y": 10,
+      "width": 16,
+      "height": 16,
+      "variant": {
+        "方向": "下"
+      }
+    },
+    {
+      "id": "I2005:396;295:756",
+      "parent": "2005:396",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 3.5,
+      "y": 10.333,
+      "width": 4.667,
+      "height": 9.333,
+      "rotation": 90,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1,
+            "token": "color/text/primary"
+          }
+        ]
+      },
+      "bindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "2061:963",
+      "parent": "2005:512",
+      "type": "COMPONENT",
+      "name": "尺寸=特大, 功能=一级",
+      "x": 27,
+      "y": 50,
+      "width": 96,
+      "height": 40,
+      "layout": {
+        "direction": "HORIZONTAL",
+        "primaryAxisAlign": "CENTER",
+        "counterAxisAlign": "CENTER",
+        "gap": -20,
+        "paddingTop": 0,
+        "paddingRight": 12,
+        "paddingBottom": 0,
+        "paddingLeft": 12
+      },
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FE8812",
+          "alpha": 1,
+          "token": "color/other/main"
+        }
+      ],
+      "bindings": {
+        "paddingLeft": "Spacing/spacing-12",
+        "paddingRight": "Spacing/spacing-12",
+        "fills": "color/other/main"
+      },
+      "url": "https://www.figma.com/design/AE5JoL7Rvkjttf7UTWdGZS/DesignSystem?node-id=2061-963"
+    },
+    {
+      "id": "2061:964",
+      "parent": "2061:963",
+      "type": "TEXT",
+      "name": "Simulate Label",
+      "x": 34,
+      "y": 10,
+      "width": 28,
+      "height": 20,
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 1,
+          "token": "color/text/primary"
+        }
+      ],
+      "text": {
+        "content": "模拟",
+        "family": "Alibaba PuHuiTi 3.0",
+        "style": "55 Regular",
+        "size": 14,
+        "weight": 400,
+        "lineHeight": "AUTO",
+        "lineHeightUnit": "AUTO",
+        "align": "LEFT",
+        "letterSpacing": 0,
+        "letterSpacingUnit": "PERCENT"
+      },
+      "bindings": {
+        "fills": "color/text/primary"
+      },
+      "suggestedBindings": {
+        "fontSize": "font/size/secondary",
+        "fontWeight": "font/weight/meidum"
+      }
+    },
+    {
+      "id": "2061:965",
+      "parent": "2061:963",
+      "type": "INSTANCE",
+      "name": "Chassis Icon",
+      "x": 46,
+      "y": 12,
+      "width": 16,
+      "height": 16,
+      "variant": {
+        "方向": "下"
+      }
+    },
+    {
+      "id": "I2061:965;295:756",
+      "parent": "2061:965",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 3.5,
+      "y": 10.333,
+      "width": 4.667,
+      "height": 9.333,
+      "rotation": 90,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1,
+            "token": "color/text/primary"
+          }
+        ]
+      },
+      "bindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "2005:293",
+      "parent": "2005:512",
+      "type": "COMPONENT",
+      "name": "尺寸=大号, 功能=二级",
+      "x": 156,
+      "y": 117,
+      "width": 96,
+      "height": 36,
+      "layout": {
+        "direction": "HORIZONTAL",
+        "primaryAxisAlign": "CENTER",
+        "counterAxisAlign": "CENTER",
+        "gap": 4,
+        "paddingTop": 0,
+        "paddingRight": 12,
+        "paddingBottom": 0,
+        "paddingLeft": 12
+      },
+      "visibleStroke": {
+        "width": 1,
+        "align": "INSIDE",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FE8812",
+            "alpha": 1,
+            "token": "color/other/main"
+          }
+        ]
+      },
+      "bindings": {
+        "paddingLeft": "Spacing/spacing-12",
+        "paddingRight": "Spacing/spacing-12",
+        "strokes": "color/other/main"
+      },
+      "url": "https://www.figma.com/design/AE5JoL7Rvkjttf7UTWdGZS/DesignSystem?node-id=2005-293",
+      "suggestedBindings": {
+        "itemSpacing": "Spacing/spacing-4"
+      }
+    },
+    {
+      "id": "709:1744",
+      "parent": "2005:293",
+      "type": "TEXT",
+      "name": "Simulate Label",
+      "x": 24,
+      "y": 8,
+      "width": 28,
+      "height": 20,
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 1,
+          "token": "color/text/primary"
+        }
+      ],
+      "text": {
+        "content": "模拟",
+        "family": "Alibaba PuHuiTi 3.0",
+        "style": "55 Regular",
+        "size": 14,
+        "weight": 400,
+        "lineHeight": "AUTO",
+        "lineHeightUnit": "AUTO",
+        "align": "LEFT",
+        "letterSpacing": 0,
+        "letterSpacingUnit": "PERCENT"
+      },
+      "bindings": {
+        "fills": "color/text/primary"
+      },
+      "suggestedBindings": {
+        "fontSize": "font/size/secondary",
+        "fontWeight": "font/weight/meidum"
+      }
+    },
+    {
+      "id": "2005:494",
+      "parent": "2005:293",
+      "type": "INSTANCE",
+      "name": "Chassis Icon",
+      "x": 56,
+      "y": 10,
+      "width": 16,
+      "height": 16,
+      "variant": {
+        "方向": "下"
+      }
+    },
+    {
+      "id": "I2005:494;295:756",
+      "parent": "2005:494",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 3.5,
+      "y": 10.333,
+      "width": 4.667,
+      "height": 9.333,
+      "rotation": 90,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1,
+            "token": "color/text/primary"
+          }
+        ]
+      },
+      "bindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "2061:967",
+      "parent": "2005:512",
+      "type": "COMPONENT",
+      "name": "尺寸=特大, 功能=二级",
+      "x": 156,
+      "y": 50,
+      "width": 96,
+      "height": 40,
+      "layout": {
+        "direction": "HORIZONTAL",
+        "primaryAxisAlign": "CENTER",
+        "counterAxisAlign": "CENTER",
+        "gap": 4,
+        "paddingTop": 0,
+        "paddingRight": 12,
+        "paddingBottom": 0,
+        "paddingLeft": 12
+      },
+      "visibleStroke": {
+        "width": 1,
+        "align": "INSIDE",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FE8812",
+            "alpha": 1,
+            "token": "color/other/main"
+          }
+        ]
+      },
+      "bindings": {
+        "paddingLeft": "Spacing/spacing-12",
+        "paddingRight": "Spacing/spacing-12",
+        "strokes": "color/other/main"
+      },
+      "url": "https://www.figma.com/design/AE5JoL7Rvkjttf7UTWdGZS/DesignSystem?node-id=2061-967",
+      "suggestedBindings": {
+        "itemSpacing": "Spacing/spacing-4"
+      }
+    },
+    {
+      "id": "2061:968",
+      "parent": "2061:967",
+      "type": "TEXT",
+      "name": "Simulate Label",
+      "x": 24,
+      "y": 10,
+      "width": 28,
+      "height": 20,
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 1,
+          "token": "color/text/primary"
+        }
+      ],
+      "text": {
+        "content": "模拟",
+        "family": "Alibaba PuHuiTi 3.0",
+        "style": "55 Regular",
+        "size": 14,
+        "weight": 400,
+        "lineHeight": "AUTO",
+        "lineHeightUnit": "AUTO",
+        "align": "LEFT",
+        "letterSpacing": 0,
+        "letterSpacingUnit": "PERCENT"
+      },
+      "bindings": {
+        "fills": "color/text/primary"
+      },
+      "suggestedBindings": {
+        "fontSize": "font/size/secondary",
+        "fontWeight": "font/weight/meidum"
+      }
+    },
+    {
+      "id": "2061:969",
+      "parent": "2061:967",
+      "type": "INSTANCE",
+      "name": "Chassis Icon",
+      "x": 56,
+      "y": 12,
+      "width": 16,
+      "height": 16,
+      "variant": {
+        "方向": "下"
+      }
+    },
+    {
+      "id": "I2061:969;295:756",
+      "parent": "2061:969",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 3.5,
+      "y": 10.333,
+      "width": 4.667,
+      "height": 9.333,
+      "rotation": 90,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1,
+            "token": "color/text/primary"
+          }
+        ]
+      },
+      "bindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "2005:294",
+      "parent": "2005:512",
+      "type": "COMPONENT",
+      "name": "尺寸=大号, 功能=三级",
+      "x": 276,
+      "y": 117,
+      "width": 96,
+      "height": 36,
+      "layout": {
+        "direction": "HORIZONTAL",
+        "primaryAxisAlign": "CENTER",
+        "counterAxisAlign": "CENTER",
+        "gap": 4,
+        "paddingTop": 0,
+        "paddingRight": 12,
+        "paddingBottom": 0,
+        "paddingLeft": 12
+      },
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 0.07,
+          "token": "color/fill/primary"
+        }
+      ],
+      "bindings": {
+        "paddingLeft": "Spacing/spacing-12",
+        "paddingRight": "Spacing/spacing-12",
+        "fills": "color/fill/primary"
+      },
+      "url": "https://www.figma.com/design/AE5JoL7Rvkjttf7UTWdGZS/DesignSystem?node-id=2005-294",
+      "suggestedBindings": {
+        "itemSpacing": "Spacing/spacing-4"
+      }
+    },
+    {
+      "id": "715:1754",
+      "parent": "2005:294",
+      "type": "TEXT",
+      "name": "Simulate Label",
+      "x": 24,
+      "y": 8,
+      "width": 28,
+      "height": 20,
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 1,
+          "token": "color/text/primary"
+        }
+      ],
+      "text": {
+        "content": "模拟",
+        "family": "Alibaba PuHuiTi 3.0",
+        "style": "55 Regular",
+        "size": 14,
+        "weight": 400,
+        "lineHeight": "AUTO",
+        "lineHeightUnit": "AUTO",
+        "align": "LEFT",
+        "letterSpacing": 0,
+        "letterSpacingUnit": "PERCENT"
+      },
+      "bindings": {
+        "fills": "color/text/primary"
+      },
+      "suggestedBindings": {
+        "fontSize": "font/size/secondary",
+        "fontWeight": "font/weight/meidum"
+      }
+    },
+    {
+      "id": "2005:497",
+      "parent": "2005:294",
+      "type": "INSTANCE",
+      "name": "Chassis Icon",
+      "x": 56,
+      "y": 10,
+      "width": 16,
+      "height": 16,
+      "variant": {
+        "方向": "下"
+      }
+    },
+    {
+      "id": "I2005:497;295:756",
+      "parent": "2005:497",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 3.5,
+      "y": 10.333,
+      "width": 4.667,
+      "height": 9.333,
+      "rotation": 90,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1,
+            "token": "color/text/primary"
+          }
+        ]
+      },
+      "bindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "2061:971",
+      "parent": "2005:512",
+      "type": "COMPONENT",
+      "name": "尺寸=特大, 功能=三级",
+      "x": 276,
+      "y": 50,
+      "width": 96,
+      "height": 40,
+      "layout": {
+        "direction": "HORIZONTAL",
+        "primaryAxisAlign": "CENTER",
+        "counterAxisAlign": "CENTER",
+        "gap": 4,
+        "paddingTop": 0,
+        "paddingRight": 12,
+        "paddingBottom": 0,
+        "paddingLeft": 12
+      },
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 0.07,
+          "token": "color/fill/primary"
+        }
+      ],
+      "bindings": {
+        "paddingLeft": "Spacing/spacing-12",
+        "paddingRight": "Spacing/spacing-12",
+        "fills": "color/fill/primary"
+      },
+      "url": "https://www.figma.com/design/AE5JoL7Rvkjttf7UTWdGZS/DesignSystem?node-id=2061-971",
+      "suggestedBindings": {
+        "itemSpacing": "Spacing/spacing-4"
+      }
+    },
+    {
+      "id": "2061:972",
+      "parent": "2061:971",
+      "type": "TEXT",
+      "name": "Simulate Label",
+      "x": 24,
+      "y": 10,
+      "width": 28,
+      "height": 20,
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 1,
+          "token": "color/text/primary"
+        }
+      ],
+      "text": {
+        "content": "模拟",
+        "family": "Alibaba PuHuiTi 3.0",
+        "style": "55 Regular",
+        "size": 14,
+        "weight": 400,
+        "lineHeight": "AUTO",
+        "lineHeightUnit": "AUTO",
+        "align": "LEFT",
+        "letterSpacing": 0,
+        "letterSpacingUnit": "PERCENT"
+      },
+      "bindings": {
+        "fills": "color/text/primary"
+      },
+      "suggestedBindings": {
+        "fontSize": "font/size/secondary",
+        "fontWeight": "font/weight/meidum"
+      }
+    },
+    {
+      "id": "2061:973",
+      "parent": "2061:971",
+      "type": "INSTANCE",
+      "name": "Chassis Icon",
+      "x": 56,
+      "y": 12,
+      "width": 16,
+      "height": 16,
+      "variant": {
+        "方向": "下"
+      }
+    },
+    {
+      "id": "I2061:973;295:756",
+      "parent": "2061:973",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 3.5,
+      "y": 10.333,
+      "width": 4.667,
+      "height": 9.333,
+      "rotation": 90,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1,
+            "token": "color/text/primary"
+          }
+        ]
+      },
+      "bindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "2005:342",
+      "parent": "2005:512",
+      "type": "COMPONENT",
+      "name": "尺寸=大号, 功能=四级",
+      "x": 399,
+      "y": 117,
+      "width": 96,
+      "height": 36,
+      "layout": {
+        "direction": "HORIZONTAL",
+        "primaryAxisAlign": "CENTER",
+        "counterAxisAlign": "CENTER",
+        "gap": 4,
+        "paddingTop": 0,
+        "paddingRight": 12,
+        "paddingBottom": 0,
+        "paddingLeft": 12
+      },
+      "visibleStroke": {
+        "width": 1,
+        "align": "INSIDE",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 0.12,
+            "token": "boder/secondary"
+          }
+        ]
+      },
+      "bindings": {
+        "paddingLeft": "Spacing/spacing-12",
+        "paddingRight": "Spacing/spacing-12",
+        "strokes": "boder/secondary"
+      },
+      "url": "https://www.figma.com/design/AE5JoL7Rvkjttf7UTWdGZS/DesignSystem?node-id=2005-342",
+      "suggestedBindings": {
+        "itemSpacing": "Spacing/spacing-4"
+      }
+    },
+    {
+      "id": "2005:304",
+      "parent": "2005:342",
+      "type": "TEXT",
+      "name": "Simulate Label",
+      "x": 24,
+      "y": 8,
+      "width": 28,
+      "height": 20,
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 1,
+          "token": "color/text/primary"
+        }
+      ],
+      "text": {
+        "content": "模拟",
+        "family": "Alibaba PuHuiTi 3.0",
+        "style": "55 Regular",
+        "size": 14,
+        "weight": 400,
+        "lineHeight": "AUTO",
+        "lineHeightUnit": "AUTO",
+        "align": "LEFT",
+        "letterSpacing": 0,
+        "letterSpacingUnit": "PERCENT"
+      },
+      "bindings": {
+        "fills": "color/text/primary"
+      },
+      "suggestedBindings": {
+        "fontSize": "font/size/secondary",
+        "fontWeight": "font/weight/meidum"
+      }
+    },
+    {
+      "id": "2005:500",
+      "parent": "2005:342",
+      "type": "INSTANCE",
+      "name": "Chassis Icon",
+      "x": 56,
+      "y": 10,
+      "width": 16,
+      "height": 16,
+      "variant": {
+        "方向": "下"
+      }
+    },
+    {
+      "id": "I2005:500;295:756",
+      "parent": "2005:500",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 3.5,
+      "y": 10.333,
+      "width": 4.667,
+      "height": 9.333,
+      "rotation": 90,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1,
+            "token": "color/text/primary"
+          }
+        ]
+      },
+      "bindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "2061:975",
+      "parent": "2005:512",
+      "type": "COMPONENT",
+      "name": "尺寸=特大, 功能=四级",
+      "x": 399,
+      "y": 50,
+      "width": 96,
+      "height": 40,
+      "layout": {
+        "direction": "HORIZONTAL",
+        "primaryAxisAlign": "CENTER",
+        "counterAxisAlign": "CENTER",
+        "gap": 4,
+        "paddingTop": 0,
+        "paddingRight": 12,
+        "paddingBottom": 0,
+        "paddingLeft": 12
+      },
+      "visibleStroke": {
+        "width": 1,
+        "align": "INSIDE",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 0.12,
+            "token": "boder/secondary"
+          }
+        ]
+      },
+      "bindings": {
+        "paddingLeft": "Spacing/spacing-12",
+        "paddingRight": "Spacing/spacing-12",
+        "strokes": "boder/secondary"
+      },
+      "url": "https://www.figma.com/design/AE5JoL7Rvkjttf7UTWdGZS/DesignSystem?node-id=2061-975",
+      "suggestedBindings": {
+        "itemSpacing": "Spacing/spacing-4"
+      }
+    },
+    {
+      "id": "2061:976",
+      "parent": "2061:975",
+      "type": "TEXT",
+      "name": "Simulate Label",
+      "x": 24,
+      "y": 10,
+      "width": 28,
+      "height": 20,
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 1,
+          "token": "color/text/primary"
+        }
+      ],
+      "text": {
+        "content": "模拟",
+        "family": "Alibaba PuHuiTi 3.0",
+        "style": "55 Regular",
+        "size": 14,
+        "weight": 400,
+        "lineHeight": "AUTO",
+        "lineHeightUnit": "AUTO",
+        "align": "LEFT",
+        "letterSpacing": 0,
+        "letterSpacingUnit": "PERCENT"
+      },
+      "bindings": {
+        "fills": "color/text/primary"
+      },
+      "suggestedBindings": {
+        "fontSize": "font/size/secondary",
+        "fontWeight": "font/weight/meidum"
+      }
+    },
+    {
+      "id": "2061:977",
+      "parent": "2061:975",
+      "type": "INSTANCE",
+      "name": "Chassis Icon",
+      "x": 56,
+      "y": 12,
+      "width": 16,
+      "height": 16,
+      "variant": {
+        "方向": "下"
+      }
+    },
+    {
+      "id": "I2061:977;295:756",
+      "parent": "2061:977",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 3.5,
+      "y": 10.333,
+      "width": 4.667,
+      "height": 9.333,
+      "rotation": 90,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1,
+            "token": "color/text/primary"
+          }
+        ]
+      },
+      "bindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "2005:297",
+      "parent": "2005:512",
+      "type": "COMPONENT",
+      "name": "尺寸=中等, 功能=一级",
+      "x": 27,
+      "y": 177,
+      "width": 96,
+      "height": 32,
+      "layout": {
+        "direction": "HORIZONTAL",
+        "primaryAxisAlign": "CENTER",
+        "counterAxisAlign": "CENTER",
+        "gap": 4,
+        "paddingTop": 0,
+        "paddingRight": 12,
+        "paddingBottom": 0,
+        "paddingLeft": 12
+      },
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FE8812",
+          "alpha": 1,
+          "token": "color/other/main"
+        }
+      ],
+      "visibleStroke": {
+        "width": 1,
+        "align": "INSIDE",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FE8812",
+            "alpha": 1,
+            "token": "color/other/main"
+          }
+        ]
+      },
+      "bindings": {
+        "paddingLeft": "Spacing/spacing-12",
+        "paddingRight": "Spacing/spacing-12",
+        "fills": "color/other/main",
+        "strokes": "color/other/main"
+      },
+      "url": "https://www.figma.com/design/AE5JoL7Rvkjttf7UTWdGZS/DesignSystem?node-id=2005-297",
+      "suggestedBindings": {
+        "itemSpacing": "Spacing/spacing-4"
+      }
+    },
+    {
+      "id": "709:1748",
+      "parent": "2005:297",
+      "type": "TEXT",
+      "name": "Simulate Label",
+      "x": 24,
+      "y": 6,
+      "width": 28,
+      "height": 20,
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 1,
+          "token": "color/text/primary"
+        }
+      ],
+      "text": {
+        "content": "模拟",
+        "family": "Alibaba PuHuiTi 3.0",
+        "style": "55 Regular",
+        "size": 14,
+        "weight": 400,
+        "lineHeight": "AUTO",
+        "lineHeightUnit": "AUTO",
+        "align": "LEFT",
+        "letterSpacing": 0,
+        "letterSpacingUnit": "PERCENT"
+      },
+      "bindings": {
+        "fills": "color/text/primary"
+      },
+      "suggestedBindings": {
+        "fontSize": "font/size/secondary",
+        "fontWeight": "font/weight/meidum"
+      }
+    },
+    {
+      "id": "2005:375",
+      "parent": "2005:297",
+      "type": "INSTANCE",
+      "name": "Chassis Icon",
+      "x": 56,
+      "y": 8,
+      "width": 16,
+      "height": 16,
+      "variant": {
+        "方向": "下"
+      }
+    },
+    {
+      "id": "I2005:375;295:756",
+      "parent": "2005:375",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 3.5,
+      "y": 10.333,
+      "width": 4.667,
+      "height": 9.333,
+      "rotation": 90,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1,
+            "token": "color/text/primary"
+          }
+        ]
+      },
+      "bindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "2005:296",
+      "parent": "2005:512",
+      "type": "COMPONENT",
+      "name": "尺寸=中等, 功能=二级",
+      "x": 156,
+      "y": 177,
+      "width": 96,
+      "height": 32,
+      "layout": {
+        "direction": "HORIZONTAL",
+        "primaryAxisAlign": "CENTER",
+        "counterAxisAlign": "CENTER",
+        "gap": 4,
+        "paddingTop": 0,
+        "paddingRight": 12,
+        "paddingBottom": 0,
+        "paddingLeft": 12
+      },
+      "visibleStroke": {
+        "width": 1,
+        "align": "INSIDE",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FE8812",
+            "alpha": 1,
+            "token": "color/other/main"
+          }
+        ]
+      },
+      "bindings": {
+        "paddingLeft": "Spacing/spacing-12",
+        "paddingRight": "Spacing/spacing-12",
+        "strokes": "color/other/main"
+      },
+      "url": "https://www.figma.com/design/AE5JoL7Rvkjttf7UTWdGZS/DesignSystem?node-id=2005-296",
+      "suggestedBindings": {
+        "itemSpacing": "Spacing/spacing-4"
+      }
+    },
+    {
+      "id": "715:1752",
+      "parent": "2005:296",
+      "type": "TEXT",
+      "name": "Simulate Label",
+      "x": 24,
+      "y": 6,
+      "width": 28,
+      "height": 20,
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 1,
+          "token": "color/text/primary"
+        }
+      ],
+      "text": {
+        "content": "模拟",
+        "family": "Alibaba PuHuiTi 3.0",
+        "style": "55 Regular",
+        "size": 14,
+        "weight": 400,
+        "lineHeight": "AUTO",
+        "lineHeightUnit": "AUTO",
+        "align": "LEFT",
+        "letterSpacing": 0,
+        "letterSpacingUnit": "PERCENT"
+      },
+      "bindings": {
+        "fills": "color/text/primary"
+      },
+      "suggestedBindings": {
+        "fontSize": "font/size/secondary",
+        "fontWeight": "font/weight/meidum"
+      }
+    },
+    {
+      "id": "2005:509",
+      "parent": "2005:296",
+      "type": "INSTANCE",
+      "name": "Chassis Icon",
+      "x": 56,
+      "y": 8,
+      "width": 16,
+      "height": 16,
+      "variant": {
+        "方向": "下"
+      }
+    },
+    {
+      "id": "I2005:509;295:756",
+      "parent": "2005:509",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 3.5,
+      "y": 10.333,
+      "width": 4.667,
+      "height": 9.333,
+      "rotation": 90,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1,
+            "token": "color/text/primary"
+          }
+        ]
+      },
+      "bindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "2005:295",
+      "parent": "2005:512",
+      "type": "COMPONENT",
+      "name": "尺寸=中等, 功能=三级",
+      "x": 276,
+      "y": 177,
+      "width": 96,
+      "height": 32,
+      "layout": {
+        "direction": "HORIZONTAL",
+        "primaryAxisAlign": "CENTER",
+        "counterAxisAlign": "CENTER",
+        "gap": 4,
+        "paddingTop": 0,
+        "paddingRight": 12,
+        "paddingBottom": 0,
+        "paddingLeft": 12
+      },
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 0.07,
+          "token": "color/fill/primary"
+        }
+      ],
+      "bindings": {
+        "paddingLeft": "Spacing/spacing-12",
+        "paddingRight": "Spacing/spacing-12",
+        "fills": "color/fill/primary"
+      },
+      "url": "https://www.figma.com/design/AE5JoL7Rvkjttf7UTWdGZS/DesignSystem?node-id=2005-295",
+      "suggestedBindings": {
+        "itemSpacing": "Spacing/spacing-4"
+      }
+    },
+    {
+      "id": "715:1758",
+      "parent": "2005:295",
+      "type": "TEXT",
+      "name": "Simulate Label",
+      "x": 24,
+      "y": 6,
+      "width": 28,
+      "height": 20,
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 1,
+          "token": "color/text/primary"
+        }
+      ],
+      "text": {
+        "content": "模拟",
+        "family": "Alibaba PuHuiTi 3.0",
+        "style": "55 Regular",
+        "size": 14,
+        "weight": 400,
+        "lineHeight": "AUTO",
+        "lineHeightUnit": "AUTO",
+        "align": "LEFT",
+        "letterSpacing": 0,
+        "letterSpacingUnit": "PERCENT"
+      },
+      "bindings": {
+        "fills": "color/text/primary"
+      },
+      "suggestedBindings": {
+        "fontSize": "font/size/secondary",
+        "fontWeight": "font/weight/meidum"
+      }
+    },
+    {
+      "id": "2005:506",
+      "parent": "2005:295",
+      "type": "INSTANCE",
+      "name": "Chassis Icon",
+      "x": 56,
+      "y": 8,
+      "width": 16,
+      "height": 16,
+      "variant": {
+        "方向": "下"
+      }
+    },
+    {
+      "id": "I2005:506;295:756",
+      "parent": "2005:506",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 3.5,
+      "y": 10.333,
+      "width": 4.667,
+      "height": 9.333,
+      "rotation": 90,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1,
+            "token": "color/text/primary"
+          }
+        ]
+      },
+      "bindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "2005:341",
+      "parent": "2005:512",
+      "type": "COMPONENT",
+      "name": "尺寸=中等, 功能=四级",
+      "x": 399,
+      "y": 177,
+      "width": 96,
+      "height": 32,
+      "layout": {
+        "direction": "HORIZONTAL",
+        "primaryAxisAlign": "CENTER",
+        "counterAxisAlign": "CENTER",
+        "gap": 4,
+        "paddingTop": 0,
+        "paddingRight": 12,
+        "paddingBottom": 0,
+        "paddingLeft": 12
+      },
+      "visibleStroke": {
+        "width": 1,
+        "align": "INSIDE",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 0.12,
+            "token": "boder/secondary"
+          }
+        ]
+      },
+      "bindings": {
+        "paddingLeft": "Spacing/spacing-12",
+        "paddingRight": "Spacing/spacing-12",
+        "strokes": "boder/secondary"
+      },
+      "url": "https://www.figma.com/design/AE5JoL7Rvkjttf7UTWdGZS/DesignSystem?node-id=2005-341",
+      "suggestedBindings": {
+        "itemSpacing": "Spacing/spacing-4"
+      }
+    },
+    {
+      "id": "2005:308",
+      "parent": "2005:341",
+      "type": "TEXT",
+      "name": "Simulate Label",
+      "x": 24,
+      "y": 6,
+      "width": 28,
+      "height": 20,
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 1,
+          "token": "color/text/primary"
+        }
+      ],
+      "text": {
+        "content": "模拟",
+        "family": "Alibaba PuHuiTi 3.0",
+        "style": "55 Regular",
+        "size": 14,
+        "weight": 400,
+        "lineHeight": "AUTO",
+        "lineHeightUnit": "AUTO",
+        "align": "LEFT",
+        "letterSpacing": 0,
+        "letterSpacingUnit": "PERCENT"
+      },
+      "bindings": {
+        "fills": "color/text/primary"
+      },
+      "suggestedBindings": {
+        "fontSize": "font/size/secondary",
+        "fontWeight": "font/weight/meidum"
+      }
+    },
+    {
+      "id": "2005:503",
+      "parent": "2005:341",
+      "type": "INSTANCE",
+      "name": "Chassis Icon",
+      "x": 56,
+      "y": 8,
+      "width": 16,
+      "height": 16,
+      "variant": {
+        "方向": "下"
+      }
+    },
+    {
+      "id": "I2005:503;295:756",
+      "parent": "2005:503",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 3.5,
+      "y": 10.333,
+      "width": 4.667,
+      "height": 9.333,
+      "rotation": 90,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1,
+            "token": "color/text/primary"
+          }
+        ]
+      },
+      "bindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "2005:298",
+      "parent": "2005:512",
+      "type": "COMPONENT",
+      "name": "尺寸=三级, 功能=一级",
+      "x": 27,
+      "y": 236,
+      "width": 64,
+      "height": 28,
+      "layout": {
+        "direction": "HORIZONTAL",
+        "primaryAxisAlign": "CENTER",
+        "counterAxisAlign": "CENTER",
+        "gap": 4,
+        "paddingTop": 0,
+        "paddingRight": 8,
+        "paddingBottom": 0,
+        "paddingLeft": 8
+      },
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FE8812",
+          "alpha": 1,
+          "token": "color/other/main"
+        }
+      ],
+      "visibleStroke": {
+        "width": 1,
+        "align": "INSIDE",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FE8812",
+            "alpha": 1,
+            "token": "color/other/main"
+          }
+        ]
+      },
+      "bindings": {
+        "paddingLeft": "Spacing/spacing-8",
+        "paddingRight": "Spacing/spacing-8",
+        "fills": "color/other/main",
+        "strokes": "color/other/main"
+      },
+      "url": "https://www.figma.com/design/AE5JoL7Rvkjttf7UTWdGZS/DesignSystem?node-id=2005-298",
+      "suggestedBindings": {
+        "itemSpacing": "Spacing/spacing-4"
+      }
+    },
+    {
+      "id": "2005:372",
+      "parent": "2005:298",
+      "type": "INSTANCE",
+      "name": "Chassis Icon",
+      "x": 24,
+      "y": 6,
+      "width": 16,
+      "height": 16,
+      "variant": {
+        "状态": "播放"
+      },
+      "rotation": -90,
+      "visibleFills": []
+    },
+    {
+      "id": "I2005:372;342:94",
+      "parent": "2005:372",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 2.667,
+      "y": 3.381,
+      "width": 10.667,
+      "height": 9.238,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1,
+            "token": "color/text/primary"
+          }
+        ]
+      },
+      "bindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "709:1746",
+      "parent": "2005:298",
+      "type": "TEXT",
+      "name": "Simulate Label",
+      "x": 28,
+      "y": 4,
+      "width": 28,
+      "height": 20,
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 1,
+          "token": "color/text/primary"
+        }
+      ],
+      "text": {
+        "content": "模拟",
+        "family": "Alibaba PuHuiTi 3.0",
+        "style": "55 Regular",
+        "size": 14,
+        "weight": 400,
+        "lineHeight": "AUTO",
+        "lineHeightUnit": "AUTO",
+        "align": "LEFT",
+        "letterSpacing": 0,
+        "letterSpacingUnit": "PERCENT"
+      },
+      "bindings": {
+        "fills": "color/text/primary"
+      },
+      "suggestedBindings": {
+        "fontSize": "font/size/secondary",
+        "fontWeight": "font/weight/meidum"
+      }
+    },
+    {
+      "id": "2005:299",
+      "parent": "2005:512",
+      "type": "COMPONENT",
+      "name": "尺寸=三级, 功能=二级",
+      "x": 156,
+      "y": 236,
+      "width": 64,
+      "height": 28,
+      "layout": {
+        "direction": "HORIZONTAL",
+        "primaryAxisAlign": "CENTER",
+        "counterAxisAlign": "CENTER",
+        "gap": 4,
+        "paddingTop": 0,
+        "paddingRight": 8,
+        "paddingBottom": 0,
+        "paddingLeft": 8
+      },
+      "visibleStroke": {
+        "width": 1,
+        "align": "INSIDE",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FE8812",
+            "alpha": 1,
+            "token": "color/other/main"
+          }
+        ]
+      },
+      "bindings": {
+        "paddingLeft": "Spacing/spacing-8",
+        "paddingRight": "Spacing/spacing-8",
+        "strokes": "color/other/main"
+      },
+      "url": "https://www.figma.com/design/AE5JoL7Rvkjttf7UTWdGZS/DesignSystem?node-id=2005-299",
+      "suggestedBindings": {
+        "itemSpacing": "Spacing/spacing-4"
+      }
+    },
+    {
+      "id": "2005:369",
+      "parent": "2005:299",
+      "type": "INSTANCE",
+      "name": "Chassis Icon",
+      "x": 24,
+      "y": 6,
+      "width": 16,
+      "height": 16,
+      "variant": {
+        "状态": "播放"
+      },
+      "rotation": -90,
+      "visibleFills": []
+    },
+    {
+      "id": "I2005:369;342:94",
+      "parent": "2005:369",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 2.667,
+      "y": 3.381,
+      "width": 10.667,
+      "height": 9.238,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1,
+            "token": "color/text/primary"
+          }
+        ]
+      },
+      "bindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "715:1750",
+      "parent": "2005:299",
+      "type": "TEXT",
+      "name": "Simulate Label",
+      "x": 28,
+      "y": 4,
+      "width": 28,
+      "height": 20,
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 1,
+          "token": "color/text/primary"
+        }
+      ],
+      "text": {
+        "content": "模拟",
+        "family": "Alibaba PuHuiTi 3.0",
+        "style": "55 Regular",
+        "size": 14,
+        "weight": 400,
+        "lineHeight": "AUTO",
+        "lineHeightUnit": "AUTO",
+        "align": "LEFT",
+        "letterSpacing": 0,
+        "letterSpacingUnit": "PERCENT"
+      },
+      "bindings": {
+        "fills": "color/text/primary"
+      },
+      "suggestedBindings": {
+        "fontSize": "font/size/secondary",
+        "fontWeight": "font/weight/meidum"
+      }
+    },
+    {
+      "id": "2005:300",
+      "parent": "2005:512",
+      "type": "COMPONENT",
+      "name": "尺寸=三级, 功能=三级",
+      "x": 276,
+      "y": 236,
+      "width": 64,
+      "height": 28,
+      "layout": {
+        "direction": "HORIZONTAL",
+        "primaryAxisAlign": "CENTER",
+        "counterAxisAlign": "CENTER",
+        "gap": 4,
+        "paddingTop": 0,
+        "paddingRight": 8,
+        "paddingBottom": 0,
+        "paddingLeft": 8
+      },
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 0.07,
+          "token": "color/fill/primary"
+        }
+      ],
+      "bindings": {
+        "paddingLeft": "Spacing/spacing-8",
+        "paddingRight": "Spacing/spacing-8",
+        "fills": "color/fill/primary"
+      },
+      "url": "https://www.figma.com/design/AE5JoL7Rvkjttf7UTWdGZS/DesignSystem?node-id=2005-300",
+      "suggestedBindings": {
+        "itemSpacing": "Spacing/spacing-4"
+      }
+    },
+    {
+      "id": "2005:366",
+      "parent": "2005:300",
+      "type": "INSTANCE",
+      "name": "Chassis Icon",
+      "x": 24,
+      "y": 6,
+      "width": 16,
+      "height": 16,
+      "variant": {
+        "状态": "播放"
+      },
+      "rotation": -90,
+      "visibleFills": []
+    },
+    {
+      "id": "I2005:366;342:94",
+      "parent": "2005:366",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 2.667,
+      "y": 3.381,
+      "width": 10.667,
+      "height": 9.238,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1,
+            "token": "color/text/primary"
+          }
+        ]
+      },
+      "bindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "715:1756",
+      "parent": "2005:300",
+      "type": "TEXT",
+      "name": "Simulate Label",
+      "x": 28,
+      "y": 4,
+      "width": 28,
+      "height": 20,
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 1,
+          "token": "color/text/primary"
+        }
+      ],
+      "text": {
+        "content": "模拟",
+        "family": "Alibaba PuHuiTi 3.0",
+        "style": "55 Regular",
+        "size": 14,
+        "weight": 400,
+        "lineHeight": "AUTO",
+        "lineHeightUnit": "AUTO",
+        "align": "LEFT",
+        "letterSpacing": 0,
+        "letterSpacingUnit": "PERCENT"
+      },
+      "bindings": {
+        "fills": "color/text/primary"
+      },
+      "suggestedBindings": {
+        "fontSize": "font/size/secondary",
+        "fontWeight": "font/weight/meidum"
+      }
+    },
+    {
+      "id": "2005:343",
+      "parent": "2005:512",
+      "type": "COMPONENT",
+      "name": "尺寸=三级, 功能=四级",
+      "x": 399,
+      "y": 236,
+      "width": 64,
+      "height": 28,
+      "layout": {
+        "direction": "HORIZONTAL",
+        "primaryAxisAlign": "CENTER",
+        "counterAxisAlign": "CENTER",
+        "gap": 4,
+        "paddingTop": 0,
+        "paddingRight": 8,
+        "paddingBottom": 0,
+        "paddingLeft": 8
+      },
+      "visibleStroke": {
+        "width": 1,
+        "align": "INSIDE",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 0.12,
+            "token": "boder/secondary"
+          }
+        ]
+      },
+      "bindings": {
+        "paddingLeft": "Spacing/spacing-8",
+        "paddingRight": "Spacing/spacing-8",
+        "strokes": "boder/secondary"
+      },
+      "url": "https://www.figma.com/design/AE5JoL7Rvkjttf7UTWdGZS/DesignSystem?node-id=2005-343",
+      "suggestedBindings": {
+        "itemSpacing": "Spacing/spacing-4"
+      }
+    },
+    {
+      "id": "2005:359",
+      "parent": "2005:343",
+      "type": "INSTANCE",
+      "name": "Chassis Icon",
+      "x": 24,
+      "y": 6,
+      "width": 16,
+      "height": 16,
+      "variant": {
+        "状态": "播放"
+      },
+      "rotation": -90,
+      "visibleFills": []
+    },
+    {
+      "id": "I2005:359;342:94",
+      "parent": "2005:359",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 2.667,
+      "y": 3.381,
+      "width": 10.667,
+      "height": 9.238,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1,
+            "token": "color/text/primary"
+          }
+        ]
+      },
+      "bindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "2005:312",
+      "parent": "2005:343",
+      "type": "TEXT",
+      "name": "Simulate Label",
+      "x": 28,
+      "y": 4,
+      "width": 28,
+      "height": 20,
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 1,
+          "token": "color/text/primary"
+        }
+      ],
+      "text": {
+        "content": "模拟",
+        "family": "Alibaba PuHuiTi 3.0",
+        "style": "55 Regular",
+        "size": 14,
+        "weight": 400,
+        "lineHeight": "AUTO",
+        "lineHeightUnit": "AUTO",
+        "align": "LEFT",
+        "letterSpacing": 0,
+        "letterSpacingUnit": "PERCENT"
+      },
+      "bindings": {
+        "fills": "color/text/primary"
+      },
+      "suggestedBindings": {
+        "fontSize": "font/size/secondary",
+        "fontWeight": "font/weight/meidum"
+      }
+    }
+  ],
+  "bindingSummary": {
+    "originalProperties": 82,
+    "inferredExact": 50,
+    "inferredFullRadius": 0,
+    "inferredWithPaintAlpha": 0
+  }
+}

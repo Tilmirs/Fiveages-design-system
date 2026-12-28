@@ -1,0 +1,4 @@
+interface:
+  display_name: "Fiveages Design · Dark"
+  short_description: "使用 Fiveages Dark 模式组件与设计变量设计、实现和检查界面"
+  default_prompt: "$fiveages-design 设计 带搜索、日期筛选和分页的姿态管理页"
