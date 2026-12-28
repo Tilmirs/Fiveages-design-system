@@ -1,0 +1,5107 @@
+{
+  "title": "语音 · 文件",
+  "page": "example",
+  "pageId": "11017:39",
+  "frame": "语音-文件",
+  "frameId": "11017:40",
+  "figma": "https://www.figma.com/design/AE5JoL7Rvkjttf7UTWdGZS/DesignSystem?node-id=11017-40",
+  "image": "../../assets/examples/voice.png",
+  "units": "px",
+  "layers": [
+    {
+      "id": "11017:40",
+      "parent": "11017:39",
+      "type": "FRAME",
+      "name": "语音-文件",
+      "x": 83062,
+      "y": 12010,
+      "width": 1440,
+      "height": 900,
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED",
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#0A0A0A",
+          "alpha": 1,
+          "token": "color/bg/primary"
+        }
+      ],
+      "visibleStroke": {
+        "width": 1,
+        "align": "INSIDE",
+        "paints": [
+          {
+            "type": "GRADIENT_LINEAR"
+          }
+        ]
+      },
+      "bindings": {
+        "fills": "color/bg/primary"
+      }
+    },
+    {
+      "id": "11017:41",
+      "parent": "11017:40",
+      "type": "GROUP",
+      "name": "mask",
+      "x": -161.99915,
+      "y": 29.00098,
+      "width": 1440,
+      "height": 901,
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED"
+    },
+    {
+      "id": "11017:42",
+      "parent": "11017:41",
+      "type": "RECTANGLE",
+      "name": "Rectangle 2",
+      "x": -161.99915,
+      "y": 29.00098,
+      "width": 409,
+      "height": 899,
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED",
+      "visibleFills": [
+        {
+          "type": "GRADIENT_LINEAR"
+        }
+      ]
+    },
+    {
+      "id": "11017:43",
+      "parent": "11017:41",
+      "type": "RECTANGLE",
+      "name": "Rectangle 3",
+      "x": 1278.00085,
+      "y": 29.00098,
+      "width": 409,
+      "height": 899,
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED",
+      "rotation": -180,
+      "visibleFills": [
+        {
+          "type": "GRADIENT_LINEAR"
+        }
+      ]
+    },
+    {
+      "id": "11017:44",
+      "parent": "11017:41",
+      "type": "RECTANGLE",
+      "name": "Rectangle 1",
+      "x": -161.99915,
+      "y": 30.00098,
+      "width": 1440,
+      "height": 900,
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED",
+      "visibleFills": [
+        {
+          "type": "GRADIENT_LINEAR"
+        }
+      ],
+      "effects": [
+        {
+          "type": "BACKGROUND_BLUR",
+          "radius": 4
+        }
+      ]
+    },
+    {
+      "id": "11017:45",
+      "parent": "11017:40",
+      "type": "GROUP",
+      "name": "mask",
+      "x": 0,
+      "y": -1,
+      "width": 1440,
+      "height": 901,
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED"
+    },
+    {
+      "id": "11017:46",
+      "parent": "11017:45",
+      "type": "RECTANGLE",
+      "name": "Mask Section",
+      "x": 0,
+      "y": -1,
+      "width": 409,
+      "height": 899,
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED",
+      "visibleFills": [
+        {
+          "type": "GRADIENT_LINEAR"
+        }
+      ]
+    },
+    {
+      "id": "11017:47",
+      "parent": "11017:45",
+      "type": "RECTANGLE",
+      "name": "Mask Section",
+      "x": 1440,
+      "y": -1,
+      "width": 409,
+      "height": 899,
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED",
+      "rotation": -180,
+      "visibleFills": [
+        {
+          "type": "GRADIENT_LINEAR"
+        }
+      ]
+    },
+    {
+      "id": "11017:48",
+      "parent": "11017:45",
+      "type": "RECTANGLE",
+      "name": "Mask Background",
+      "x": 0,
+      "y": 0,
+      "width": 1440,
+      "height": 900,
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED",
+      "visibleFills": [
+        {
+          "type": "GRADIENT_LINEAR"
+        }
+      ],
+      "effects": [
+        {
+          "type": "BACKGROUND_BLUR",
+          "radius": 4
+        }
+      ]
+    },
+    {
+      "id": "11017:49",
+      "parent": "11017:40",
+      "type": "ELLIPSE",
+      "name": "shadow",
+      "x": 236,
+      "y": -537,
+      "width": 967,
+      "height": 717,
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED",
+      "opacity": 0.16,
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 1,
+          "token": "color/text/primary"
+        }
+      ],
+      "effects": [
+        {
+          "type": "LAYER_BLUR",
+          "radius": 600
+        }
+      ],
+      "bindings": {
+        "fills": "color/text/primary"
+      }
+    },
+    {
+      "id": "11017:50",
+      "parent": "11017:40",
+      "type": "GROUP",
+      "name": "logo",
+      "x": 24,
+      "y": 22,
+      "width": 25.99953,
+      "height": 23.99993,
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED",
+      "rotation": 0
+    },
+    {
+      "id": "11017:51",
+      "parent": "11017:50",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 23.99997,
+      "y": 28.79362,
+      "width": 14.94243,
+      "height": 3.62587,
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED",
+      "rotation": 0,
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FE8812",
+          "alpha": 1,
+          "token": "color/other/main"
+        }
+      ],
+      "bindings": {
+        "fills": "color/other/main"
+      }
+    },
+    {
+      "id": "11017:52",
+      "parent": "11017:50",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 46.14071,
+      "y": 28.79139,
+      "width": 3.85878,
+      "height": 3.62359,
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED",
+      "rotation": 0,
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FE8812",
+          "alpha": 1,
+          "token": "color/other/main"
+        }
+      ],
+      "bindings": {
+        "fills": "color/other/main"
+      }
+    },
+    {
+      "id": "11017:53",
+      "parent": "11017:50",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 29.75424,
+      "y": 22.00001,
+      "width": 3.85878,
+      "height": 3.62359,
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED",
+      "rotation": 0,
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FE8812",
+          "alpha": 1,
+          "token": "color/other/main"
+        }
+      ],
+      "bindings": {
+        "fills": "color/other/main"
+      }
+    },
+    {
+      "id": "11017:54",
+      "parent": "11017:50",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 40.37674,
+      "y": 22.00001,
+      "width": 3.85878,
+      "height": 3.62359,
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED",
+      "rotation": 0,
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FE8812",
+          "alpha": 1,
+          "token": "color/other/main"
+        }
+      ],
+      "bindings": {
+        "fills": "color/other/main"
+      }
+    },
+    {
+      "id": "11017:55",
+      "parent": "11017:50",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 35.0643,
+      "y": 35.54407,
+      "width": 9.39696,
+      "height": 10.45598,
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED",
+      "rotation": 0,
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FE8812",
+          "alpha": 1,
+          "token": "color/other/main"
+        }
+      ],
+      "bindings": {
+        "fills": "color/other/main"
+      }
+    },
+    {
+      "id": "11017:56",
+      "parent": "11017:50",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 29.59384,
+      "y": 35.81071,
+      "width": 3.65979,
+      "height": 3.43672,
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED",
+      "rotation": 0,
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FE8812",
+          "alpha": 1,
+          "token": "color/other/main"
+        }
+      ],
+      "bindings": {
+        "fills": "color/other/main"
+      }
+    },
+    {
+      "id": "11017:57",
+      "parent": "11017:40",
+      "type": "FRAME",
+      "name": "Connected Devices Tabs",
+      "x": 62,
+      "y": 16,
+      "width": 213,
+      "height": 36,
+      "layoutSizingHorizontal": "HUG",
+      "layoutSizingVertical": "HUG",
+      "layout": {
+        "direction": "HORIZONTAL",
+        "primaryAxisAlign": "MIN",
+        "counterAxisAlign": "CENTER",
+        "gap": 4,
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0
+      },
+      "suggestedBindings": {
+        "itemSpacing": "Spacing/spacing-4"
+      }
+    },
+    {
+      "id": "11017:58",
+      "parent": "11017:57",
+      "type": "FRAME",
+      "name": "Connected Devices Container",
+      "x": 0,
+      "y": 0,
+      "width": 76,
+      "height": 36,
+      "layoutSizingHorizontal": "HUG",
+      "layoutSizingVertical": "FIXED",
+      "layout": {
+        "direction": "HORIZONTAL",
+        "primaryAxisAlign": "CENTER",
+        "counterAxisAlign": "CENTER",
+        "gap": 10,
+        "paddingTop": 6,
+        "paddingRight": 12,
+        "paddingBottom": 6,
+        "paddingLeft": 12
+      },
+      "effects": [
+        {
+          "type": "BACKGROUND_BLUR",
+          "radius": 12
+        }
+      ],
+      "suggestedBindings": {
+        "itemSpacing": "Spacing/spacing-10",
+        "paddingTop": "Spacing/spacing-6",
+        "paddingRight": "Spacing/spacing-12",
+        "paddingBottom": "Spacing/spacing-6",
+        "paddingLeft": "Spacing/spacing-12"
+      }
+    },
+    {
+      "id": "11017:59",
+      "parent": "11017:58",
+      "type": "FRAME",
+      "name": "Connected Devices Label Container",
+      "x": 12,
+      "y": 8,
+      "width": 52,
+      "height": 20,
+      "layoutSizingHorizontal": "HUG",
+      "layoutSizingVertical": "HUG",
+      "layout": {
+        "direction": "HORIZONTAL",
+        "primaryAxisAlign": "MIN",
+        "counterAxisAlign": "CENTER",
+        "gap": 8,
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0
+      },
+      "suggestedBindings": {
+        "itemSpacing": "Spacing/spacing-8"
+      }
+    },
+    {
+      "id": "11017:60",
+      "parent": "11017:59",
+      "type": "TEXT",
+      "name": "Connected Devices Label",
+      "x": 0,
+      "y": 0,
+      "width": 28,
+      "height": 20,
+      "layoutSizingHorizontal": "HUG",
+      "layoutSizingVertical": "HUG",
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 1,
+          "token": "color/text/primary"
+        }
+      ],
+      "text": {
+        "content": "中文",
+        "family": "Alibaba PuHuiTi 3.0",
+        "style": "45 Light",
+        "size": 14,
+        "weight": 300,
+        "lineHeight": "AUTO",
+        "lineHeightUnit": "AUTO",
+        "align": "LEFT",
+        "letterSpacing": 0,
+        "letterSpacingUnit": "PERCENT"
+      },
+      "bindings": {
+        "fills": "color/text/primary"
+      },
+      "suggestedBindings": {
+        "fontSize": "font/size/secondary",
+        "fontWeight": "font/weight/regular"
+      }
+    },
+    {
+      "id": "11017:61",
+      "parent": "11017:59",
+      "type": "INSTANCE",
+      "name": "下拉",
+      "x": 36,
+      "y": 2,
+      "width": 16,
+      "height": 16,
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED"
+    },
+    {
+      "id": "I11017:61;295:756",
+      "parent": "11017:61",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 3.5,
+      "y": 10.33333,
+      "width": 4.66667,
+      "height": 9.33333,
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED",
+      "rotation": 90,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 0.4,
+            "token": "boder/primary"
+          }
+        ]
+      },
+      "bindings": {
+        "strokes": "boder/primary"
+      }
+    },
+    {
+      "id": "11017:62",
+      "parent": "11017:57",
+      "type": "FRAME",
+      "name": "Connected Devices Container",
+      "x": 80,
+      "y": 0,
+      "width": 133,
+      "height": 36,
+      "layoutSizingHorizontal": "HUG",
+      "layoutSizingVertical": "FIXED",
+      "layout": {
+        "direction": "HORIZONTAL",
+        "primaryAxisAlign": "CENTER",
+        "counterAxisAlign": "CENTER",
+        "gap": 10,
+        "paddingTop": 6,
+        "paddingRight": 12,
+        "paddingBottom": 6,
+        "paddingLeft": 12
+      },
+      "effects": [
+        {
+          "type": "BACKGROUND_BLUR",
+          "radius": 12
+        }
+      ],
+      "suggestedBindings": {
+        "itemSpacing": "Spacing/spacing-10",
+        "paddingTop": "Spacing/spacing-6",
+        "paddingRight": "Spacing/spacing-12",
+        "paddingBottom": "Spacing/spacing-6",
+        "paddingLeft": "Spacing/spacing-12"
+      }
+    },
+    {
+      "id": "11017:63",
+      "parent": "11017:62",
+      "type": "FRAME",
+      "name": "Connected Devices Label Container",
+      "x": 12,
+      "y": 8,
+      "width": 109,
+      "height": 20,
+      "layoutSizingHorizontal": "HUG",
+      "layoutSizingVertical": "HUG",
+      "layout": {
+        "direction": "HORIZONTAL",
+        "primaryAxisAlign": "MIN",
+        "counterAxisAlign": "CENTER",
+        "gap": 8,
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0
+      },
+      "suggestedBindings": {
+        "itemSpacing": "Spacing/spacing-8"
+      }
+    },
+    {
+      "id": "11017:64",
+      "parent": "11017:63",
+      "type": "TEXT",
+      "name": "Connected Devices Label",
+      "x": 0,
+      "y": 0,
+      "width": 97,
+      "height": 20,
+      "layoutSizingHorizontal": "HUG",
+      "layoutSizingVertical": "HUG",
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 1,
+          "token": "color/text/primary"
+        }
+      ],
+      "text": {
+        "content": "当前已连接设备",
+        "family": "Alibaba PuHuiTi 3.0",
+        "style": "45 Light",
+        "size": 14,
+        "weight": 300,
+        "lineHeight": "AUTO",
+        "lineHeightUnit": "AUTO",
+        "align": "LEFT",
+        "letterSpacing": 0,
+        "letterSpacingUnit": "PERCENT"
+      },
+      "bindings": {
+        "fills": "color/text/primary"
+      },
+      "suggestedBindings": {
+        "fontSize": "font/size/secondary",
+        "fontWeight": "font/weight/regular"
+      }
+    },
+    {
+      "id": "11017:65",
+      "parent": "11017:63",
+      "type": "INSTANCE",
+      "name": "显示",
+      "x": 105,
+      "y": 8,
+      "width": 4,
+      "height": 4,
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED"
+    },
+    {
+      "id": "I11017:65;290:572",
+      "parent": "11017:65",
+      "type": "ELLIPSE",
+      "name": "Ellipse 1",
+      "x": 0,
+      "y": 0,
+      "width": 4,
+      "height": 4,
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED",
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#89E8AF",
+          "alpha": 1,
+          "token": "color/other/sucess"
+        }
+      ],
+      "bindings": {
+        "fills": "color/other/sucess"
+      }
+    },
+    {
+      "id": "11017:66",
+      "parent": "11017:40",
+      "type": "FRAME",
+      "name": "Header Controls Container",
+      "x": 1152,
+      "y": 16,
+      "width": 264,
+      "height": 36,
+      "layoutSizingHorizontal": "HUG",
+      "layoutSizingVertical": "HUG",
+      "layout": {
+        "direction": "HORIZONTAL",
+        "primaryAxisAlign": "MIN",
+        "counterAxisAlign": "CENTER",
+        "gap": 16,
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0
+      },
+      "suggestedBindings": {
+        "itemSpacing": "Spacing/spacing-16"
+      }
+    },
+    {
+      "id": "11017:67",
+      "parent": "11017:66",
+      "type": "FRAME",
+      "name": "Soft Reset Container",
+      "x": 0,
+      "y": 0,
+      "width": 80,
+      "height": 36,
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED",
+      "layout": {
+        "direction": "HORIZONTAL",
+        "primaryAxisAlign": "CENTER",
+        "counterAxisAlign": "CENTER",
+        "gap": 10,
+        "paddingTop": 6,
+        "paddingRight": 12,
+        "paddingBottom": 6,
+        "paddingLeft": 12
+      },
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 0.04,
+          "token": "color/fill/secondary"
+        }
+      ],
+      "effects": [
+        {
+          "type": "BACKGROUND_BLUR",
+          "radius": 100
+        }
+      ],
+      "bindings": {
+        "paddingLeft": "Spacing/spacing-12",
+        "paddingTop": "Spacing/spacing-6",
+        "paddingRight": "Spacing/spacing-12",
+        "paddingBottom": "Spacing/spacing-6",
+        "fills": "color/fill/secondary"
+      },
+      "suggestedBindings": {
+        "itemSpacing": "Spacing/spacing-10"
+      }
+    },
+    {
+      "id": "11017:68",
+      "parent": "11017:67",
+      "type": "TEXT",
+      "name": "Soft Reset Label",
+      "x": 19,
+      "y": 8,
+      "width": 42,
+      "height": 20,
+      "layoutSizingHorizontal": "HUG",
+      "layoutSizingVertical": "HUG",
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 1,
+          "token": "color/text/primary"
+        }
+      ],
+      "text": {
+        "content": "软重启",
+        "family": "Alibaba PuHuiTi 3.0",
+        "style": "45 Light",
+        "size": 14,
+        "weight": 300,
+        "lineHeight": "AUTO",
+        "lineHeightUnit": "AUTO",
+        "align": "LEFT",
+        "letterSpacing": 0,
+        "letterSpacingUnit": "PERCENT"
+      },
+      "bindings": {
+        "fills": "color/text/primary",
+        "fontSize": "font/size/secondary",
+        "fontWeight": "font/weight/regular"
+      }
+    },
+    {
+      "id": "11017:69",
+      "parent": "11017:66",
+      "type": "FRAME",
+      "name": "Logs Container",
+      "x": 96,
+      "y": 0,
+      "width": 76,
+      "height": 36,
+      "layoutSizingHorizontal": "HUG",
+      "layoutSizingVertical": "FIXED",
+      "layout": {
+        "direction": "HORIZONTAL",
+        "primaryAxisAlign": "CENTER",
+        "counterAxisAlign": "CENTER",
+        "gap": 10,
+        "paddingTop": 6,
+        "paddingRight": 12,
+        "paddingBottom": 6,
+        "paddingLeft": 12
+      },
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 0.04,
+          "token": "color/fill/secondary"
+        }
+      ],
+      "effects": [
+        {
+          "type": "BACKGROUND_BLUR",
+          "radius": 100
+        }
+      ],
+      "bindings": {
+        "paddingLeft": "Spacing/spacing-12",
+        "paddingTop": "Spacing/spacing-6",
+        "paddingRight": "Spacing/spacing-12",
+        "paddingBottom": "Spacing/spacing-6",
+        "fills": "color/fill/secondary"
+      },
+      "suggestedBindings": {
+        "itemSpacing": "Spacing/spacing-10"
+      }
+    },
+    {
+      "id": "11017:70",
+      "parent": "11017:69",
+      "type": "FRAME",
+      "name": "Logs Label Container",
+      "x": 12,
+      "y": 8,
+      "width": 52,
+      "height": 20,
+      "layoutSizingHorizontal": "HUG",
+      "layoutSizingVertical": "HUG",
+      "layout": {
+        "direction": "HORIZONTAL",
+        "primaryAxisAlign": "MIN",
+        "counterAxisAlign": "CENTER",
+        "gap": 8,
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0
+      },
+      "suggestedBindings": {
+        "itemSpacing": "Spacing/spacing-8"
+      }
+    },
+    {
+      "id": "11017:71",
+      "parent": "11017:70",
+      "type": "INSTANCE",
+      "name": "Logs Icon",
+      "x": 0,
+      "y": 2,
+      "width": 16,
+      "height": 16,
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED"
+    },
+    {
+      "id": "I11017:71;295:740",
+      "parent": "11017:71",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 5.93311,
+      "y": 10.85767,
+      "width": 3.62883,
+      "height": 0,
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED",
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 0.6,
+            "token": "color/text/tertiary"
+          }
+        ]
+      },
+      "bindings": {
+        "strokes": "color/text/tertiary"
+      }
+    },
+    {
+      "id": "I11017:71;295:741",
+      "parent": "11017:71",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 5.93245,
+      "y": 8.336,
+      "width": 2.25528,
+      "height": 0,
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED",
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 0.6,
+            "token": "color/text/tertiary"
+          }
+        ]
+      },
+      "bindings": {
+        "strokes": "color/text/tertiary"
+      }
+    },
+    {
+      "id": "I11017:71;295:742",
+      "parent": "11017:71",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 3.05029,
+      "y": 1.83333,
+      "width": 10.23284,
+      "height": 12.33333,
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED",
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 0.6,
+            "token": "color/text/tertiary"
+          }
+        ]
+      },
+      "bindings": {
+        "strokes": "color/text/tertiary"
+      }
+    },
+    {
+      "id": "I11017:71;295:743",
+      "parent": "11017:71",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 9.56133,
+      "y": 2.20313,
+      "width": 3.40473,
+      "height": 3.56361,
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED",
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 0.6,
+            "token": "color/text/tertiary"
+          }
+        ]
+      },
+      "bindings": {
+        "strokes": "color/text/tertiary"
+      }
+    },
+    {
+      "id": "11017:72",
+      "parent": "11017:70",
+      "type": "TEXT",
+      "name": "Logs Label",
+      "x": 24,
+      "y": 0,
+      "width": 28,
+      "height": 20,
+      "layoutSizingHorizontal": "HUG",
+      "layoutSizingVertical": "HUG",
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 1,
+          "token": "color/text/primary"
+        }
+      ],
+      "text": {
+        "content": "日志",
+        "family": "Alibaba PuHuiTi 3.0",
+        "style": "45 Light",
+        "size": 14,
+        "weight": 300,
+        "lineHeight": "AUTO",
+        "lineHeightUnit": "AUTO",
+        "align": "LEFT",
+        "letterSpacing": 0,
+        "letterSpacingUnit": "PERCENT"
+      },
+      "bindings": {
+        "fills": "color/text/primary",
+        "fontSize": "font/size/secondary",
+        "fontWeight": "font/weight/regular"
+      }
+    },
+    {
+      "id": "11017:73",
+      "parent": "11017:66",
+      "type": "FRAME",
+      "name": "Settings Container",
+      "x": 188,
+      "y": 0,
+      "width": 76,
+      "height": 36,
+      "layoutSizingHorizontal": "HUG",
+      "layoutSizingVertical": "FIXED",
+      "layout": {
+        "direction": "HORIZONTAL",
+        "primaryAxisAlign": "CENTER",
+        "counterAxisAlign": "CENTER",
+        "gap": 10,
+        "paddingTop": 6,
+        "paddingRight": 12,
+        "paddingBottom": 6,
+        "paddingLeft": 12
+      },
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 0.04,
+          "token": "color/fill/secondary"
+        }
+      ],
+      "effects": [
+        {
+          "type": "BACKGROUND_BLUR",
+          "radius": 100
+        }
+      ],
+      "bindings": {
+        "paddingLeft": "Spacing/spacing-12",
+        "paddingTop": "Spacing/spacing-6",
+        "paddingRight": "Spacing/spacing-12",
+        "paddingBottom": "Spacing/spacing-6",
+        "fills": "color/fill/secondary"
+      },
+      "suggestedBindings": {
+        "itemSpacing": "Spacing/spacing-10"
+      }
+    },
+    {
+      "id": "11017:74",
+      "parent": "11017:73",
+      "type": "FRAME",
+      "name": "Settings Label Container",
+      "x": 12,
+      "y": 8,
+      "width": 52,
+      "height": 20,
+      "layoutSizingHorizontal": "HUG",
+      "layoutSizingVertical": "HUG",
+      "layout": {
+        "direction": "HORIZONTAL",
+        "primaryAxisAlign": "MIN",
+        "counterAxisAlign": "CENTER",
+        "gap": 8,
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0
+      },
+      "suggestedBindings": {
+        "itemSpacing": "Spacing/spacing-8"
+      }
+    },
+    {
+      "id": "11017:75",
+      "parent": "11017:74",
+      "type": "INSTANCE",
+      "name": "Settings Icon",
+      "x": 0,
+      "y": 2,
+      "width": 16,
+      "height": 16,
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED"
+    },
+    {
+      "id": "I11017:75;295:761",
+      "parent": "11017:75",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 10.06707,
+      "y": 6.19246,
+      "width": 3.79987,
+      "height": 3.79987,
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED",
+      "rotation": -90,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 0.6,
+            "token": "color/text/tertiary"
+          }
+        ]
+      },
+      "bindings": {
+        "strokes": "color/text/tertiary"
+      }
+    },
+    {
+      "id": "I11017:75;295:762",
+      "parent": "11017:75",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 1.5,
+      "y": 2.31893,
+      "width": 13.33333,
+      "height": 11.54701,
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED",
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 0.6,
+            "token": "color/text/tertiary"
+          }
+        ]
+      },
+      "bindings": {
+        "strokes": "color/text/tertiary"
+      }
+    },
+    {
+      "id": "11017:76",
+      "parent": "11017:74",
+      "type": "TEXT",
+      "name": "Settings Label",
+      "x": 24,
+      "y": 0,
+      "width": 28,
+      "height": 20,
+      "layoutSizingHorizontal": "HUG",
+      "layoutSizingVertical": "HUG",
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 1,
+          "token": "color/text/primary"
+        }
+      ],
+      "text": {
+        "content": "设置",
+        "family": "Alibaba PuHuiTi 3.0",
+        "style": "45 Light",
+        "size": 14,
+        "weight": 300,
+        "lineHeight": "AUTO",
+        "lineHeightUnit": "AUTO",
+        "align": "LEFT",
+        "letterSpacing": 0,
+        "letterSpacingUnit": "PERCENT"
+      },
+      "bindings": {
+        "fills": "color/text/primary",
+        "fontSize": "font/size/secondary",
+        "fontWeight": "font/weight/regular"
+      }
+    },
+    {
+      "id": "11017:77",
+      "parent": "11017:40",
+      "type": "FRAME",
+      "name": "Poses Container",
+      "x": 24,
+      "y": 68,
+      "width": 1016,
+      "height": 808,
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED",
+      "layout": {
+        "direction": "VERTICAL",
+        "primaryAxisAlign": "SPACE_BETWEEN",
+        "counterAxisAlign": "CENTER",
+        "gap": 16,
+        "paddingTop": 16,
+        "paddingRight": 16,
+        "paddingBottom": 24,
+        "paddingLeft": 16
+      },
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 0.04,
+          "token": "color/fill/secondary"
+        }
+      ],
+      "bindings": {
+        "fills": "color/fill/secondary"
+      },
+      "suggestedBindings": {
+        "paddingTop": "Spacing/spacing-16",
+        "paddingRight": "Spacing/spacing-16",
+        "paddingBottom": "Spacing/spacing-24",
+        "paddingLeft": "Spacing/spacing-16"
+      }
+    },
+    {
+      "id": "11017:78",
+      "parent": "11017:77",
+      "type": "FRAME",
+      "name": "Frame 1171275095",
+      "x": 16,
+      "y": 16,
+      "width": 984,
+      "height": 36,
+      "layoutSizingHorizontal": "FILL",
+      "layoutSizingVertical": "HUG",
+      "layout": {
+        "direction": "HORIZONTAL",
+        "primaryAxisAlign": "SPACE_BETWEEN",
+        "counterAxisAlign": "CENTER",
+        "gap": 127,
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0
+      },
+      "bindings": {
+        "paddingLeft": "Spacing/spacing-0",
+        "paddingTop": "Spacing/spacing-0",
+        "paddingRight": "Spacing/spacing-0",
+        "paddingBottom": "Spacing/spacing-0"
+      }
+    },
+    {
+      "id": "11017:79",
+      "parent": "11017:78",
+      "type": "TEXT",
+      "name": "Chassis Text",
+      "x": 0,
+      "y": 8,
+      "width": 56,
+      "height": 20,
+      "layoutSizingHorizontal": "HUG",
+      "layoutSizingVertical": "HUG",
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 1,
+          "token": "color/text/primary"
+        }
+      ],
+      "text": {
+        "content": "音频预览",
+        "family": "Alibaba PuHuiTi 3.0",
+        "style": "65 Medium",
+        "size": 14,
+        "weight": 500,
+        "lineHeight": "AUTO",
+        "lineHeightUnit": "AUTO",
+        "align": "LEFT",
+        "letterSpacing": 0,
+        "letterSpacingUnit": "PERCENT"
+      },
+      "bindings": {
+        "fills": "color/text/primary",
+        "fontSize": "font/size/secondary",
+        "fontWeight": "font/weight/bold"
+      }
+    },
+    {
+      "id": "11017:80",
+      "parent": "11017:78",
+      "type": "INSTANCE",
+      "name": "按钮组",
+      "x": 849,
+      "y": 0,
+      "width": 135,
+      "height": 36,
+      "layoutSizingHorizontal": "HUG",
+      "layoutSizingVertical": "FIXED",
+      "layout": {
+        "direction": "HORIZONTAL",
+        "primaryAxisAlign": "CENTER",
+        "counterAxisAlign": "CENTER",
+        "gap": 4,
+        "paddingTop": 0,
+        "paddingRight": 12,
+        "paddingBottom": 0,
+        "paddingLeft": 12
+      },
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 0.07,
+          "token": "color/fill/primary"
+        }
+      ],
+      "bindings": {
+        "paddingLeft": "Spacing/spacing-12",
+        "paddingRight": "Spacing/spacing-12",
+        "fills": "color/fill/primary"
+      },
+      "suggestedBindings": {
+        "itemSpacing": "Spacing/spacing-4"
+      }
+    },
+    {
+      "id": "I11017:80;715:1754",
+      "parent": "11017:80",
+      "type": "TEXT",
+      "name": "Simulate Label",
+      "x": 12,
+      "y": 8,
+      "width": 111,
+      "height": 20,
+      "layoutSizingHorizontal": "HUG",
+      "layoutSizingVertical": "HUG",
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 1,
+          "token": "color/text/primary"
+        }
+      ],
+      "text": {
+        "content": "测试扬声器与音频",
+        "family": "Alibaba PuHuiTi 3.0",
+        "style": "55 Regular",
+        "size": 14,
+        "weight": 400,
+        "lineHeight": "AUTO",
+        "lineHeightUnit": "AUTO",
+        "align": "LEFT",
+        "letterSpacing": 0,
+        "letterSpacingUnit": "PERCENT"
+      },
+      "bindings": {
+        "fills": "color/text/primary"
+      },
+      "suggestedBindings": {
+        "fontSize": "font/size/secondary",
+        "fontWeight": "font/weight/meidum"
+      }
+    },
+    {
+      "id": "11017:81",
+      "parent": "11017:77",
+      "type": "FRAME",
+      "name": "Frame 1171275436",
+      "x": 196,
+      "y": 52,
+      "width": 624,
+      "height": 732,
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FILL",
+      "layout": {
+        "direction": "VERTICAL",
+        "primaryAxisAlign": "CENTER",
+        "counterAxisAlign": "CENTER",
+        "gap": 109,
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0
+      }
+    },
+    {
+      "id": "11017:82",
+      "parent": "11017:81",
+      "type": "FRAME",
+      "name": "Frame 23",
+      "x": 5.99252,
+      "y": 188.81593,
+      "width": 612.01495,
+      "height": 113.2677,
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "HUG",
+      "layout": {
+        "direction": "HORIZONTAL",
+        "primaryAxisAlign": "SPACE_BETWEEN",
+        "counterAxisAlign": "CENTER",
+        "gap": 14,
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0
+      }
+    },
+    {
+      "id": "11017:83",
+      "parent": "11017:82",
+      "type": "RECTANGLE",
+      "name": "Rectangle 453",
+      "x": 0,
+      "y": 39.82067,
+      "width": 2.05167,
+      "height": 33.62635,
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED",
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 1
+        }
+      ],
+      "suggestedBindings": {
+        "fills": "base/white/50"
+      }
+    },
+    {
+      "id": "11017:84",
+      "parent": "11017:82",
+      "type": "RECTANGLE",
+      "name": "Rectangle 454",
+      "x": 16.05166,
+      "y": 15.92827,
+      "width": 2.05167,
+      "height": 81.41116,
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED",
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 1
+        }
+      ],
+      "suggestedBindings": {
+        "fills": "base/white/50"
+      }
+    },
+    {
+      "id": "11017:85",
+      "parent": "11017:82",
+      "type": "RECTANGLE",
+      "name": "Rectangle 455",
+      "x": 32.10333,
+      "y": 23.89241,
+      "width": 2.05167,
+      "height": 65.48289,
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED",
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 1
+        }
+      ],
+      "suggestedBindings": {
+        "fills": "base/white/50"
+      }
+    },
+    {
+      "id": "11017:86",
+      "parent": "11017:82",
+      "type": "RECTANGLE",
+      "name": "Rectangle 456",
+      "x": 48.15499,
+      "y": 30.08673,
+      "width": 2.05167,
+      "height": 53.09423,
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED",
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 1
+        }
+      ],
+      "suggestedBindings": {
+        "fills": "base/white/50"
+      }
+    },
+    {
+      "id": "11017:87",
+      "parent": "11017:82",
+      "type": "RECTANGLE",
+      "name": "Rectangle 457",
+      "x": 64.20666,
+      "y": 21.23769,
+      "width": 2.05167,
+      "height": 70.79231,
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED",
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 1
+        }
+      ],
+      "suggestedBindings": {
+        "fills": "base/white/50"
+      }
+    },
+    {
+      "id": "11017:88",
+      "parent": "11017:82",
+      "type": "RECTANGLE",
+      "name": "Rectangle 458",
+      "x": 80.25832,
+      "y": 34.51125,
+      "width": 2.05167,
+      "height": 44.24519,
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED",
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 1
+        }
+      ],
+      "suggestedBindings": {
+        "fills": "base/white/50"
+      }
+    },
+    {
+      "id": "11017:89",
+      "parent": "11017:82",
+      "type": "RECTANGLE",
+      "name": "Rectangle 461",
+      "x": 96.30999,
+      "y": 29.20183,
+      "width": 2.05167,
+      "height": 54.86404,
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED",
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 1
+        }
+      ],
+      "suggestedBindings": {
+        "fills": "base/white/50"
+      }
+    },
+    {
+      "id": "11017:90",
+      "parent": "11017:82",
+      "type": "RECTANGLE",
+      "name": "Rectangle 464",
+      "x": 112.36166,
+      "y": 30.97164,
+      "width": 2.05167,
+      "height": 51.32442,
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED",
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 1
+        }
+      ],
+      "suggestedBindings": {
+        "fills": "base/white/50"
+      }
+    },
+    {
+      "id": "11017:91",
+      "parent": "11017:82",
+      "type": "RECTANGLE",
+      "name": "Rectangle 466",
+      "x": 128.41331,
+      "y": 25.66221,
+      "width": 2.05167,
+      "height": 61.94328,
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED",
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 1
+        }
+      ],
+      "suggestedBindings": {
+        "fills": "base/white/50"
+      }
+    },
+    {
+      "id": "11017:92",
+      "parent": "11017:82",
+      "type": "RECTANGLE",
+      "name": "Rectangle 468",
+      "x": 144.46498,
+      "y": 11.50375,
+      "width": 2.05167,
+      "height": 90.2602,
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED",
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 1
+        }
+      ],
+      "suggestedBindings": {
+        "fills": "base/white/50"
+      }
+    },
+    {
+      "id": "11017:93",
+      "parent": "11017:82",
+      "type": "RECTANGLE",
+      "name": "Rectangle 469",
+      "x": 160.51665,
+      "y": 26.54712,
+      "width": 2.05167,
+      "height": 60.17347,
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED",
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 1
+        }
+      ],
+      "suggestedBindings": {
+        "fills": "base/white/50"
+      }
+    },
+    {
+      "id": "11017:94",
+      "parent": "11017:82",
+      "type": "RECTANGLE",
+      "name": "Rectangle 471",
+      "x": 176.56831,
+      "y": 0,
+      "width": 2.05167,
+      "height": 113.2677,
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED",
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 1
+        }
+      ],
+      "suggestedBindings": {
+        "fills": "base/white/50"
+      }
+    },
+    {
+      "id": "11017:95",
+      "parent": "11017:82",
+      "type": "RECTANGLE",
+      "name": "Rectangle 472",
+      "x": 192.61998,
+      "y": 34.51125,
+      "width": 2.05167,
+      "height": 44.24519,
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED",
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 1
+        }
+      ],
+      "suggestedBindings": {
+        "fills": "base/white/50"
+      }
+    },
+    {
+      "id": "11017:96",
+      "parent": "11017:82",
+      "type": "RECTANGLE",
+      "name": "Rectangle 473",
+      "x": 208.67165,
+      "y": 0,
+      "width": 2.05167,
+      "height": 113.2677,
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED",
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 1
+        }
+      ],
+      "suggestedBindings": {
+        "fills": "base/white/50"
+      }
+    },
+    {
+      "id": "11017:97",
+      "parent": "11017:82",
+      "type": "RECTANGLE",
+      "name": "Rectangle 474",
+      "x": 224.72331,
+      "y": 28.31693,
+      "width": 2.05167,
+      "height": 56.63385,
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED",
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 1
+        }
+      ],
+      "suggestedBindings": {
+        "fills": "base/white/50"
+      }
+    },
+    {
+      "id": "11017:98",
+      "parent": "11017:82",
+      "type": "RECTANGLE",
+      "name": "Rectangle 475",
+      "x": 240.77498,
+      "y": 15.04337,
+      "width": 2.05167,
+      "height": 83.18097,
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED",
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 1
+        }
+      ],
+      "suggestedBindings": {
+        "fills": "base/white/50"
+      }
+    },
+    {
+      "id": "11017:99",
+      "parent": "11017:82",
+      "type": "RECTANGLE",
+      "name": "Rectangle 476",
+      "x": 256.82663,
+      "y": 21.23769,
+      "width": 2.05167,
+      "height": 70.79231,
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED",
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 1
+        }
+      ],
+      "suggestedBindings": {
+        "fills": "base/white/50"
+      }
+    },
+    {
+      "id": "11017:100",
+      "parent": "11017:82",
+      "type": "RECTANGLE",
+      "name": "Rectangle 477",
+      "x": 272.8783,
+      "y": 31.85654,
+      "width": 2.05167,
+      "height": 49.55462,
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED",
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 1
+        }
+      ],
+      "suggestedBindings": {
+        "fills": "base/white/50"
+      }
+    },
+    {
+      "id": "11017:101",
+      "parent": "11017:82",
+      "type": "RECTANGLE",
+      "name": "Rectangle 478",
+      "x": 288.92996,
+      "y": 44.24519,
+      "width": 2.05167,
+      "height": 24.77731,
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED",
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 1
+        }
+      ],
+      "suggestedBindings": {
+        "fills": "base/white/50"
+      }
+    },
+    {
+      "id": "11017:102",
+      "parent": "11017:82",
+      "type": "RECTANGLE",
+      "name": "Rectangle 479",
+      "x": 304.98163,
+      "y": 42.47539,
+      "width": 2.05167,
+      "height": 28.31693,
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED",
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 1
+        }
+      ],
+      "suggestedBindings": {
+        "fills": "base/white/50"
+      }
+    },
+    {
+      "id": "11017:103",
+      "parent": "11017:82",
+      "type": "RECTANGLE",
+      "name": "Rectangle 480",
+      "x": 321.03329,
+      "y": 44.24519,
+      "width": 2.05167,
+      "height": 24.77731,
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED",
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 1
+        }
+      ],
+      "suggestedBindings": {
+        "fills": "base/white/50"
+      }
+    },
+    {
+      "id": "11017:104",
+      "parent": "11017:82",
+      "type": "RECTANGLE",
+      "name": "Rectangle 481",
+      "x": 337.08496,
+      "y": 31.85654,
+      "width": 2.05167,
+      "height": 49.55462,
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED",
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 1
+        }
+      ],
+      "suggestedBindings": {
+        "fills": "base/white/50"
+      }
+    },
+    {
+      "id": "11017:105",
+      "parent": "11017:82",
+      "type": "RECTANGLE",
+      "name": "Rectangle 482",
+      "x": 353.13663,
+      "y": 5.30943,
+      "width": 2.05167,
+      "height": 102.64885,
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED",
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 1
+        }
+      ],
+      "suggestedBindings": {
+        "fills": "base/white/50"
+      }
+    },
+    {
+      "id": "11017:106",
+      "parent": "11017:82",
+      "type": "RECTANGLE",
+      "name": "Rectangle 483",
+      "x": 369.18829,
+      "y": 15.04337,
+      "width": 2.05167,
+      "height": 83.18097,
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED",
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 1
+        }
+      ],
+      "suggestedBindings": {
+        "fills": "base/white/50"
+      }
+    },
+    {
+      "id": "11017:107",
+      "parent": "11017:82",
+      "type": "RECTANGLE",
+      "name": "Rectangle 484",
+      "x": 385.23996,
+      "y": 31.85654,
+      "width": 2.05167,
+      "height": 49.55462,
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED",
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 1
+        }
+      ],
+      "suggestedBindings": {
+        "fills": "base/white/50"
+      }
+    },
+    {
+      "id": "11017:108",
+      "parent": "11017:82",
+      "type": "RECTANGLE",
+      "name": "Rectangle 486",
+      "x": 401.29163,
+      "y": 31.85654,
+      "width": 2.05167,
+      "height": 49.55462,
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED",
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 1
+        }
+      ],
+      "suggestedBindings": {
+        "fills": "base/white/50"
+      }
+    },
+    {
+      "id": "11017:109",
+      "parent": "11017:82",
+      "type": "RECTANGLE",
+      "name": "Rectangle 487",
+      "x": 417.34329,
+      "y": 2.65471,
+      "width": 2.05167,
+      "height": 107.95827,
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED",
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 1
+        }
+      ],
+      "suggestedBindings": {
+        "fills": "base/white/50"
+      }
+    },
+    {
+      "id": "11017:110",
+      "parent": "11017:82",
+      "type": "RECTANGLE",
+      "name": "Rectangle 488",
+      "x": 433.39496,
+      "y": 30.97164,
+      "width": 2.05167,
+      "height": 51.32442,
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED",
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 1
+        }
+      ],
+      "suggestedBindings": {
+        "fills": "base/white/50"
+      }
+    },
+    {
+      "id": "11017:111",
+      "parent": "11017:82",
+      "type": "RECTANGLE",
+      "name": "Rectangle 490",
+      "x": 449.44662,
+      "y": 19.46789,
+      "width": 2.05167,
+      "height": 74.33192,
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED",
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 1
+        }
+      ],
+      "suggestedBindings": {
+        "fills": "base/white/50"
+      }
+    },
+    {
+      "id": "11017:112",
+      "parent": "11017:82",
+      "type": "RECTANGLE",
+      "name": "Rectangle 491",
+      "x": 465.49829,
+      "y": 24.77731,
+      "width": 2.05167,
+      "height": 63.71308,
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED",
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 1
+        }
+      ],
+      "suggestedBindings": {
+        "fills": "base/white/50"
+      }
+    },
+    {
+      "id": "11017:113",
+      "parent": "11017:82",
+      "type": "RECTANGLE",
+      "name": "Rectangle 492",
+      "x": 481.54996,
+      "y": 31.85654,
+      "width": 2.05167,
+      "height": 49.55462,
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED",
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 1
+        }
+      ],
+      "suggestedBindings": {
+        "fills": "base/white/50"
+      }
+    },
+    {
+      "id": "11017:114",
+      "parent": "11017:82",
+      "type": "RECTANGLE",
+      "name": "Rectangle 493",
+      "x": 497.60162,
+      "y": 8.84904,
+      "width": 2.05167,
+      "height": 95.56963,
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED",
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 1
+        }
+      ],
+      "suggestedBindings": {
+        "fills": "base/white/50"
+      }
+    },
+    {
+      "id": "11017:115",
+      "parent": "11017:82",
+      "type": "RECTANGLE",
+      "name": "Rectangle 495",
+      "x": 513.65326,
+      "y": 8.84904,
+      "width": 2.05167,
+      "height": 95.56963,
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED",
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 1
+        }
+      ],
+      "suggestedBindings": {
+        "fills": "base/white/50"
+      }
+    },
+    {
+      "id": "11017:116",
+      "parent": "11017:82",
+      "type": "RECTANGLE",
+      "name": "Rectangle 496",
+      "x": 529.7049,
+      "y": 30.97164,
+      "width": 2.05167,
+      "height": 51.32442,
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED",
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 1
+        }
+      ],
+      "suggestedBindings": {
+        "fills": "base/white/50"
+      }
+    },
+    {
+      "id": "11017:117",
+      "parent": "11017:82",
+      "type": "RECTANGLE",
+      "name": "Rectangle 498",
+      "x": 545.75653,
+      "y": 28.31693,
+      "width": 2.05167,
+      "height": 56.63385,
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED",
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 1
+        }
+      ],
+      "suggestedBindings": {
+        "fills": "base/white/50"
+      }
+    },
+    {
+      "id": "11017:118",
+      "parent": "11017:82",
+      "type": "RECTANGLE",
+      "name": "Rectangle 499",
+      "x": 561.80817,
+      "y": 25.66221,
+      "width": 2.05167,
+      "height": 61.94328,
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED",
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 1
+        }
+      ],
+      "suggestedBindings": {
+        "fills": "base/white/50"
+      }
+    },
+    {
+      "id": "11017:119",
+      "parent": "11017:82",
+      "type": "RECTANGLE",
+      "name": "Rectangle 500",
+      "x": 577.8598,
+      "y": 38.05087,
+      "width": 2.05167,
+      "height": 37.16596,
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED",
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 1
+        }
+      ],
+      "suggestedBindings": {
+        "fills": "base/white/50"
+      }
+    },
+    {
+      "id": "11017:120",
+      "parent": "11017:82",
+      "type": "RECTANGLE",
+      "name": "Rectangle 501",
+      "x": 593.91144,
+      "y": 24.77731,
+      "width": 2.05167,
+      "height": 63.71308,
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED",
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 1
+        }
+      ],
+      "suggestedBindings": {
+        "fills": "base/white/50"
+      }
+    },
+    {
+      "id": "11017:121",
+      "parent": "11017:82",
+      "type": "RECTANGLE",
+      "name": "Rectangle 502",
+      "x": 609.96307,
+      "y": 43.36029,
+      "width": 2.05167,
+      "height": 26.54712,
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED",
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 1
+        }
+      ],
+      "suggestedBindings": {
+        "fills": "base/white/50"
+      }
+    },
+    {
+      "id": "11017:122",
+      "parent": "11017:81",
+      "type": "FRAME",
+      "name": "Frame 1171275435",
+      "x": 0,
+      "y": 411.08362,
+      "width": 624,
+      "height": 0,
+      "layoutSizingHorizontal": "FILL",
+      "layoutSizingVertical": "HUG",
+      "layout": {
+        "direction": "VERTICAL",
+        "primaryAxisAlign": "MIN",
+        "counterAxisAlign": "MIN",
+        "gap": 0,
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0
+      }
+    },
+    {
+      "id": "11017:123",
+      "parent": "11017:122",
+      "type": "LINE",
+      "name": "Line 14",
+      "x": 0,
+      "y": 0,
+      "width": 624,
+      "height": 0,
+      "layoutSizingHorizontal": "FILL",
+      "layoutSizingVertical": "FIXED",
+      "opacity": 0.2,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "base/white/50"
+      }
+    },
+    {
+      "id": "11017:124",
+      "parent": "11017:122",
+      "type": "LINE",
+      "name": "Line 15",
+      "x": 0,
+      "y": 0,
+      "width": 262,
+      "height": 0,
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED",
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1
+          }
+        ]
+      },
+      "suggestedBindings": {
+        "strokes": "base/white/50"
+      }
+    },
+    {
+      "id": "11017:125",
+      "parent": "11017:81",
+      "type": "FRAME",
+      "name": "Frame 24",
+      "x": 173.71875,
+      "y": 520.08362,
+      "width": 276.5625,
+      "height": 23.10044,
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "HUG",
+      "layout": {
+        "direction": "HORIZONTAL",
+        "primaryAxisAlign": "SPACE_BETWEEN",
+        "counterAxisAlign": "CENTER",
+        "gap": 95,
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0
+      }
+    },
+    {
+      "id": "11017:126",
+      "parent": "11017:125",
+      "type": "GROUP",
+      "name": "Group 26",
+      "x": 0,
+      "y": 0,
+      "width": 33.4375,
+      "height": 23.10044,
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED",
+      "opacity": 0.4
+    },
+    {
+      "id": "11017:127",
+      "parent": "11017:126",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 19.6875,
+      "y": 0,
+      "width": 19.6875,
+      "height": 22.73325,
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED",
+      "rotation": -180,
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 1
+        }
+      ],
+      "suggestedBindings": {
+        "fills": "base/white/50"
+      }
+    },
+    {
+      "id": "11017:128",
+      "parent": "11017:126",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 33.4375,
+      "y": 0.3667,
+      "width": 19.6875,
+      "height": 22.73325,
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED",
+      "opacity": 0.56,
+      "rotation": -180,
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 1
+        }
+      ],
+      "suggestedBindings": {
+        "fills": "base/white/50"
+      }
+    },
+    {
+      "id": "11017:129",
+      "parent": "11017:125",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 128.4375,
+      "y": 0.18359,
+      "width": 19.6875,
+      "height": 22.73325,
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED",
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 1,
+          "token": "color/text/primary"
+        }
+      ],
+      "bindings": {
+        "fills": "color/text/primary"
+      }
+    },
+    {
+      "id": "11017:130",
+      "parent": "11017:125",
+      "type": "GROUP",
+      "name": "Group 27",
+      "x": 276.5625,
+      "y": 0,
+      "width": 33.4375,
+      "height": 23.10044,
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED",
+      "opacity": 0.4,
+      "rotation": -180
+    },
+    {
+      "id": "11017:131",
+      "parent": "11017:130",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 256.875,
+      "y": 0,
+      "width": 19.6875,
+      "height": 22.73325,
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED",
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 1
+        }
+      ],
+      "suggestedBindings": {
+        "fills": "base/white/50"
+      }
+    },
+    {
+      "id": "11017:132",
+      "parent": "11017:130",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 243.125,
+      "y": 0.3667,
+      "width": 19.6875,
+      "height": 22.73325,
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED",
+      "opacity": 0.56,
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 1
+        }
+      ],
+      "suggestedBindings": {
+        "fills": "base/white/50"
+      }
+    },
+    {
+      "id": "11017:133",
+      "parent": "11017:40",
+      "type": "FRAME",
+      "name": "Navigation Container",
+      "x": 590,
+      "y": 16,
+      "width": 260,
+      "height": 36,
+      "layoutSizingHorizontal": "HUG",
+      "layoutSizingVertical": "HUG",
+      "layout": {
+        "direction": "HORIZONTAL",
+        "primaryAxisAlign": "MIN",
+        "counterAxisAlign": "CENTER",
+        "gap": 8,
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0
+      },
+      "suggestedBindings": {
+        "itemSpacing": "Spacing/spacing-8"
+      }
+    },
+    {
+      "id": "11017:134",
+      "parent": "11017:133",
+      "type": "FRAME",
+      "name": "Overview Tab Container",
+      "x": 0,
+      "y": 0,
+      "width": 80,
+      "height": 36,
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED",
+      "opacity": 0.8,
+      "layout": {
+        "direction": "HORIZONTAL",
+        "primaryAxisAlign": "CENTER",
+        "counterAxisAlign": "CENTER",
+        "gap": 10,
+        "paddingTop": 6,
+        "paddingRight": 12,
+        "paddingBottom": 6,
+        "paddingLeft": 12
+      },
+      "bindings": {
+        "paddingTop": "Spacing/spacing-6",
+        "paddingBottom": "Spacing/spacing-6"
+      },
+      "suggestedBindings": {
+        "itemSpacing": "Spacing/spacing-10",
+        "paddingRight": "Spacing/spacing-12",
+        "paddingLeft": "Spacing/spacing-12"
+      }
+    },
+    {
+      "id": "11017:135",
+      "parent": "11017:134",
+      "type": "TEXT",
+      "name": "Monitoring Status Tab",
+      "x": 12,
+      "y": 8,
+      "width": 56,
+      "height": 20,
+      "layoutSizingHorizontal": "HUG",
+      "layoutSizingVertical": "HUG",
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 1,
+          "token": "color/text/primary"
+        }
+      ],
+      "text": {
+        "content": "状态监控",
+        "family": "Alibaba PuHuiTi 3.0",
+        "style": "55 Regular L3",
+        "size": 14,
+        "weight": 400,
+        "lineHeight": "AUTO",
+        "lineHeightUnit": "AUTO",
+        "align": "LEFT",
+        "letterSpacing": 0,
+        "letterSpacingUnit": "PERCENT"
+      },
+      "bindings": {
+        "fills": "color/text/primary",
+        "fontSize": "font/size/secondary",
+        "fontWeight": "font/weight/meidum"
+      }
+    },
+    {
+      "id": "11017:136",
+      "parent": "11017:133",
+      "type": "FRAME",
+      "name": "Chassis Tab Container",
+      "x": 88,
+      "y": 0,
+      "width": 68,
+      "height": 36,
+      "layoutSizingHorizontal": "HUG",
+      "layoutSizingVertical": "FIXED",
+      "layout": {
+        "direction": "HORIZONTAL",
+        "primaryAxisAlign": "CENTER",
+        "counterAxisAlign": "CENTER",
+        "gap": 4,
+        "paddingTop": 6,
+        "paddingRight": 8,
+        "paddingBottom": 6,
+        "paddingLeft": 12
+      },
+      "visibleStroke": {
+        "width": null,
+        "align": "INSIDE",
+        "paints": [
+          {
+            "type": "GRADIENT_LINEAR"
+          }
+        ]
+      },
+      "strokeWidthsTRBL": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "bindings": {
+        "paddingTop": "Spacing/spacing-6",
+        "paddingBottom": "Spacing/spacing-6"
+      },
+      "suggestedBindings": {
+        "itemSpacing": "Spacing/spacing-4",
+        "paddingRight": "Spacing/spacing-8",
+        "paddingLeft": "Spacing/spacing-12"
+      }
+    },
+    {
+      "id": "11017:137",
+      "parent": "11017:136",
+      "type": "TEXT",
+      "name": "Chassis Tab Label",
+      "x": 12,
+      "y": 8,
+      "width": 28,
+      "height": 20,
+      "layoutSizingHorizontal": "HUG",
+      "layoutSizingVertical": "HUG",
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FE8812",
+          "alpha": 1,
+          "token": "color/other/main"
+        }
+      ],
+      "text": {
+        "content": "语音",
+        "family": "Alibaba PuHuiTi 3.0",
+        "style": "55 Regular L3",
+        "size": 14,
+        "weight": 400,
+        "lineHeight": "AUTO",
+        "lineHeightUnit": "AUTO",
+        "align": "LEFT",
+        "letterSpacing": 0,
+        "letterSpacingUnit": "PERCENT"
+      },
+      "bindings": {
+        "fills": "color/other/main",
+        "fontSize": "font/size/secondary",
+        "fontWeight": "font/weight/meidum"
+      }
+    },
+    {
+      "id": "11017:138",
+      "parent": "11017:136",
+      "type": "INSTANCE",
+      "name": "下拉",
+      "x": 44,
+      "y": 10,
+      "width": 16,
+      "height": 16,
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED",
+      "rotation": 0
+    },
+    {
+      "id": "I11017:138;295:756",
+      "parent": "11017:138",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 3.5,
+      "y": 10.33333,
+      "width": 4.66667,
+      "height": 9.33333,
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED",
+      "rotation": 90,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FE8812",
+            "alpha": 1,
+            "token": "color/other/main"
+          }
+        ]
+      },
+      "bindings": {
+        "strokes": "color/other/main"
+      }
+    },
+    {
+      "id": "11017:139",
+      "parent": "11017:133",
+      "type": "FRAME",
+      "name": "Task Arrangement Tab Container",
+      "x": 164,
+      "y": 0,
+      "width": 96,
+      "height": 36,
+      "layoutSizingHorizontal": "HUG",
+      "layoutSizingVertical": "FIXED",
+      "opacity": 0.8,
+      "layout": {
+        "direction": "HORIZONTAL",
+        "primaryAxisAlign": "CENTER",
+        "counterAxisAlign": "CENTER",
+        "gap": 4,
+        "paddingTop": 6,
+        "paddingRight": 8,
+        "paddingBottom": 6,
+        "paddingLeft": 12
+      },
+      "bindings": {
+        "paddingTop": "Spacing/spacing-6",
+        "paddingBottom": "Spacing/spacing-6"
+      },
+      "suggestedBindings": {
+        "itemSpacing": "Spacing/spacing-4",
+        "paddingRight": "Spacing/spacing-8",
+        "paddingLeft": "Spacing/spacing-12"
+      }
+    },
+    {
+      "id": "11017:140",
+      "parent": "11017:139",
+      "type": "TEXT",
+      "name": "Task Management Tab",
+      "x": 12,
+      "y": 8,
+      "width": 56,
+      "height": 20,
+      "layoutSizingHorizontal": "HUG",
+      "layoutSizingVertical": "HUG",
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 1,
+          "token": "color/text/primary"
+        }
+      ],
+      "text": {
+        "content": "任务管理",
+        "family": "Alibaba PuHuiTi 3.0",
+        "style": "55 Regular L3",
+        "size": 14,
+        "weight": 400,
+        "lineHeight": "AUTO",
+        "lineHeightUnit": "AUTO",
+        "align": "LEFT",
+        "letterSpacing": 0,
+        "letterSpacingUnit": "PERCENT"
+      },
+      "bindings": {
+        "fills": "color/text/primary",
+        "fontSize": "font/size/secondary",
+        "fontWeight": "font/weight/meidum"
+      }
+    },
+    {
+      "id": "11017:141",
+      "parent": "11017:139",
+      "type": "INSTANCE",
+      "name": "下拉",
+      "x": 72,
+      "y": 10,
+      "width": 16,
+      "height": 16,
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED",
+      "rotation": 0
+    },
+    {
+      "id": "I11017:141;295:756",
+      "parent": "11017:141",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 3.5,
+      "y": 10.33333,
+      "width": 4.66667,
+      "height": 9.33333,
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED",
+      "rotation": 90,
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 1,
+            "token": "color/text/primary"
+          }
+        ]
+      },
+      "bindings": {
+        "strokes": "color/text/primary"
+      }
+    },
+    {
+      "id": "11017:142",
+      "parent": "11017:40",
+      "type": "FRAME",
+      "name": "Frame 1171275433",
+      "x": 1056,
+      "y": 68,
+      "width": 360,
+      "height": 808,
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED",
+      "layout": {
+        "direction": "VERTICAL",
+        "primaryAxisAlign": "MIN",
+        "counterAxisAlign": "MIN",
+        "gap": 16,
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0
+      },
+      "suggestedBindings": {
+        "itemSpacing": "Spacing/spacing-16"
+      }
+    },
+    {
+      "id": "11017:143",
+      "parent": "11017:142",
+      "type": "FRAME",
+      "name": "Task Information Container",
+      "x": 0,
+      "y": 0,
+      "width": 360,
+      "height": 260,
+      "layoutSizingHorizontal": "FILL",
+      "layoutSizingVertical": "HUG",
+      "layout": {
+        "direction": "VERTICAL",
+        "primaryAxisAlign": "CENTER",
+        "counterAxisAlign": "CENTER",
+        "gap": 16,
+        "paddingTop": 16,
+        "paddingRight": 16,
+        "paddingBottom": 16,
+        "paddingLeft": 16
+      },
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 0.07,
+          "token": "color/fill/primary"
+        }
+      ],
+      "effects": [
+        {
+          "type": "BACKGROUND_BLUR",
+          "radius": 100
+        }
+      ],
+      "bindings": {
+        "itemSpacing": "Spacing/spacing-16",
+        "paddingLeft": "Spacing/spacing-16",
+        "paddingTop": "Spacing/spacing-16",
+        "paddingRight": "Spacing/spacing-16",
+        "paddingBottom": "Spacing/spacing-16",
+        "fills": "color/fill/primary"
+      },
+      "externalBindings": {
+        "strokes": {
+          "id": "VariableID:dc7008506e74499b9e9f87ad42ea87817e3c7f59/659:117",
+          "visible": false
+        }
+      }
+    },
+    {
+      "id": "11017:144",
+      "parent": "11017:143",
+      "type": "FRAME",
+      "name": "Frame 1171275095",
+      "x": 16,
+      "y": 16,
+      "width": 328,
+      "height": 20,
+      "layoutSizingHorizontal": "FILL",
+      "layoutSizingVertical": "HUG",
+      "layout": {
+        "direction": "HORIZONTAL",
+        "primaryAxisAlign": "SPACE_BETWEEN",
+        "counterAxisAlign": "CENTER",
+        "gap": 127,
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0
+      },
+      "bindings": {
+        "paddingLeft": "Spacing/spacing-0",
+        "paddingTop": "Spacing/spacing-0",
+        "paddingRight": "Spacing/spacing-0",
+        "paddingBottom": "Spacing/spacing-0"
+      }
+    },
+    {
+      "id": "11017:145",
+      "parent": "11017:144",
+      "type": "FRAME",
+      "name": "Frame 1171275437",
+      "x": 0,
+      "y": 0,
+      "width": 106,
+      "height": 20,
+      "layoutSizingHorizontal": "HUG",
+      "layoutSizingVertical": "HUG",
+      "layout": {
+        "direction": "HORIZONTAL",
+        "primaryAxisAlign": "MIN",
+        "counterAxisAlign": "CENTER",
+        "gap": 12,
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0
+      },
+      "suggestedBindings": {
+        "itemSpacing": "Spacing/spacing-12"
+      }
+    },
+    {
+      "id": "11017:146",
+      "parent": "11017:145",
+      "type": "TEXT",
+      "name": "Chassis Text",
+      "x": 0,
+      "y": 0,
+      "width": 56,
+      "height": 20,
+      "layoutSizingHorizontal": "HUG",
+      "layoutSizingVertical": "HUG",
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 1,
+          "token": "color/text/primary"
+        }
+      ],
+      "text": {
+        "content": "语音指令",
+        "family": "Alibaba PuHuiTi 3.0",
+        "style": "65 Medium",
+        "size": 14,
+        "weight": 500,
+        "lineHeight": "AUTO",
+        "lineHeightUnit": "AUTO",
+        "align": "LEFT",
+        "letterSpacing": 0,
+        "letterSpacingUnit": "PERCENT"
+      },
+      "bindings": {
+        "fills": "color/text/primary",
+        "fontSize": "font/size/secondary",
+        "fontWeight": "font/weight/bold"
+      }
+    },
+    {
+      "id": "11017:147",
+      "parent": "11017:145",
+      "type": "INSTANCE",
+      "name": "开关",
+      "x": 68,
+      "y": 2,
+      "width": 38,
+      "height": 16,
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED",
+      "layout": {
+        "direction": "HORIZONTAL",
+        "primaryAxisAlign": "MAX",
+        "counterAxisAlign": "CENTER",
+        "gap": 8.33333,
+        "paddingTop": 3.33333,
+        "paddingRight": 3.33333,
+        "paddingBottom": 3.33333,
+        "paddingLeft": 6.66667
+      },
+      "radius": 45.83333,
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FE8812",
+          "alpha": 1,
+          "token": "color/other/main"
+        }
+      ],
+      "bindings": {
+        "fills": "color/other/main"
+      },
+      "suggestedBindings": {
+        "cornerRadius": "raidos/radius-full"
+      }
+    },
+    {
+      "id": "I11017:147;3064:3823",
+      "parent": "11017:147",
+      "type": "RECTANGLE",
+      "name": "Rectangle 14",
+      "x": 23,
+      "y": 2.16667,
+      "width": 11.66667,
+      "height": 11.66667,
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED",
+      "radius": 47.5,
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 1,
+          "token": "color/text/primary"
+        }
+      ],
+      "bindings": {
+        "fills": "color/text/primary"
+      },
+      "suggestedBindings": {
+        "cornerRadius": "raidos/radius-full"
+      }
+    },
+    {
+      "id": "11017:148",
+      "parent": "11017:144",
+      "type": "TEXT",
+      "name": "Chassis Text",
+      "x": 300,
+      "y": 0,
+      "width": 28,
+      "height": 20,
+      "layoutSizingHorizontal": "HUG",
+      "layoutSizingVertical": "HUG",
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FE8812",
+          "alpha": 1,
+          "token": "color/other/main"
+        }
+      ],
+      "text": {
+        "content": "编辑",
+        "family": "Alibaba PuHuiTi 3.0",
+        "style": "65 Medium",
+        "size": 14,
+        "weight": 500,
+        "lineHeight": "AUTO",
+        "lineHeightUnit": "AUTO",
+        "align": "LEFT",
+        "letterSpacing": 0,
+        "letterSpacingUnit": "PERCENT"
+      },
+      "bindings": {
+        "fills": "color/other/main",
+        "fontSize": "font/size/secondary",
+        "fontWeight": "font/weight/bold"
+      }
+    },
+    {
+      "id": "11017:149",
+      "parent": "11017:143",
+      "type": "FRAME",
+      "name": "Frame 1171275438",
+      "x": 16,
+      "y": 52,
+      "width": 328,
+      "height": 192,
+      "layoutSizingHorizontal": "FILL",
+      "layoutSizingVertical": "HUG",
+      "layout": {
+        "direction": "HORIZONTAL",
+        "primaryAxisAlign": "MIN",
+        "counterAxisAlign": "MIN",
+        "gap": 0,
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0
+      }
+    },
+    {
+      "id": "11017:150",
+      "parent": "11017:149",
+      "type": "FRAME",
+      "name": "Tasks Column Container",
+      "x": 0,
+      "y": 0,
+      "width": 164,
+      "height": 192,
+      "layoutSizingHorizontal": "FILL",
+      "layoutSizingVertical": "HUG",
+      "layout": {
+        "direction": "VERTICAL",
+        "primaryAxisAlign": "MIN",
+        "counterAxisAlign": "MIN",
+        "gap": 0,
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0
+      }
+    },
+    {
+      "id": "11017:151",
+      "parent": "11017:150",
+      "type": "FRAME",
+      "name": "Tasks Row Header",
+      "x": 0,
+      "y": 0,
+      "width": 164,
+      "height": 48,
+      "layoutSizingHorizontal": "FILL",
+      "layoutSizingVertical": "FIXED",
+      "layout": {
+        "direction": "HORIZONTAL",
+        "primaryAxisAlign": "MIN",
+        "counterAxisAlign": "CENTER",
+        "gap": 16,
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 16
+      },
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 0.04,
+          "token": "color/fill/secondary"
+        }
+      ],
+      "bindings": {
+        "fills": "color/fill/secondary"
+      },
+      "suggestedBindings": {
+        "itemSpacing": "Spacing/spacing-16",
+        "paddingLeft": "Spacing/spacing-16"
+      }
+    },
+    {
+      "id": "11017:152",
+      "parent": "11017:151",
+      "type": "TEXT",
+      "name": "Tasks Associated Header",
+      "x": 16,
+      "y": 14,
+      "width": 28,
+      "height": 20,
+      "layoutSizingHorizontal": "HUG",
+      "layoutSizingVertical": "HUG",
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 0.6,
+          "token": "color/text/tertiary"
+        }
+      ],
+      "text": {
+        "content": "指令",
+        "family": "Alibaba PuHuiTi 3.0",
+        "style": "65 Medium",
+        "size": 14,
+        "weight": 500,
+        "lineHeight": "AUTO",
+        "lineHeightUnit": "AUTO",
+        "align": "LEFT",
+        "letterSpacing": 0,
+        "letterSpacingUnit": "PERCENT"
+      },
+      "bindings": {
+        "fills": "color/text/tertiary",
+        "fontSize": "font/size/secondary",
+        "fontWeight": "font/weight/bold"
+      }
+    },
+    {
+      "id": "11017:153",
+      "parent": "11017:150",
+      "type": "FRAME",
+      "name": "Tasks Associated Row 10",
+      "x": 0,
+      "y": 48,
+      "width": 164,
+      "height": 48,
+      "layoutSizingHorizontal": "FILL",
+      "layoutSizingVertical": "FIXED",
+      "layout": {
+        "direction": "HORIZONTAL",
+        "primaryAxisAlign": "MIN",
+        "counterAxisAlign": "CENTER",
+        "gap": 16,
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 16
+      },
+      "visibleStroke": {
+        "width": null,
+        "align": "INSIDE",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 0.12,
+            "token": "boder/secondary"
+          }
+        ]
+      },
+      "strokeWidthsTRBL": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "bindings": {
+        "fills": "color/fill/secondary",
+        "strokes": "boder/secondary"
+      },
+      "suggestedBindings": {
+        "itemSpacing": "Spacing/spacing-16",
+        "paddingLeft": "Spacing/spacing-16"
+      }
+    },
+    {
+      "id": "11017:154",
+      "parent": "11017:153",
+      "type": "TEXT",
+      "name": "Chassis Text",
+      "x": 16,
+      "y": 14,
+      "width": 42,
+      "height": 20,
+      "layoutSizingHorizontal": "HUG",
+      "layoutSizingVertical": "HUG",
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 1,
+          "token": "color/text/primary"
+        }
+      ],
+      "text": {
+        "content": "搬箱子",
+        "family": "Alibaba PuHuiTi 3.0",
+        "style": "55 Regular L3",
+        "size": 14,
+        "weight": 400,
+        "lineHeight": "AUTO",
+        "lineHeightUnit": "AUTO",
+        "align": "LEFT",
+        "letterSpacing": 0,
+        "letterSpacingUnit": "PERCENT"
+      },
+      "bindings": {
+        "fills": "color/text/primary",
+        "fontSize": "font/size/secondary",
+        "fontWeight": "font/weight/meidum"
+      }
+    },
+    {
+      "id": "11017:155",
+      "parent": "11017:150",
+      "type": "FRAME",
+      "name": "Tasks Associated Row 11",
+      "x": 0,
+      "y": 96,
+      "width": 164,
+      "height": 48,
+      "layoutSizingHorizontal": "FILL",
+      "layoutSizingVertical": "FIXED",
+      "layout": {
+        "direction": "HORIZONTAL",
+        "primaryAxisAlign": "MIN",
+        "counterAxisAlign": "CENTER",
+        "gap": 16,
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 16
+      },
+      "visibleStroke": {
+        "width": null,
+        "align": "INSIDE",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 0.12,
+            "token": "boder/secondary"
+          }
+        ]
+      },
+      "strokeWidthsTRBL": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "bindings": {
+        "fills": "color/fill/secondary",
+        "strokes": "boder/secondary"
+      },
+      "suggestedBindings": {
+        "itemSpacing": "Spacing/spacing-16",
+        "paddingLeft": "Spacing/spacing-16"
+      }
+    },
+    {
+      "id": "11017:156",
+      "parent": "11017:155",
+      "type": "TEXT",
+      "name": "Chassis Text",
+      "x": 16,
+      "y": 14,
+      "width": 28,
+      "height": 20,
+      "layoutSizingHorizontal": "HUG",
+      "layoutSizingVertical": "HUG",
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 1,
+          "token": "color/text/primary"
+        }
+      ],
+      "text": {
+        "content": "你好",
+        "family": "Alibaba PuHuiTi 3.0",
+        "style": "55 Regular L3",
+        "size": 14,
+        "weight": 400,
+        "lineHeight": "AUTO",
+        "lineHeightUnit": "AUTO",
+        "align": "LEFT",
+        "letterSpacing": 0,
+        "letterSpacingUnit": "PERCENT"
+      },
+      "bindings": {
+        "fills": "color/text/primary",
+        "fontSize": "font/size/secondary",
+        "fontWeight": "font/weight/meidum"
+      }
+    },
+    {
+      "id": "11017:157",
+      "parent": "11017:150",
+      "type": "FRAME",
+      "name": "Tasks Associated Row 12",
+      "x": 0,
+      "y": 144,
+      "width": 164,
+      "height": 48,
+      "layoutSizingHorizontal": "FILL",
+      "layoutSizingVertical": "FIXED",
+      "layout": {
+        "direction": "HORIZONTAL",
+        "primaryAxisAlign": "MIN",
+        "counterAxisAlign": "CENTER",
+        "gap": 16,
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 16
+      },
+      "visibleStroke": {
+        "width": null,
+        "align": "INSIDE",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 0.12,
+            "token": "boder/secondary"
+          }
+        ]
+      },
+      "strokeWidthsTRBL": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "bindings": {
+        "fills": "color/fill/secondary",
+        "strokes": "boder/secondary"
+      },
+      "suggestedBindings": {
+        "itemSpacing": "Spacing/spacing-16",
+        "paddingLeft": "Spacing/spacing-16"
+      }
+    },
+    {
+      "id": "11017:158",
+      "parent": "11017:157",
+      "type": "TEXT",
+      "name": "Chassis Text",
+      "x": 16,
+      "y": 14,
+      "width": 56,
+      "height": 20,
+      "layoutSizingHorizontal": "HUG",
+      "layoutSizingVertical": "HUG",
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 1,
+          "token": "color/text/primary"
+        }
+      ],
+      "text": {
+        "content": "客人到了",
+        "family": "Alibaba PuHuiTi 3.0",
+        "style": "55 Regular L3",
+        "size": 14,
+        "weight": 400,
+        "lineHeight": "AUTO",
+        "lineHeightUnit": "AUTO",
+        "align": "LEFT",
+        "letterSpacing": 0,
+        "letterSpacingUnit": "PERCENT"
+      },
+      "bindings": {
+        "fills": "color/text/primary",
+        "fontSize": "font/size/secondary",
+        "fontWeight": "font/weight/meidum"
+      }
+    },
+    {
+      "id": "11017:159",
+      "parent": "11017:149",
+      "type": "FRAME",
+      "name": "Tasks Column Container",
+      "x": 164,
+      "y": 0,
+      "width": 164,
+      "height": 192,
+      "layoutSizingHorizontal": "FILL",
+      "layoutSizingVertical": "HUG",
+      "layout": {
+        "direction": "VERTICAL",
+        "primaryAxisAlign": "MIN",
+        "counterAxisAlign": "MIN",
+        "gap": 0,
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0
+      }
+    },
+    {
+      "id": "11017:160",
+      "parent": "11017:159",
+      "type": "FRAME",
+      "name": "Tasks Row Header",
+      "x": 0,
+      "y": 0,
+      "width": 164,
+      "height": 48,
+      "layoutSizingHorizontal": "FILL",
+      "layoutSizingVertical": "FIXED",
+      "layout": {
+        "direction": "HORIZONTAL",
+        "primaryAxisAlign": "MIN",
+        "counterAxisAlign": "CENTER",
+        "gap": 16,
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 16
+      },
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 0.04,
+          "token": "color/fill/secondary"
+        }
+      ],
+      "bindings": {
+        "fills": "color/fill/secondary"
+      },
+      "suggestedBindings": {
+        "itemSpacing": "Spacing/spacing-16",
+        "paddingLeft": "Spacing/spacing-16"
+      }
+    },
+    {
+      "id": "11017:161",
+      "parent": "11017:160",
+      "type": "TEXT",
+      "name": "Tasks Associated Header",
+      "x": 16,
+      "y": 14,
+      "width": 56,
+      "height": 20,
+      "layoutSizingHorizontal": "HUG",
+      "layoutSizingVertical": "HUG",
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 0.6,
+          "token": "color/text/tertiary"
+        }
+      ],
+      "text": {
+        "content": "关联任务",
+        "family": "Alibaba PuHuiTi 3.0",
+        "style": "65 Medium",
+        "size": 14,
+        "weight": 500,
+        "lineHeight": "AUTO",
+        "lineHeightUnit": "AUTO",
+        "align": "LEFT",
+        "letterSpacing": 0,
+        "letterSpacingUnit": "PERCENT"
+      },
+      "bindings": {
+        "fills": "color/text/tertiary",
+        "fontSize": "font/size/secondary",
+        "fontWeight": "font/weight/bold"
+      }
+    },
+    {
+      "id": "11017:162",
+      "parent": "11017:159",
+      "type": "FRAME",
+      "name": "Tasks Associated Row 10",
+      "x": 0,
+      "y": 48,
+      "width": 164,
+      "height": 48,
+      "layoutSizingHorizontal": "FILL",
+      "layoutSizingVertical": "FIXED",
+      "layout": {
+        "direction": "HORIZONTAL",
+        "primaryAxisAlign": "MIN",
+        "counterAxisAlign": "CENTER",
+        "gap": 16,
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 16
+      },
+      "visibleStroke": {
+        "width": null,
+        "align": "INSIDE",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 0.12,
+            "token": "boder/secondary"
+          }
+        ]
+      },
+      "strokeWidthsTRBL": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "bindings": {
+        "fills": "color/fill/secondary",
+        "strokes": "boder/secondary"
+      },
+      "suggestedBindings": {
+        "itemSpacing": "Spacing/spacing-16",
+        "paddingLeft": "Spacing/spacing-16"
+      }
+    },
+    {
+      "id": "11017:163",
+      "parent": "11017:162",
+      "type": "TEXT",
+      "name": "Chassis Text",
+      "x": 16,
+      "y": 14,
+      "width": 75,
+      "height": 20,
+      "layoutSizingHorizontal": "HUG",
+      "layoutSizingVertical": "HUG",
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 1,
+          "token": "color/text/primary"
+        }
+      ],
+      "text": {
+        "content": "搬箱子-模板",
+        "family": "Alibaba PuHuiTi 3.0",
+        "style": "55 Regular L3",
+        "size": 14,
+        "weight": 400,
+        "lineHeight": "AUTO",
+        "lineHeightUnit": "AUTO",
+        "align": "LEFT",
+        "letterSpacing": 0,
+        "letterSpacingUnit": "PERCENT"
+      },
+      "bindings": {
+        "fills": "color/text/primary",
+        "fontSize": "font/size/secondary",
+        "fontWeight": "font/weight/meidum"
+      }
+    },
+    {
+      "id": "11017:164",
+      "parent": "11017:159",
+      "type": "FRAME",
+      "name": "Tasks Associated Row 11",
+      "x": 0,
+      "y": 96,
+      "width": 164,
+      "height": 48,
+      "layoutSizingHorizontal": "FILL",
+      "layoutSizingVertical": "FIXED",
+      "layout": {
+        "direction": "HORIZONTAL",
+        "primaryAxisAlign": "MIN",
+        "counterAxisAlign": "CENTER",
+        "gap": 16,
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 16
+      },
+      "visibleStroke": {
+        "width": null,
+        "align": "INSIDE",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 0.12,
+            "token": "boder/secondary"
+          }
+        ]
+      },
+      "strokeWidthsTRBL": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "bindings": {
+        "fills": "color/fill/secondary",
+        "strokes": "boder/secondary"
+      },
+      "suggestedBindings": {
+        "itemSpacing": "Spacing/spacing-16",
+        "paddingLeft": "Spacing/spacing-16"
+      }
+    },
+    {
+      "id": "11017:165",
+      "parent": "11017:164",
+      "type": "TEXT",
+      "name": "Chassis Text",
+      "x": 16,
+      "y": 14,
+      "width": 75,
+      "height": 20,
+      "layoutSizingHorizontal": "HUG",
+      "layoutSizingVertical": "HUG",
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 1,
+          "token": "color/text/primary"
+        }
+      ],
+      "text": {
+        "content": "打招呼-模板",
+        "family": "Alibaba PuHuiTi 3.0",
+        "style": "55 Regular L3",
+        "size": 14,
+        "weight": 400,
+        "lineHeight": "AUTO",
+        "lineHeightUnit": "AUTO",
+        "align": "LEFT",
+        "letterSpacing": 0,
+        "letterSpacingUnit": "PERCENT"
+      },
+      "bindings": {
+        "fills": "color/text/primary",
+        "fontSize": "font/size/secondary",
+        "fontWeight": "font/weight/meidum"
+      }
+    },
+    {
+      "id": "11017:166",
+      "parent": "11017:159",
+      "type": "FRAME",
+      "name": "Tasks Associated Row 12",
+      "x": 0,
+      "y": 144,
+      "width": 164,
+      "height": 48,
+      "layoutSizingHorizontal": "FILL",
+      "layoutSizingVertical": "FIXED",
+      "layout": {
+        "direction": "HORIZONTAL",
+        "primaryAxisAlign": "MIN",
+        "counterAxisAlign": "CENTER",
+        "gap": 16,
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 16
+      },
+      "visibleStroke": {
+        "width": null,
+        "align": "INSIDE",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 0.12,
+            "token": "boder/secondary"
+          }
+        ]
+      },
+      "strokeWidthsTRBL": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "bindings": {
+        "fills": "color/fill/secondary",
+        "strokes": "boder/secondary"
+      },
+      "suggestedBindings": {
+        "itemSpacing": "Spacing/spacing-16",
+        "paddingLeft": "Spacing/spacing-16"
+      }
+    },
+    {
+      "id": "11017:167",
+      "parent": "11017:166",
+      "type": "TEXT",
+      "name": "Chassis Text",
+      "x": 16,
+      "y": 14,
+      "width": 56,
+      "height": 20,
+      "layoutSizingHorizontal": "HUG",
+      "layoutSizingVertical": "HUG",
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 1,
+          "token": "color/text/primary"
+        }
+      ],
+      "text": {
+        "content": "迎宾位姿",
+        "family": "Alibaba PuHuiTi 3.0",
+        "style": "55 Regular L3",
+        "size": 14,
+        "weight": 400,
+        "lineHeight": "AUTO",
+        "lineHeightUnit": "AUTO",
+        "align": "LEFT",
+        "letterSpacing": 0,
+        "letterSpacingUnit": "PERCENT"
+      },
+      "bindings": {
+        "fills": "color/text/primary",
+        "fontSize": "font/size/secondary",
+        "fontWeight": "font/weight/meidum"
+      }
+    },
+    {
+      "id": "11017:168",
+      "parent": "11017:142",
+      "type": "FRAME",
+      "name": "Task Information Container",
+      "x": 0,
+      "y": 276,
+      "width": 360,
+      "height": 532,
+      "layoutSizingHorizontal": "FILL",
+      "layoutSizingVertical": "FILL",
+      "layout": {
+        "direction": "VERTICAL",
+        "primaryAxisAlign": "SPACE_BETWEEN",
+        "counterAxisAlign": "MIN",
+        "gap": 16,
+        "paddingTop": 16,
+        "paddingRight": 16,
+        "paddingBottom": 16,
+        "paddingLeft": 16
+      },
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 0.07,
+          "token": "color/fill/primary"
+        }
+      ],
+      "effects": [
+        {
+          "type": "BACKGROUND_BLUR",
+          "radius": 100
+        }
+      ],
+      "bindings": {
+        "paddingLeft": "Spacing/spacing-16",
+        "paddingTop": "Spacing/spacing-16",
+        "paddingRight": "Spacing/spacing-16",
+        "paddingBottom": "Spacing/spacing-16",
+        "fills": "color/fill/primary"
+      },
+      "externalBindings": {
+        "strokes": {
+          "id": "VariableID:dc7008506e74499b9e9f87ad42ea87817e3c7f59/659:117",
+          "visible": false
+        }
+      }
+    },
+    {
+      "id": "11017:169",
+      "parent": "11017:168",
+      "type": "FRAME",
+      "name": "Frame 1171275442",
+      "x": 16,
+      "y": 16,
+      "width": 328,
+      "height": 332,
+      "layoutSizingHorizontal": "FILL",
+      "layoutSizingVertical": "HUG",
+      "layout": {
+        "direction": "VERTICAL",
+        "primaryAxisAlign": "MIN",
+        "counterAxisAlign": "MIN",
+        "gap": 16,
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0
+      },
+      "suggestedBindings": {
+        "itemSpacing": "Spacing/spacing-16"
+      }
+    },
+    {
+      "id": "11017:170",
+      "parent": "11017:169",
+      "type": "FRAME",
+      "name": "Frame 47",
+      "x": 0,
+      "y": 0,
+      "width": 328,
+      "height": 20,
+      "layoutSizingHorizontal": "FILL",
+      "layoutSizingVertical": "HUG",
+      "layout": {
+        "direction": "HORIZONTAL",
+        "primaryAxisAlign": "MIN",
+        "counterAxisAlign": "CENTER",
+        "gap": 12,
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0
+      },
+      "suggestedBindings": {
+        "itemSpacing": "Spacing/spacing-12"
+      }
+    },
+    {
+      "id": "11017:171",
+      "parent": "11017:170",
+      "type": "FRAME",
+      "name": "Frame 1171275392",
+      "x": 0,
+      "y": 0,
+      "width": 56,
+      "height": 20,
+      "layoutSizingHorizontal": "HUG",
+      "layoutSizingVertical": "HUG",
+      "layout": {
+        "direction": "HORIZONTAL",
+        "primaryAxisAlign": "MIN",
+        "counterAxisAlign": "CENTER",
+        "gap": 24,
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0
+      },
+      "suggestedBindings": {
+        "itemSpacing": "Spacing/spacing-24"
+      }
+    },
+    {
+      "id": "11017:172",
+      "parent": "11017:171",
+      "type": "TEXT",
+      "name": "播报内容",
+      "x": 0,
+      "y": 0,
+      "width": 56,
+      "height": 20,
+      "layoutSizingHorizontal": "HUG",
+      "layoutSizingVertical": "HUG",
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 1,
+          "token": "color/text/primary"
+        }
+      ],
+      "text": {
+        "content": "播报内容",
+        "family": "Alibaba PuHuiTi 3.0",
+        "style": "65 Medium",
+        "size": 14,
+        "weight": 500,
+        "lineHeight": "AUTO",
+        "lineHeightUnit": "AUTO",
+        "align": "LEFT",
+        "letterSpacing": 0,
+        "letterSpacingUnit": "PERCENT"
+      },
+      "bindings": {
+        "fills": "color/text/primary",
+        "fontSize": "font/size/secondary",
+        "fontWeight": "font/weight/bold"
+      }
+    },
+    {
+      "id": "11017:173",
+      "parent": "11017:170",
+      "type": "INSTANCE",
+      "name": "下拉",
+      "x": 272,
+      "y": 2,
+      "width": 16,
+      "height": 16,
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED",
+      "visible": false
+    },
+    {
+      "id": "11017:174",
+      "parent": "11017:170",
+      "type": "INSTANCE",
+      "name": "开关",
+      "x": 68,
+      "y": 2,
+      "width": 38,
+      "height": 16,
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED",
+      "layout": {
+        "direction": "HORIZONTAL",
+        "primaryAxisAlign": "MAX",
+        "counterAxisAlign": "CENTER",
+        "gap": 8.33333,
+        "paddingTop": 3.33333,
+        "paddingRight": 3.33333,
+        "paddingBottom": 3.33333,
+        "paddingLeft": 6.66667
+      },
+      "radius": 45.83333,
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FE8812",
+          "alpha": 1,
+          "token": "color/other/main"
+        }
+      ],
+      "bindings": {
+        "fills": "color/other/main"
+      },
+      "suggestedBindings": {
+        "cornerRadius": "raidos/radius-full"
+      }
+    },
+    {
+      "id": "I11017:174;3064:3823",
+      "parent": "11017:174",
+      "type": "RECTANGLE",
+      "name": "Rectangle 14",
+      "x": 23,
+      "y": 2.16667,
+      "width": 11.66667,
+      "height": 11.66667,
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED",
+      "radius": 47.5,
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 1,
+          "token": "color/text/primary"
+        }
+      ],
+      "bindings": {
+        "fills": "color/text/primary"
+      },
+      "suggestedBindings": {
+        "cornerRadius": "raidos/radius-full"
+      }
+    },
+    {
+      "id": "11017:175",
+      "parent": "11017:169",
+      "type": "FRAME",
+      "name": "Frame 1171275441",
+      "x": 0,
+      "y": 36,
+      "width": 328,
+      "height": 296,
+      "layoutSizingHorizontal": "FILL",
+      "layoutSizingVertical": "HUG",
+      "layout": {
+        "direction": "VERTICAL",
+        "primaryAxisAlign": "MIN",
+        "counterAxisAlign": "MIN",
+        "gap": 16,
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0
+      },
+      "suggestedBindings": {
+        "itemSpacing": "Spacing/spacing-16"
+      }
+    },
+    {
+      "id": "11017:176",
+      "parent": "11017:175",
+      "type": "FRAME",
+      "name": "Frame 52",
+      "x": 0,
+      "y": 0,
+      "width": 328,
+      "height": 68,
+      "layoutSizingHorizontal": "FILL",
+      "layoutSizingVertical": "HUG",
+      "layout": {
+        "direction": "VERTICAL",
+        "primaryAxisAlign": "MIN",
+        "counterAxisAlign": "MIN",
+        "gap": 12,
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0
+      },
+      "suggestedBindings": {
+        "itemSpacing": "Spacing/spacing-12"
+      }
+    },
+    {
+      "id": "11017:177",
+      "parent": "11017:176",
+      "type": "TEXT",
+      "name": "播报模式",
+      "x": 0,
+      "y": 0,
+      "width": 328,
+      "height": 20,
+      "layoutSizingHorizontal": "FILL",
+      "layoutSizingVertical": "HUG",
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 0.6,
+          "token": "color/text/tertiary"
+        }
+      ],
+      "text": {
+        "content": "播报模式",
+        "family": "Alibaba PuHuiTi 3.0",
+        "style": "55 Regular L3",
+        "size": 14,
+        "weight": 400,
+        "lineHeight": "AUTO",
+        "lineHeightUnit": "AUTO",
+        "align": "LEFT",
+        "letterSpacing": 0,
+        "letterSpacingUnit": "PERCENT"
+      },
+      "bindings": {
+        "fills": "color/text/tertiary",
+        "fontSize": "font/size/secondary",
+        "fontWeight": "font/weight/meidum"
+      }
+    },
+    {
+      "id": "11017:178",
+      "parent": "11017:176",
+      "type": "FRAME",
+      "name": "分段控件",
+      "x": 0,
+      "y": 32,
+      "width": 328,
+      "height": 36,
+      "layoutSizingHorizontal": "FILL",
+      "layoutSizingVertical": "HUG",
+      "layout": {
+        "direction": "HORIZONTAL",
+        "primaryAxisAlign": "SPACE_BETWEEN",
+        "counterAxisAlign": "CENTER",
+        "gap": 0,
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0
+      }
+    },
+    {
+      "id": "11017:179",
+      "parent": "11017:178",
+      "type": "FRAME",
+      "name": "按钮/二级",
+      "x": 0,
+      "y": 0,
+      "width": 164,
+      "height": 36,
+      "layoutSizingHorizontal": "FILL",
+      "layoutSizingVertical": "FIXED",
+      "layout": {
+        "direction": "HORIZONTAL",
+        "primaryAxisAlign": "CENTER",
+        "counterAxisAlign": "CENTER",
+        "gap": 213,
+        "paddingTop": 0,
+        "paddingRight": 12,
+        "paddingBottom": 0,
+        "paddingLeft": 12
+      },
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 0.2,
+          "token": "color/text/quinary"
+        }
+      ],
+      "bindings": {
+        "fills": "color/text/quinary"
+      },
+      "suggestedBindings": {
+        "paddingRight": "Spacing/spacing-12",
+        "paddingLeft": "Spacing/spacing-12"
+      }
+    },
+    {
+      "id": "11017:180",
+      "parent": "11017:178",
+      "type": "FRAME",
+      "name": "按钮/二级",
+      "x": 164,
+      "y": 0,
+      "width": 164,
+      "height": 36,
+      "layoutSizingHorizontal": "FILL",
+      "layoutSizingVertical": "FIXED",
+      "layout": {
+        "direction": "HORIZONTAL",
+        "primaryAxisAlign": "CENTER",
+        "counterAxisAlign": "CENTER",
+        "gap": 213,
+        "paddingTop": 0,
+        "paddingRight": 12,
+        "paddingBottom": 0,
+        "paddingLeft": 12
+      },
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 0.07,
+          "token": "color/fill/primary"
+        }
+      ],
+      "bindings": {
+        "fills": "color/fill/primary"
+      },
+      "suggestedBindings": {
+        "paddingRight": "Spacing/spacing-12",
+        "paddingLeft": "Spacing/spacing-12"
+      }
+    },
+    {
+      "id": "11017:181",
+      "parent": "11017:175",
+      "type": "FRAME",
+      "name": "Frame 1171275102",
+      "x": 0,
+      "y": 84,
+      "width": 328,
+      "height": 140,
+      "layoutSizingHorizontal": "FILL",
+      "layoutSizingVertical": "HUG",
+      "layout": {
+        "direction": "VERTICAL",
+        "primaryAxisAlign": "MIN",
+        "counterAxisAlign": "MIN",
+        "gap": 12,
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0
+      },
+      "suggestedBindings": {
+        "itemSpacing": "Spacing/spacing-12"
+      }
+    },
+    {
+      "id": "11017:182",
+      "parent": "11017:181",
+      "type": "TEXT",
+      "name": "音频文件",
+      "x": 0,
+      "y": 0,
+      "width": 328,
+      "height": 20,
+      "layoutSizingHorizontal": "FILL",
+      "layoutSizingVertical": "HUG",
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 0.6,
+          "token": "color/text/tertiary"
+        }
+      ],
+      "text": {
+        "content": "音频文件",
+        "family": "Alibaba PuHuiTi 3.0",
+        "style": "55 Regular L3",
+        "size": 14,
+        "weight": 400,
+        "lineHeight": "AUTO",
+        "lineHeightUnit": "AUTO",
+        "align": "LEFT",
+        "letterSpacing": 0,
+        "letterSpacingUnit": "PERCENT"
+      },
+      "bindings": {
+        "fills": "color/text/tertiary",
+        "fontWeight": "font/weight/meidum"
+      },
+      "suggestedBindings": {
+        "fontSize": "font/size/secondary"
+      }
+    },
+    {
+      "id": "11017:183",
+      "parent": "11017:181",
+      "type": "INSTANCE",
+      "name": "按钮组",
+      "x": 0,
+      "y": 32,
+      "width": 328,
+      "height": 36,
+      "layoutSizingHorizontal": "FILL",
+      "layoutSizingVertical": "FIXED",
+      "layout": {
+        "direction": "HORIZONTAL",
+        "primaryAxisAlign": "CENTER",
+        "counterAxisAlign": "CENTER",
+        "gap": 4,
+        "paddingTop": 0,
+        "paddingRight": 12,
+        "paddingBottom": 0,
+        "paddingLeft": 12
+      },
+      "visibleStroke": {
+        "width": 1,
+        "align": "INSIDE",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FE8812",
+            "alpha": 1,
+            "token": "color/other/main"
+          }
+        ]
+      },
+      "bindings": {
+        "paddingLeft": "Spacing/spacing-12",
+        "paddingRight": "Spacing/spacing-12",
+        "strokes": "color/other/main"
+      },
+      "suggestedBindings": {
+        "itemSpacing": "Spacing/spacing-4"
+      }
+    },
+    {
+      "id": "I11017:183;709:1744",
+      "parent": "11017:183",
+      "type": "TEXT",
+      "name": "Simulate Label",
+      "x": 136,
+      "y": 8,
+      "width": 56,
+      "height": 20,
+      "layoutSizingHorizontal": "HUG",
+      "layoutSizingVertical": "HUG",
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 1,
+          "token": "color/text/primary"
+        }
+      ],
+      "text": {
+        "content": "选择文件",
+        "family": "Alibaba PuHuiTi 3.0",
+        "style": "55 Regular",
+        "size": 14,
+        "weight": 400,
+        "lineHeight": "AUTO",
+        "lineHeightUnit": "AUTO",
+        "align": "LEFT",
+        "letterSpacing": 0,
+        "letterSpacingUnit": "PERCENT"
+      },
+      "bindings": {
+        "fills": "color/text/primary"
+      },
+      "suggestedBindings": {
+        "fontSize": "font/size/secondary",
+        "fontWeight": "font/weight/meidum"
+      }
+    },
+    {
+      "id": "11017:184",
+      "parent": "11017:181",
+      "type": "FRAME",
+      "name": "Frame 51",
+      "x": 0,
+      "y": 80,
+      "width": 328,
+      "height": 60,
+      "layoutSizingHorizontal": "FILL",
+      "layoutSizingVertical": "FIXED",
+      "layout": {
+        "direction": "HORIZONTAL",
+        "primaryAxisAlign": "SPACE_BETWEEN",
+        "counterAxisAlign": "CENTER",
+        "gap": 16,
+        "paddingTop": 12,
+        "paddingRight": 20,
+        "paddingBottom": 12,
+        "paddingLeft": 16
+      },
+      "visibleStroke": {
+        "width": 1,
+        "align": "INSIDE",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 0.12,
+            "token": "boder/secondary"
+          }
+        ]
+      },
+      "bindings": {
+        "paddingLeft": "Spacing/spacing-16",
+        "paddingTop": "Spacing/spacing-12",
+        "paddingRight": "Spacing/spacing-20",
+        "paddingBottom": "Spacing/spacing-12",
+        "strokes": "boder/secondary"
+      }
+    },
+    {
+      "id": "11017:185",
+      "parent": "11017:184",
+      "type": "FRAME",
+      "name": "Frame 1171275131",
+      "x": 16,
+      "y": 18.5,
+      "width": 146,
+      "height": 23,
+      "layoutSizingHorizontal": "HUG",
+      "layoutSizingVertical": "HUG",
+      "layout": {
+        "direction": "HORIZONTAL",
+        "primaryAxisAlign": "MIN",
+        "counterAxisAlign": "CENTER",
+        "gap": 12,
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0
+      },
+      "suggestedBindings": {
+        "itemSpacing": "Spacing/spacing-12"
+      }
+    },
+    {
+      "id": "11017:186",
+      "parent": "11017:185",
+      "type": "INSTANCE",
+      "name": "视频",
+      "x": 0,
+      "y": 0,
+      "width": 21,
+      "height": 23,
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED"
+    },
+    {
+      "id": "I11017:186;2112:2227",
+      "parent": "11017:186",
+      "type": "RECTANGLE",
+      "name": "视频",
+      "x": 0,
+      "y": 0,
+      "width": 21,
+      "height": 23,
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED",
+      "visibleFills": [
+        {
+          "type": "IMAGE"
+        }
+      ]
+    },
+    {
+      "id": "11017:187",
+      "parent": "11017:185",
+      "type": "TEXT",
+      "name": "你好，欢迎光临.mp3",
+      "x": 33,
+      "y": 3,
+      "width": 113,
+      "height": 17,
+      "layoutSizingHorizontal": "HUG",
+      "layoutSizingVertical": "HUG",
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 1,
+          "token": "color/text/primary"
+        }
+      ],
+      "text": {
+        "content": "你好，欢迎光临.mp3",
+        "family": "Alibaba PuHuiTi 3.0",
+        "style": "55 Regular L3",
+        "size": 12,
+        "weight": 400,
+        "lineHeight": "AUTO",
+        "lineHeightUnit": "AUTO",
+        "align": "CENTER",
+        "letterSpacing": 0,
+        "letterSpacingUnit": "PERCENT"
+      },
+      "bindings": {
+        "fills": "color/text/primary",
+        "fontSize": "font/size/primary",
+        "fontWeight": "font/weight/meidum"
+      }
+    },
+    {
+      "id": "11017:188",
+      "parent": "11017:184",
+      "type": "TEXT",
+      "name": "12.2kb",
+      "x": 270,
+      "y": 21.5,
+      "width": 38,
+      "height": 17,
+      "layoutSizingHorizontal": "HUG",
+      "layoutSizingVertical": "HUG",
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 0.6,
+          "token": "color/text/tertiary"
+        }
+      ],
+      "text": {
+        "content": "12.2kb",
+        "family": "Alibaba PuHuiTi 3.0",
+        "style": "55 Regular L3",
+        "size": 12,
+        "weight": 400,
+        "lineHeight": "AUTO",
+        "lineHeightUnit": "AUTO",
+        "align": "CENTER",
+        "letterSpacing": 0,
+        "letterSpacingUnit": "PERCENT"
+      },
+      "bindings": {
+        "fills": "color/text/tertiary",
+        "fontSize": "font/size/primary",
+        "fontWeight": "font/weight/meidum"
+      }
+    },
+    {
+      "id": "11017:189",
+      "parent": "11017:175",
+      "type": "FRAME",
+      "name": "Frame 1171275101",
+      "x": 0,
+      "y": 240,
+      "width": 328,
+      "height": 56,
+      "layoutSizingHorizontal": "FILL",
+      "layoutSizingVertical": "HUG",
+      "layout": {
+        "direction": "VERTICAL",
+        "primaryAxisAlign": "MIN",
+        "counterAxisAlign": "MIN",
+        "gap": 12,
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0
+      },
+      "suggestedBindings": {
+        "itemSpacing": "Spacing/spacing-12"
+      }
+    },
+    {
+      "id": "11017:190",
+      "parent": "11017:189",
+      "type": "FRAME",
+      "name": "Frame 1171275393",
+      "x": 0,
+      "y": 0,
+      "width": 328,
+      "height": 24,
+      "layoutSizingHorizontal": "FILL",
+      "layoutSizingVertical": "FIXED",
+      "layout": {
+        "direction": "HORIZONTAL",
+        "primaryAxisAlign": "SPACE_BETWEEN",
+        "counterAxisAlign": "CENTER",
+        "gap": 12,
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0
+      }
+    },
+    {
+      "id": "11017:191",
+      "parent": "11017:190",
+      "type": "TEXT",
+      "name": "音量",
+      "x": 0,
+      "y": 2,
+      "width": 28,
+      "height": 20,
+      "layoutSizingHorizontal": "HUG",
+      "layoutSizingVertical": "HUG",
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 0.6,
+          "token": "color/text/tertiary"
+        }
+      ],
+      "text": {
+        "content": "音量",
+        "family": "Alibaba PuHuiTi 3.0",
+        "style": "55 Regular L3",
+        "size": 14,
+        "weight": 400,
+        "lineHeight": "AUTO",
+        "lineHeightUnit": "AUTO",
+        "align": "LEFT",
+        "letterSpacing": 0,
+        "letterSpacingUnit": "PERCENT"
+      },
+      "bindings": {
+        "fills": "color/text/tertiary",
+        "fontWeight": "font/weight/meidum"
+      },
+      "suggestedBindings": {
+        "fontSize": "font/size/secondary"
+      }
+    },
+    {
+      "id": "11017:192",
+      "parent": "11017:190",
+      "type": "FRAME",
+      "name": "Zoom Controls Container",
+      "x": 236,
+      "y": 0,
+      "width": 92,
+      "height": 24,
+      "layoutSizingHorizontal": "HUG",
+      "layoutSizingVertical": "FILL",
+      "layout": {
+        "direction": "HORIZONTAL",
+        "primaryAxisAlign": "CENTER",
+        "counterAxisAlign": "CENTER",
+        "gap": 12,
+        "paddingTop": 0,
+        "paddingRight": 12,
+        "paddingBottom": 0,
+        "paddingLeft": 12
+      },
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 0.07,
+          "token": "color/fill/primary"
+        }
+      ],
+      "bindings": {
+        "paddingLeft": "Spacing/spacing-12",
+        "paddingRight": "Spacing/spacing-12",
+        "fills": "color/fill/primary"
+      },
+      "suggestedBindings": {
+        "itemSpacing": "Spacing/spacing-12"
+      }
+    },
+    {
+      "id": "11017:193",
+      "parent": "11017:192",
+      "type": "INSTANCE",
+      "name": "Zoom Out Icon",
+      "x": 12,
+      "y": 5,
+      "width": 14,
+      "height": 14,
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED"
+    },
+    {
+      "id": "I11017:193;476:723",
+      "parent": "11017:193",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 1.75,
+      "y": 6.99965,
+      "width": 10.5,
+      "height": 0,
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED",
+      "radius": 62.68107,
+      "visibleStroke": {
+        "width": 1.27921,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 0.4,
+            "token": "color/text/quaternary"
+          }
+        ]
+      },
+      "bindings": {
+        "strokes": "color/text/quaternary"
+      }
+    },
+    {
+      "id": "11017:194",
+      "parent": "11017:192",
+      "type": "TEXT",
+      "name": "Zoom Level",
+      "x": 38,
+      "y": 2,
+      "width": 16,
+      "height": 20,
+      "layoutSizingHorizontal": "HUG",
+      "layoutSizingVertical": "HUG",
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 1,
+          "token": "color/text/primary"
+        }
+      ],
+      "text": {
+        "content": "52",
+        "family": "Alibaba PuHuiTi 3.0",
+        "style": "45 Light",
+        "size": 14,
+        "weight": 300,
+        "lineHeight": "AUTO",
+        "lineHeightUnit": "AUTO",
+        "align": "LEFT",
+        "letterSpacing": 0,
+        "letterSpacingUnit": "PERCENT"
+      },
+      "bindings": {
+        "fills": "color/text/primary",
+        "fontWeight": "font/weight/regular"
+      },
+      "suggestedBindings": {
+        "fontSize": "font/size/secondary"
+      }
+    },
+    {
+      "id": "11017:195",
+      "parent": "11017:192",
+      "type": "INSTANCE",
+      "name": "Zoom In Icon",
+      "x": 66,
+      "y": 5,
+      "width": 14,
+      "height": 14,
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED"
+    },
+    {
+      "id": "I11017:195;315:625",
+      "parent": "11017:195",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 6.99851,
+      "y": 1.75496,
+      "width": 0,
+      "height": 10.49009,
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED",
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 0.4,
+            "token": "color/text/quaternary"
+          }
+        ]
+      },
+      "bindings": {
+        "strokes": "color/text/quaternary"
+      }
+    },
+    {
+      "id": "I11017:195;315:626",
+      "parent": "11017:195",
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 1.75,
+      "y": 6.99943,
+      "width": 10.5,
+      "height": 0,
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED",
+      "visibleStroke": {
+        "width": 1,
+        "align": "CENTER",
+        "paints": [
+          {
+            "type": "SOLID",
+            "color": "#FFFFFF",
+            "alpha": 0.4,
+            "token": "color/text/quaternary"
+          }
+        ]
+      },
+      "bindings": {
+        "strokes": "color/text/quaternary"
+      }
+    },
+    {
+      "id": "11017:196",
+      "parent": "11017:189",
+      "type": "FRAME",
+      "name": "Frame 1171275164",
+      "x": 0,
+      "y": 36,
+      "width": 328,
+      "height": 20,
+      "layoutSizingHorizontal": "FILL",
+      "layoutSizingVertical": "HUG",
+      "layout": {
+        "direction": "HORIZONTAL",
+        "primaryAxisAlign": "MIN",
+        "counterAxisAlign": "CENTER",
+        "gap": 8,
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0
+      },
+      "suggestedBindings": {
+        "itemSpacing": "Spacing/spacing-8"
+      }
+    },
+    {
+      "id": "11017:197",
+      "parent": "11017:196",
+      "type": "TEXT",
+      "name": "0",
+      "x": 0,
+      "y": 0,
+      "width": 9,
+      "height": 20,
+      "layoutSizingHorizontal": "HUG",
+      "layoutSizingVertical": "HUG",
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 0.6,
+          "token": "color/text/tertiary"
+        }
+      ],
+      "text": {
+        "content": "0",
+        "family": "Alibaba PuHuiTi 3.0",
+        "style": "55 Regular L3",
+        "size": 14,
+        "weight": 400,
+        "lineHeight": "AUTO",
+        "lineHeightUnit": "AUTO",
+        "align": "CENTER",
+        "letterSpacing": 0,
+        "letterSpacingUnit": "PERCENT"
+      },
+      "bindings": {
+        "fills": "color/text/tertiary",
+        "fontWeight": "font/weight/meidum"
+      },
+      "suggestedBindings": {
+        "fontSize": "font/size/secondary"
+      }
+    },
+    {
+      "id": "11017:198",
+      "parent": "11017:196",
+      "type": "GROUP",
+      "name": "Group 22",
+      "x": 17,
+      "y": 4,
+      "width": 278,
+      "height": 12,
+      "layoutSizingHorizontal": "FILL",
+      "layoutSizingVertical": "FIXED"
+    },
+    {
+      "id": "11017:199",
+      "parent": "11017:198",
+      "type": "RECTANGLE",
+      "name": "Rectangle 36",
+      "x": 17,
+      "y": 10.99951,
+      "width": 278,
+      "height": 2,
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED",
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 0.07,
+          "token": "color/fill/primary"
+        }
+      ],
+      "bindings": {
+        "fills": "color/fill/primary"
+      }
+    },
+    {
+      "id": "11017:200",
+      "parent": "11017:198",
+      "type": "RECTANGLE",
+      "name": "Rectangle 37",
+      "x": 17,
+      "y": 11,
+      "width": 178.71431,
+      "height": 2,
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED",
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 1,
+          "token": "color/text/primary"
+        }
+      ],
+      "bindings": {
+        "fills": "color/text/primary"
+      }
+    },
+    {
+      "id": "11017:201",
+      "parent": "11017:198",
+      "type": "FRAME",
+      "name": "Frame 74",
+      "x": 190,
+      "y": 4,
+      "width": 12,
+      "height": 12,
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "FIXED",
+      "layout": {
+        "direction": "VERTICAL",
+        "primaryAxisAlign": "CENTER",
+        "counterAxisAlign": "CENTER",
+        "gap": 10,
+        "paddingTop": 7,
+        "paddingRight": 8,
+        "paddingBottom": 8,
+        "paddingLeft": 7
+      },
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 1,
+          "token": "color/text/primary"
+        }
+      ],
+      "bindings": {
+        "fills": "color/text/primary"
+      },
+      "suggestedBindings": {
+        "itemSpacing": "Spacing/spacing-10",
+        "paddingRight": "Spacing/spacing-8",
+        "paddingBottom": "Spacing/spacing-8"
+      }
+    },
+    {
+      "id": "11017:202",
+      "parent": "11017:196",
+      "type": "TEXT",
+      "name": "100",
+      "x": 303,
+      "y": 0,
+      "width": 25,
+      "height": 20,
+      "layoutSizingHorizontal": "HUG",
+      "layoutSizingVertical": "HUG",
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 0.6,
+          "token": "color/text/tertiary"
+        }
+      ],
+      "text": {
+        "content": "100",
+        "family": "Alibaba PuHuiTi 3.0",
+        "style": "55 Regular L3",
+        "size": 14,
+        "weight": 400,
+        "lineHeight": "AUTO",
+        "lineHeightUnit": "AUTO",
+        "align": "CENTER",
+        "letterSpacing": 0,
+        "letterSpacingUnit": "PERCENT"
+      },
+      "bindings": {
+        "fills": "color/text/tertiary",
+        "fontWeight": "font/weight/meidum"
+      },
+      "suggestedBindings": {
+        "fontSize": "font/size/secondary"
+      }
+    },
+    {
+      "id": "11017:203",
+      "parent": "11017:168",
+      "type": "INSTANCE",
+      "name": "按钮组",
+      "x": 16,
+      "y": 480,
+      "width": 328,
+      "height": 36,
+      "layoutSizingHorizontal": "FILL",
+      "layoutSizingVertical": "FIXED",
+      "layout": {
+        "direction": "HORIZONTAL",
+        "primaryAxisAlign": "CENTER",
+        "counterAxisAlign": "CENTER",
+        "gap": 4,
+        "paddingTop": 0,
+        "paddingRight": 12,
+        "paddingBottom": 0,
+        "paddingLeft": 12
+      },
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FE8812",
+          "alpha": 1,
+          "token": "color/other/main"
+        }
+      ],
+      "bindings": {
+        "paddingLeft": "Spacing/spacing-12",
+        "paddingRight": "Spacing/spacing-12",
+        "fills": "color/other/main"
+      },
+      "suggestedBindings": {
+        "itemSpacing": "Spacing/spacing-4"
+      }
+    },
+    {
+      "id": "I11017:203;708:1739",
+      "parent": "11017:203",
+      "type": "TEXT",
+      "name": "Simulate Label",
+      "x": 150,
+      "y": 8,
+      "width": 28,
+      "height": 20,
+      "layoutSizingHorizontal": "HUG",
+      "layoutSizingVertical": "HUG",
+      "visibleFills": [
+        {
+          "type": "SOLID",
+          "color": "#FFFFFF",
+          "alpha": 1,
+          "token": "color/text/primary"
+        }
+      ],
+      "text": {
+        "content": "运行",
+        "family": "Alibaba PuHuiTi 3.0",
+        "style": "55 Regular",
+        "size": 14,
+        "weight": 400,
+        "lineHeight": "AUTO",
+        "lineHeightUnit": "AUTO",
+        "align": "LEFT",
+        "letterSpacing": 0,
+        "letterSpacingUnit": "PERCENT"
+      },
+      "bindings": {
+        "fills": "color/text/primary"
+      },
+      "suggestedBindings": {
+        "fontSize": "font/size/secondary",
+        "fontWeight": "font/weight/meidum"
+      }
+    }
+  ],
+  "bindingSummary": {
+    "originalProperties": 181,
+    "inferredExact": 131,
+    "inferredFullRadius": 4,
+    "inferredWithPaintAlpha": 0,
+    "externalProperties": 2
+  }
+}
